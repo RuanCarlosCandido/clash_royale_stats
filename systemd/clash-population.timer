@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh Clash Royale population every three hours
+
+[Timer]
+OnCalendar=*-*-* 00/3:00:00 UTC
+Persistent=true
+AccuracySec=1min
+Unit=clash-population.service
+
+[Install]
+WantedBy=timers.target

@@ -30,6 +30,16 @@ def parser() -> argparse.ArgumentParser:
     cli = argparse.ArgumentParser()
     cli.add_argument("--db", type=Path, default=Path("stats.sqlite"))
     commands = cli.add_subparsers(dest="command", required=True)
+    knowledge = commands.add_parser("knowledge", add_help=False, help="Offline card knowledge")
+    knowledge.add_argument("-h", "--help", action="store_true")
+    knowledge.add_argument("--release")
+    knowledge.add_argument("argv", nargs=argparse.REMAINDER)
+    population = commands.add_parser("population", add_help=False, help="Independent population pilot")
+    population.add_argument("-h", "--help", action="store_true")
+    population.add_argument("argv", nargs=argparse.REMAINDER)
+    simulation = commands.add_parser("simulation", add_help=False, help="Offline statistical lab")
+    simulation.add_argument("-h", "--help", action="store_true")
+    simulation.add_argument("argv", nargs=argparse.REMAINDER)
     commands.add_parser("sync")
     imp = commands.add_parser("import-json")
     for key in ("profile", "battles"):
@@ -112,6 +122,24 @@ def run(db: DB, a: argparse.Namespace) -> None:
 
 def main() -> None:
     args = parser().parse_args()
+    if args.command == "knowledge":
+        try:
+            from .knowledge import main as knowledge_main
+        except ImportError:
+            sys.exit("Install requirements-knowledge.txt to use the knowledge CLI")
+        version = ["--release", args.release] if args.release else []
+        return knowledge_main(version + (args.argv or ["--help"]))
+    if args.command == "population":
+        from .population.cli import main as population_main
+        return population_main(args.argv or ["--help"])
+    if args.command == "simulation":
+        try:
+            from .simulation.cli import main as simulate
+            return simulate(args.argv or ["--help"])
+        except ImportError as exc:
+            sys.exit(f"{exc}. Install requirements-lab.txt")
+        except (ValueError, OSError) as exc:
+            sys.exit(f"Simulation error: {exc}")
     try:
         db = connect(args.db)
         try:

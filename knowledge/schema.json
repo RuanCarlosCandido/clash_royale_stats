@@ -1,0 +1,1178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "effect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trigger",
+        "effects"
+      ],
+      "properties": {
+        "trigger": {
+          "type": "string",
+          "minLength": 1
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "invulnerable",
+              "invisible",
+              "untargetable",
+              "status_immunity",
+              "movement_slow",
+              "attack_slow",
+              "attack_boost",
+              "stun",
+              "reset",
+              "knockback",
+              "pull",
+              "shield",
+              "taunt",
+              "heal",
+              "spawn",
+              "reroll",
+              "hide",
+              "burrow",
+              "area_damage",
+              "direct_damage",
+              "dash",
+              "net",
+              "ground_flying",
+              "immobilize",
+              "disarm",
+              "poison",
+              "flight",
+              "landing",
+              "explode",
+              "split",
+              "jump",
+              "spawn_damage",
+              "phase_change"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "corroboration": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "duration": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "ability_cost": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cooldown": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "reach": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "radius": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "movement_slow_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "attack_slow_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "reduction_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "damage": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "tower_damage": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "uses": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "threshold_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "cast_time": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "hp": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "damage": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "interval": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "reach": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "first_hit": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "deploy": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "radius": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "speed": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "tower_damage": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "building_damage": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "death_damage": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "reported_dps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "projectile_range": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "shield_hp": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "lifetime": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "duration": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "units": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "waves": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "projectiles": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "mobility": {
+          "enum": [
+            "air",
+            "ground",
+            "stationary",
+            "conditional"
+          ]
+        },
+        "targets": {
+          "enum": [
+            "ground",
+            "both",
+            "buildings"
+          ]
+        },
+        "pattern": {
+          "enum": [
+            "single",
+            "area",
+            "line",
+            "volley",
+            "impact",
+            "payload"
+          ]
+        }
+      }
+    },
+    "form": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "facts",
+        "inherit",
+        "mechanics",
+        "roles",
+        "risks",
+        "rationale"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "facts": {
+          "$ref": "#/$defs/stats"
+        },
+        "mechanics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "entities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "count",
+              "stats"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "stats": {
+                "$ref": "#/$defs/stats"
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "risks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hypotheses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "inherit": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "hp",
+              "damage",
+              "interval",
+              "reach",
+              "first_hit",
+              "deploy",
+              "radius",
+              "width",
+              "speed",
+              "tower_damage",
+              "building_damage",
+              "death_damage",
+              "reported_dps",
+              "projectile_range",
+              "shield_hp",
+              "lifetime",
+              "duration",
+              "units",
+              "waves",
+              "projectiles",
+              "mobility",
+              "targets",
+              "pattern"
+            ]
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "cycles": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "release",
+    "types",
+    "sources",
+    "catalog",
+    "pilot",
+    "rules",
+    "taxonomy",
+    "semantics"
+  ],
+  "properties": {
+    "release": {
+      "type": "string",
+      "format": "date"
+    },
+    "types": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "source"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "troop",
+              "building",
+              "spell",
+              "tower"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "url",
+          "method",
+          "reliability",
+          "consulted",
+          "patch"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "method": {
+            "enum": [
+              "publisher",
+              "official_snapshot",
+              "analysis",
+              "id_join",
+              "table_and_description"
+            ]
+          },
+          "reliability": {
+            "enum": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "consulted": {
+            "type": "string",
+            "format": "date"
+          },
+          "patch": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "catalog": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "rarity",
+          "maxLevel",
+          "assets",
+          "slot"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rarity": {
+            "enum": [
+              "common",
+              "rare",
+              "epic",
+              "legendary",
+              "champion"
+            ]
+          },
+          "maxLevel": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "elixirCost": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "maxEvolutionLevel": {
+            "enum": [
+              1,
+              2,
+              3
+            ]
+          },
+          "assets": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "medium",
+                "heroMedium",
+                "evolutionMedium"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "slot": {
+            "enum": [
+              "main",
+              "tower"
+            ]
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "pilot": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "id",
+          "type",
+          "forms",
+          "facts",
+          "mechanics",
+          "entities",
+          "roles",
+          "risks",
+          "rationale"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "facts": {
+            "$ref": "#/$defs/stats"
+          },
+          "mechanics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/effect"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "entities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "count",
+                "stats"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "count": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "stats": {
+                  "$ref": "#/$defs/stats"
+                }
+              }
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "risks": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hypotheses": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "type": {
+            "enum": [
+              "troop",
+              "building",
+              "spell",
+              "tower"
+            ]
+          },
+          "forms": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "hero": {
+                "$ref": "#/$defs/form"
+              },
+              "evolution": {
+                "$ref": "#/$defs/form"
+              }
+            }
+          },
+          "other_levels": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": {
+              "pattern": "^[1-9][0-9]*$"
+            },
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "minProperties": 1,
+              "properties": {
+                "damage": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "tower_damage": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "hp": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "source",
+          "kind",
+          "note"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "standard_deck",
+              "other_modes"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "slots",
+              "cycle",
+              "exception",
+              "manual",
+              "historical",
+              "override",
+              "unknown",
+              "manual_limit",
+              "interval"
+            ]
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "slots": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "evolution",
+              "hero",
+              "wild"
+            ],
+            "properties": {
+              "evolution": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "evolution",
+                    "hero",
+                    "champion"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "hero": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "evolution",
+                    "hero",
+                    "champion"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "wild": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "evolution",
+                    "hero",
+                    "champion"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "card": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "form": {
+            "enum": [
+              "base",
+              "hero",
+              "evolution"
+            ]
+          },
+          "exception": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "uses": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "interval": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "taxonomy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "roles",
+        "risks",
+        "axes"
+      ],
+      "properties": {
+        "roles": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "risks": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "axes": {
+          "type": "object",
+          "required": [
+            "offense",
+            "defense",
+            "economy",
+            "tactics"
+          ],
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "semantics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reference_level",
+        "level_basis",
+        "units",
+        "classes"
+      ],
+      "properties": {
+        "reference_level": {
+          "const": 11
+        },
+        "level_basis": {
+          "const": "displayed_card_level"
+        },
+        "units": {
+          "type": "object",
+          "required": [
+            "units",
+            "waves",
+            "projectiles",
+            "uses",
+            "cycles",
+            "hp",
+            "shield_hp",
+            "damage",
+            "tower_damage",
+            "building_damage",
+            "death_damage",
+            "reported_dps",
+            "interval",
+            "first_hit",
+            "deploy",
+            "lifetime",
+            "duration",
+            "cooldown",
+            "cast_time",
+            "reach",
+            "width",
+            "radius",
+            "projectile_range",
+            "speed",
+            "movement_slow_pct",
+            "attack_slow_pct",
+            "reduction_pct",
+            "threshold_pct",
+            "ability_cost",
+            "elixirCost",
+            "pattern",
+            "mobility",
+            "targets"
+          ],
+          "properties": {
+            "units": {
+              "const": "count"
+            },
+            "waves": {
+              "const": "count"
+            },
+            "projectiles": {
+              "const": "count"
+            },
+            "uses": {
+              "const": "count"
+            },
+            "cycles": {
+              "const": "count"
+            },
+            "hp": {
+              "const": "hp"
+            },
+            "shield_hp": {
+              "const": "hp"
+            },
+            "damage": {
+              "const": "hp_per_component"
+            },
+            "tower_damage": {
+              "const": "hp_per_component"
+            },
+            "building_damage": {
+              "const": "hp_per_component"
+            },
+            "death_damage": {
+              "const": "hp_per_component"
+            },
+            "reported_dps": {
+              "const": "hp_per_second"
+            },
+            "interval": {
+              "const": "seconds"
+            },
+            "first_hit": {
+              "const": "seconds"
+            },
+            "deploy": {
+              "const": "seconds"
+            },
+            "lifetime": {
+              "const": "seconds"
+            },
+            "duration": {
+              "const": "seconds"
+            },
+            "cooldown": {
+              "const": "seconds"
+            },
+            "cast_time": {
+              "const": "seconds"
+            },
+            "reach": {
+              "const": "tiles"
+            },
+            "width": {
+              "const": "tiles"
+            },
+            "radius": {
+              "const": "tiles"
+            },
+            "projectile_range": {
+              "const": "tiles"
+            },
+            "speed": {
+              "const": "source_speed_index"
+            },
+            "movement_slow_pct": {
+              "const": "percent"
+            },
+            "attack_slow_pct": {
+              "const": "percent"
+            },
+            "reduction_pct": {
+              "const": "percent"
+            },
+            "threshold_pct": {
+              "const": "percent"
+            },
+            "ability_cost": {
+              "const": "elixir"
+            },
+            "elixirCost": {
+              "const": "elixir"
+            },
+            "pattern": {
+              "const": "category"
+            },
+            "mobility": {
+              "const": "category"
+            },
+            "targets": {
+              "const": "category"
+            }
+          },
+          "additionalProperties": false
+        },
+        "classes": {
+          "type": "object",
+          "required": [
+            "inventory",
+            "availability",
+            "combat",
+            "mechanics",
+            "classification",
+            "hypotheses",
+            "calculation",
+            "missing"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "inventory": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "method",
+                "note"
+              ],
+              "properties": {
+                "state": {
+                  "const": "verified"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            },
+            "availability": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "method",
+                "note"
+              ],
+              "properties": {
+                "state": {
+                  "const": "derived"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            },
+            "combat": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "method",
+                "note"
+              ],
+              "properties": {
+                "state": {
+                  "const": "reported"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            },
+            "mechanics": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "method",
+                "note"
+              ],
+              "properties": {
+                "state": {
+                  "const": "reported"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            },
+            "classification": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "method",
+                "note"
+              ],
+              "properties": {
+                "state": {
+                  "const": "interpretation"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            },
+            "hypotheses": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "method",
+                "note"
+              ],
+              "properties": {
+                "state": {
+                  "const": "hypothesis"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            },
+            "calculation": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "method",
+                "note"
+              ],
+              "properties": {
+                "state": {
+                  "const": "derived"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            },
+            "missing": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "method",
+                "note"
+              ],
+              "properties": {
+                "state": {
+                  "const": "unknown"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

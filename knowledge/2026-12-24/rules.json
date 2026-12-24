@@ -1,0 +1,81 @@
+[
+  {
+    "scope": "standard_deck",
+    "source": "slots",
+    "kind": "slots",
+    "slots": {
+      "evolution": [
+        "evolution"
+      ],
+      "hero": [
+        "hero",
+        "champion"
+      ],
+      "wild": [
+        "evolution",
+        "hero",
+        "champion"
+      ]
+    },
+    "note": "An unlocked dual form can be switched in the wild slot. Select one form."
+  },
+  {
+    "scope": "standard_deck",
+    "source": "cycles",
+    "kind": "cycle",
+    "note": "Play the base form the required number of times in a compatible slot, then use the evolved form. The counter restarts after use."
+  },
+  {
+    "scope": "standard_deck",
+    "source": "queen",
+    "kind": "exception",
+    "card": 26000072,
+    "form": "evolution",
+    "note": "Queen evolution uses the wild slot and merges the other two special slots into one wild slot."
+  },
+  {
+    "scope": "standard_deck",
+    "source": "hero-knight",
+    "kind": "manual",
+    "note": "A hero ability needs manual activation. Availability is not evidence of use."
+  },
+  {
+    "scope": "standard_deck",
+    "source": "queen",
+    "kind": "historical",
+    "card": 26000072,
+    "form": "evolution",
+    "note": "Launch description included an attack speed boost for the summoned archers. Superseded by the December 16 adjustment."
+  },
+  {
+    "scope": "standard_deck",
+    "source": "dec16",
+    "kind": "override",
+    "card": 26000072,
+    "form": "evolution",
+    "note": "The accompanying archers no longer get the damage rate boost."
+  },
+  {
+    "scope": "other_modes",
+    "source": "slots",
+    "kind": "unknown",
+    "note": "No automatic extension of standard deck rules to events, draft or duels."
+  },
+  {
+    "scope": "standard_deck",
+    "source": "aug",
+    "kind": "manual_limit",
+    "uses": 1,
+    "exception": 26000103,
+    "note": "Single use instead of repeated cooldowns. Boss Bandit is an exception. Check later releases separately."
+  },
+  {
+    "scope": "standard_deck",
+    "source": "feb",
+    "kind": "interval",
+    "card": 26000005,
+    "form": "base",
+    "interval": 1.2,
+    "note": "February change from 1.1 seconds to 1.2. Not evidence for the live December patch."
+  }
+]

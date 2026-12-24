@@ -1,0 +1,22 @@
+fixed = 70
+rotating = 30
+rotation_days = 7
+interval_hours = 3
+horizon_days = 14
+spacing_seconds = 1.0
+profile_batch = 5
+recruitment_cycle = ["ranking", "clan_lower", "clan_other", "challenge", "ranked_context", "opponent", "clan_lower", "clan_other", "ranking"]
+regions = ["BR", "JP", "US", "DE"]
+clan_search = ["Brasil", "Japan", "USA", "Berlin"]
+
+[[patch]]
+name = "dec-08-2026"
+start = "2026-12-09"
+end = "2026-12-16"
+source = "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/"
+
+[[patch]]
+name = "dec-16-2026"
+start = "2026-12-17"
+end = "2026-12-25"
+source = "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/"

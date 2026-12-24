@@ -17,3 +17,16 @@ __pycache__/
 *.py[cod]
 .*_cache/
 *.egg-info/
+
+# Synthetic benchmark only
+!reports/simulation.json
+
+# Reviewed, non-personal knowledge releases and schema
+!knowledge/schema.json
+!knowledge/*/catalog.json
+!knowledge/*/pilot.json
+!knowledge/*/taxonomy.json
+!knowledge/*/sources.json
+!knowledge/*/rules.json
+!knowledge/*/semantics.json
+!knowledge/*/types.json

@@ -1,0 +1,13 @@
+[Unit]
+Description=Collect the Clash Royale population panel
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Codebase/clash_royale_stats
+EnvironmentFile=%h/Codebase/clash_royale_stats/.env
+ExecStart=%h/Codebase/clash_royale_stats/.venv/bin/python -u -m clash_royale_stats population sync
+TimeoutStartSec=2h
+UMask=0077
+NoNewPrivileges=yes
+StandardOutput=journal
+StandardError=journal
