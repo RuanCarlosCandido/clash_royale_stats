@@ -1,0 +1,10 @@
+[Unit]
+Description=Periodically collect Clash Royale statistics
+
+[Timer]
+OnStartupSec=1min
+OnUnitInactiveSec=5min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target
