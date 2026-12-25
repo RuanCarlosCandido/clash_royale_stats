@@ -1,0 +1,1535 @@
+{
+  "api": {
+    "url": "https://api.clashroyale.com/v1/cards",
+    "method": "official_snapshot",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "slots": {
+    "url": "https://support.supercell.com/clash-royale/en/articles/cards-and-decks-6.html",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "cycles": {
+    "url": "https://support.supercell.com/clash-royale/en/articles/card-evolution-8.html",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "horde": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-balloon-festival/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "feb": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/february-balance-changes-26/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": "2026-02-02"
+  },
+  "hero-knight": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/december-update-2025/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "hero-valk": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-k-h-a-o-s/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "reroll": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/march-update-2026/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "queen": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fight-the-holiday-spirit/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "dec8": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": "2026-12-08"
+  },
+  "dec16": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": "2026-12-16"
+  },
+  "reroll-values": {
+    "url": "https://liquipedia.net/clashroyale/Template%3AAttributes/Hero_Barbarian_Barrel",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "types": {
+    "url": "https://royaleapi.github.io/cr-api-data/json/cards.json",
+    "method": "id_join",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "furnace": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fired-up/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "empress": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-dress-to-empress/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "vines": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-back-to-drool/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Goblin_Curse": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Curse",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Void": {
+    "url": "https://liquipedia.net/clashroyale/Void",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Minion_Horde": {
+    "url": "https://liquipedia.net/clashroyale/Minion_Horde",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Minion_Horde_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Minion_Horde_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "aug": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/final-august-balance-changes-826/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": "2026-08-04"
+  },
+  "horde-review": {
+    "url": "https://royaleapi.com/blog/minion-horde-evolution-april-2026?lang=en",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "valk-review": {
+    "url": "https://royaleapi.com/blog/hero-valkyrie-august-2026?lang=es",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "tesla-pulse": {
+    "url": "https://royaleapi.com/blog/tesla-evolution-2024-march",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "minion-giant": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-minion-academy/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Minions": {
+    "url": "https://liquipedia.net/clashroyale/Minions",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Tesla": {
+    "url": "https://liquipedia.net/clashroyale/Tesla",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Tesla_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Tesla_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Miner": {
+    "url": "https://liquipedia.net/clashroyale/Miner",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Fireball": {
+    "url": "https://liquipedia.net/clashroyale/Fireball",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Zap": {
+    "url": "https://liquipedia.net/clashroyale/Zap",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Zap_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Zap_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Arrows": {
+    "url": "https://liquipedia.net/clashroyale/Arrows",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Valkyrie": {
+    "url": "https://liquipedia.net/clashroyale/Valkyrie",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Valkyrie_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Valkyrie_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Skeleton_Barrel": {
+    "url": "https://liquipedia.net/clashroyale/Skeleton_Barrel",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Skeleton_Barrel_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Skeleton_Barrel_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Dart_Goblin": {
+    "url": "https://liquipedia.net/clashroyale/Dart_Goblin",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Dart_Goblin_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Dart_Goblin_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Barbarian_Barrel": {
+    "url": "https://liquipedia.net/clashroyale/Barbarian_Barrel",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Royal_Hogs": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Hogs",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Royal_Hogs_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Hogs_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Earthquake": {
+    "url": "https://liquipedia.net/clashroyale/Earthquake",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Hunter": {
+    "url": "https://liquipedia.net/clashroyale/Hunter",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Hunter_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Hunter_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Royal_Delivery": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Delivery",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Hog_Rider": {
+    "url": "https://liquipedia.net/clashroyale/Hog_Rider",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-P.E.K.K.A.": {
+    "url": "https://liquipedia.net/clashroyale/P.E.K.K.A.",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-P.E.K.K.A._Evolution": {
+    "url": "https://liquipedia.net/clashroyale/P.E.K.K.A._Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Golem": {
+    "url": "https://liquipedia.net/clashroyale/Golem",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Knight": {
+    "url": "https://liquipedia.net/clashroyale/Knight",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Knight_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Knight_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Hero_Knight": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Knight",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Wall_Breakers": {
+    "url": "https://liquipedia.net/clashroyale/Wall_Breakers",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Wall_Breakers_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Wall_Breakers_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Archer_Queen": {
+    "url": "https://liquipedia.net/clashroyale/Archer_Queen",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Tower_Princess": {
+    "url": "https://liquipedia.net/clashroyale/Tower_Princess",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Little_Prince": {
+    "url": "https://liquipedia.net/clashroyale/Little_Prince",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Goblin_Demolisher": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Demolisher",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Goblin_Machine": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Machine",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Suspicious_Bush": {
+    "url": "https://liquipedia.net/clashroyale/Suspicious_Bush",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Goblinstein": {
+    "url": "https://liquipedia.net/clashroyale/Goblinstein",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Rune_Giant": {
+    "url": "https://liquipedia.net/clashroyale/Rune_Giant",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Berserker": {
+    "url": "https://liquipedia.net/clashroyale/Berserker",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Boss_Bandit": {
+    "url": "https://liquipedia.net/clashroyale/Boss_Bandit",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "wiki-Ronin": {
+    "url": "https://liquipedia.net/clashroyale/Ronin",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-24",
+    "patch": null
+  },
+  "descriptions": {
+    "url": "https://royaleapi.github.io/cr-api-data/json/cards.json",
+    "method": "id_join",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Archers": {
+    "url": "https://liquipedia.net/clashroyale/Archers",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblins": {
+    "url": "https://liquipedia.net/clashroyale/Goblins",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Giant": {
+    "url": "https://liquipedia.net/clashroyale/Giant",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Balloon": {
+    "url": "https://liquipedia.net/clashroyale/Balloon",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Witch": {
+    "url": "https://liquipedia.net/clashroyale/Witch",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Barbarians": {
+    "url": "https://liquipedia.net/clashroyale/Barbarians",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Skeletons": {
+    "url": "https://liquipedia.net/clashroyale/Skeletons",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Skeleton_Army": {
+    "url": "https://liquipedia.net/clashroyale/Skeleton_Army",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Bomber": {
+    "url": "https://liquipedia.net/clashroyale/Bomber",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Musketeer": {
+    "url": "https://liquipedia.net/clashroyale/Musketeer",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Baby_Dragon": {
+    "url": "https://liquipedia.net/clashroyale/Baby_Dragon",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Prince": {
+    "url": "https://liquipedia.net/clashroyale/Prince",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Wizard": {
+    "url": "https://liquipedia.net/clashroyale/Wizard",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mini_P.E.K.K.A.": {
+    "url": "https://liquipedia.net/clashroyale/Mini_P.E.K.K.A.",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Spear_Goblins": {
+    "url": "https://liquipedia.net/clashroyale/Spear_Goblins",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Giant_Skeleton": {
+    "url": "https://liquipedia.net/clashroyale/Giant_Skeleton",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Ice_Wizard": {
+    "url": "https://liquipedia.net/clashroyale/Ice_Wizard",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Royal_Giant": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Giant",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Guards": {
+    "url": "https://liquipedia.net/clashroyale/Guards",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Princess": {
+    "url": "https://liquipedia.net/clashroyale/Princess",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Dark_Prince": {
+    "url": "https://liquipedia.net/clashroyale/Dark_Prince",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "when-hogs-fly": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-when-hogs-fly/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Lava_Hound": {
+    "url": "https://liquipedia.net/clashroyale/Lava_Hound",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Ice_Spirit": {
+    "url": "https://liquipedia.net/clashroyale/Ice_Spirit",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Fire_Spirit": {
+    "url": "https://liquipedia.net/clashroyale/Fire_Spirit",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Sparky": {
+    "url": "https://liquipedia.net/clashroyale/Sparky",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Bowler": {
+    "url": "https://liquipedia.net/clashroyale/Bowler",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Lumberjack": {
+    "url": "https://liquipedia.net/clashroyale/Lumberjack",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Battle_Ram": {
+    "url": "https://liquipedia.net/clashroyale/Battle_Ram",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Inferno_Dragon": {
+    "url": "https://liquipedia.net/clashroyale/Inferno_Dragon",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Ice_Golem": {
+    "url": "https://liquipedia.net/clashroyale/Ice_Golem",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mega_Minion": {
+    "url": "https://liquipedia.net/clashroyale/Mega_Minion",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Gang": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Gang",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Electro_Wizard": {
+    "url": "https://liquipedia.net/clashroyale/Electro_Wizard",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Elite_Barbarians": {
+    "url": "https://liquipedia.net/clashroyale/Elite_Barbarians",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Executioner": {
+    "url": "https://liquipedia.net/clashroyale/Executioner",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Bandit": {
+    "url": "https://liquipedia.net/clashroyale/Bandit",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Royal_Recruits": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Recruits",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Night_Witch": {
+    "url": "https://liquipedia.net/clashroyale/Night_Witch",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Bats": {
+    "url": "https://liquipedia.net/clashroyale/Bats",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Royal_Ghost": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Ghost",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Ram_Rider": {
+    "url": "https://liquipedia.net/clashroyale/Ram_Rider",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Zappies": {
+    "url": "https://liquipedia.net/clashroyale/Zappies",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Rascals": {
+    "url": "https://liquipedia.net/clashroyale/Rascals",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Cannon_Cart": {
+    "url": "https://liquipedia.net/clashroyale/Cannon_Cart",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mega_Knight": {
+    "url": "https://liquipedia.net/clashroyale/Mega_Knight",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Flying_Machine": {
+    "url": "https://liquipedia.net/clashroyale/Flying_Machine",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Giant": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Giant",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Fisherman": {
+    "url": "https://liquipedia.net/clashroyale/Fisherman",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Magic_Archer": {
+    "url": "https://liquipedia.net/clashroyale/Magic_Archer",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Electro_Dragon": {
+    "url": "https://liquipedia.net/clashroyale/Electro_Dragon",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Firecracker": {
+    "url": "https://liquipedia.net/clashroyale/Firecracker",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mighty_Miner": {
+    "url": "https://liquipedia.net/clashroyale/Mighty_Miner",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Elixir_Golem": {
+    "url": "https://liquipedia.net/clashroyale/Elixir_Golem",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Battle_Healer": {
+    "url": "https://liquipedia.net/clashroyale/Battle_Healer",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Skeleton_King": {
+    "url": "https://liquipedia.net/clashroyale/Skeleton_King",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Golden_Knight": {
+    "url": "https://liquipedia.net/clashroyale/Golden_Knight",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Monk": {
+    "url": "https://liquipedia.net/clashroyale/Monk",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Skeleton_Dragons": {
+    "url": "https://liquipedia.net/clashroyale/Skeleton_Dragons",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mother_Witch": {
+    "url": "https://liquipedia.net/clashroyale/Mother_Witch",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Electro_Spirit": {
+    "url": "https://liquipedia.net/clashroyale/Electro_Spirit",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Electro_Giant": {
+    "url": "https://liquipedia.net/clashroyale/Electro_Giant",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Phoenix": {
+    "url": "https://liquipedia.net/clashroyale/Phoenix",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "+new-season-honor-and-exile": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-honor-and-exile/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Cannon": {
+    "url": "https://liquipedia.net/clashroyale/Cannon",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Hut": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Hut",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mortar": {
+    "url": "https://liquipedia.net/clashroyale/Mortar",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Inferno_Tower": {
+    "url": "https://liquipedia.net/clashroyale/Inferno_Tower",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Bomb_Tower": {
+    "url": "https://liquipedia.net/clashroyale/Bomb_Tower",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Barbarian_Hut": {
+    "url": "https://liquipedia.net/clashroyale/Barbarian_Hut",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Elixir_Collector": {
+    "url": "https://liquipedia.net/clashroyale/Elixir_Collector",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-X-Bow": {
+    "url": "https://liquipedia.net/clashroyale/X-Bow",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Tombstone": {
+    "url": "https://liquipedia.net/clashroyale/Tombstone",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Cage": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Cage",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Drill": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Drill",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Rage": {
+    "url": "https://liquipedia.net/clashroyale/Rage",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Rocket": {
+    "url": "https://liquipedia.net/clashroyale/Rocket",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Barrel": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Barrel",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Freeze": {
+    "url": "https://liquipedia.net/clashroyale/Freeze",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mirror": {
+    "url": "https://liquipedia.net/clashroyale/Mirror",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Lightning": {
+    "url": "https://liquipedia.net/clashroyale/Lightning",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Poison": {
+    "url": "https://liquipedia.net/clashroyale/Poison",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Graveyard": {
+    "url": "https://liquipedia.net/clashroyale/Graveyard",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-The_Log": {
+    "url": "https://liquipedia.net/clashroyale/The_Log",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Tornado": {
+    "url": "https://liquipedia.net/clashroyale/Tornado",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Clone": {
+    "url": "https://liquipedia.net/clashroyale/Clone",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Heal_Spirit": {
+    "url": "https://liquipedia.net/clashroyale/Heal_Spirit",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Giant_Snowball": {
+    "url": "https://liquipedia.net/clashroyale/Giant_Snowball",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Cannoneer": {
+    "url": "https://liquipedia.net/clashroyale/Cannoneer",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Dagger_Duchess": {
+    "url": "https://liquipedia.net/clashroyale/Dagger_Duchess",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "+game-update-new-tower-troop-royal-chef": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/game-update-new-tower-troop-royal-chef/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Archers_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Archers_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "midnight-mischief": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-midnight-mischief/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "+new-season-king-vs-king": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-king-vs-king/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "heroic-holidays": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-heroic-holidays/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "balloon-festival": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-balloon-festival/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Witch_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Witch_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Barbarians_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Barbarians_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Skeletons_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Skeletons_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Skeleton_Army_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Skeleton_Army_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Bomber_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Bomber_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Musketeer_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Musketeer_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Musketeer": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Musketeer",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "+october-balance-changes-2": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/october-balance-changes-2/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Wizard_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Wizard_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "fire-and-ice": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-fire-and-ice/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "+new-season-minion-academy": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-minion-academy/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Royal_Giant_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Giant_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "+june-update-2026": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/june-update-2026/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "siege-and-swish": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-siege-and-swish/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Ice_Spirit_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Ice_Spirit_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Lumberjack_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Lumberjack_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Inferno_Dragon_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Inferno_Dragon_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "+new-season-shocktober": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-shocktober/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "k-h-a-o-s": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-k-h-a-o-s/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Executioner_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Executioner_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Royal_Recruits_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Recruits_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Bats_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Bats_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Royal_Ghost_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Royal_Ghost_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mega_Knight_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Mega_Knight_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Giant_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Giant_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "10th-anniversary": {
+    "url": "https://supercell.com/en/games/clashroyale/blog/news/new-season-10th-anniversary/",
+    "method": "publisher",
+    "reliability": "primary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Electro_Dragon_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Electro_Dragon_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Firecracker_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Firecracker_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Mortar_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Mortar_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Furnace_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Furnace_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Cage_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Cage_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Drill_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Drill_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Goblin_Barrel_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Goblin_Barrel_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Giant_Snowball_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Giant_Snowball_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Baby_Dragon_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Baby_Dragon_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Battle_Ram_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Battle_Ram_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Cannon_Evolution": {
+    "url": "https://liquipedia.net/clashroyale/Cannon_Evolution",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Goblins": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Goblins",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Giant": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Giant",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Balloon": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Balloon",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Wizard": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Wizard",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Mini_P.E.K.K.A.": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Mini_P.E.K.K.A.",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Dark_Prince": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Dark_Prince",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Bowler": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Bowler",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Ice_Golem": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Ice_Golem",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Mega_Minion": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Mega_Minion",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Hero_Magic_Archer": {
+    "url": "https://liquipedia.net/clashroyale/Hero_Magic_Archer",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "wiki-Spirit_Empress": {
+    "url": "https://liquipedia.net/clashroyale/Spirit_Empress",
+    "method": "table_and_description",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "giant-evolution-november": {
+    "url": "https://royaleapi.com/blog/giant-evolution-november-2026",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "mirror-evolution-november": {
+    "url": "https://royaleapi.com/blog/mirror-evolution-november-2026",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "electro-giant-evolution-october": {
+    "url": "https://royaleapi.com/blog/electro-giant-evolution-october-2026",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "princess-evolution-june": {
+    "url": "https://royaleapi.com/blog/princess-evolution-june-2026",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "hero-electro-wizard-october": {
+    "url": "https://royaleapi.com/blog/hero-electro-wizard-october-2026",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "hero-berserker-august": {
+    "url": "https://royaleapi.com/blog/hero-berserker-august-2026",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "hero-ice-wizard-september": {
+    "url": "https://royaleapi.com/blog/hero-ice-wizard-september-2026",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  },
+  "barbarian-king-december": {
+    "url": "https://royaleapi.com/blog/barbarian-king-december-2026",
+    "method": "analysis",
+    "reliability": "secondary",
+    "consulted": "2026-12-25",
+    "patch": null
+  }
+}

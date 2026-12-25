@@ -1,0 +1,4593 @@
+{
+  "attributes_including_explicit_inheritance": {
+    "building_damage": 1,
+    "damage": 50,
+    "death_damage": 4,
+    "deploy": 25,
+    "duration": 1,
+    "first_hit": 3,
+    "hp": 47,
+    "interval": 43,
+    "lifetime": 2,
+    "mobility": 166,
+    "pattern": 190,
+    "projectile_range": 2,
+    "projectiles": 2,
+    "radius": 11,
+    "reach": 48,
+    "reported_dps": 24,
+    "shield_hp": 2,
+    "speed": 43,
+    "targets": 192,
+    "tower_damage": 5,
+    "units": 161,
+    "waves": 3,
+    "width": 2
+  },
+  "cards_without_cost": [
+    "Mirror",
+    "Tower Princess",
+    "Cannoneer",
+    "Dagger Duchess",
+    "Royal Chef"
+  ],
+  "cases": {
+    "air beatdown": {
+      "cards": [
+        "Lava Hound",
+        "Balloon",
+        "Mega Minion",
+        "Skeleton Dragons",
+        "Guards",
+        "Tombstone",
+        "Arrows",
+        "Fireball"
+      ],
+      "matches": [
+        "Lava Hound",
+        "Balloon",
+        "Mega Minion",
+        "Skeleton Dragons"
+      ],
+      "probe": "air"
+    },
+    "bait": {
+      "cards": [
+        "Goblin Barrel",
+        "Princess",
+        "Goblin Gang",
+        "Knight",
+        "Inferno Tower",
+        "Rocket",
+        "The Log",
+        "Ice Spirit"
+      ],
+      "matches": [
+        "Goblin Barrel",
+        "Princess",
+        "Goblin Gang"
+      ],
+      "probe": "bait"
+    },
+    "beatdown": {
+      "cards": [
+        "Golem",
+        "Night Witch",
+        "Baby Dragon",
+        "Lumberjack",
+        "Mega Minion",
+        "Tornado",
+        "Lightning",
+        "Barbarian Barrel"
+      ],
+      "matches": [
+        "Golem"
+      ],
+      "probe": "tanking"
+    },
+    "bridge spam": {
+      "cards": [
+        "P.E.K.K.A",
+        "Battle Ram",
+        "Bandit",
+        "Royal Ghost",
+        "Magic Archer",
+        "Electro Wizard",
+        "Poison",
+        "Zap"
+      ],
+      "matches": [
+        "Battle Ram",
+        "Bandit",
+        "Royal Ghost"
+      ],
+      "probe": "pressure"
+    },
+    "control": {
+      "cards": [
+        "Graveyard",
+        "Poison",
+        "Baby Dragon",
+        "Ice Wizard",
+        "Tornado",
+        "Tombstone",
+        "Knight",
+        "Barbarian Barrel"
+      ],
+      "matches": [
+        "Poison",
+        "Ice Wizard",
+        "Tornado"
+      ],
+      "probe": "area_control"
+    },
+    "cycle": {
+      "cards": [
+        "Hog Rider",
+        "Ice Golem",
+        "Skeletons",
+        "Ice Spirit",
+        "Musketeer",
+        "Cannon",
+        "Fireball",
+        "The Log"
+      ],
+      "matches": [
+        "Ice Golem",
+        "Skeletons",
+        "Ice Spirit"
+      ],
+      "probe": "cycle"
+    },
+    "hybrid": {
+      "cards": [
+        "Mortar",
+        "Miner",
+        "Minion Horde",
+        "Goblin Gang",
+        "Spear Goblins",
+        "Bats",
+        "Fireball",
+        "The Log"
+      ],
+      "matches": [
+        "Mortar",
+        "Miner"
+      ],
+      "probe": "objective"
+    },
+    "siege": {
+      "cards": [
+        "X-Bow",
+        "Tesla",
+        "Archers",
+        "Knight",
+        "Skeletons",
+        "Ice Spirit",
+        "Fireball",
+        "The Log"
+      ],
+      "matches": [
+        "X-Bow"
+      ],
+      "probe": "siege"
+    },
+    "spell cycle": {
+      "cards": [
+        "Rocket",
+        "The Log",
+        "Tornado",
+        "Ice Wizard",
+        "Knight",
+        "Tesla",
+        "Skeletons",
+        "Ice Spirit"
+      ],
+      "matches": [
+        "Rocket",
+        "The Log"
+      ],
+      "probe": "chip"
+    },
+    "split": {
+      "cards": [
+        "Royal Recruits",
+        "Royal Hogs",
+        "Flying Machine",
+        "Zappies",
+        "Goblin Cage",
+        "Fireball",
+        "Barbarian Barrel",
+        "Arrows"
+      ],
+      "matches": [
+        "Royal Recruits",
+        "Royal Hogs",
+        "Zappies"
+      ],
+      "probe": "split_pressure"
+    },
+    "swarm": {
+      "cards": [
+        "Minion Horde",
+        "Skeleton Army",
+        "Goblin Gang",
+        "Miner",
+        "Skeleton Barrel",
+        "Mortar",
+        "Zap",
+        "Fireball"
+      ],
+      "matches": [
+        "Minion Horde",
+        "Skeleton Army",
+        "Goblin Gang"
+      ],
+      "probe": "area"
+    }
+  },
+  "caution": "Field presence is not confirmation for a balance patch. Applicability varies by card.",
+  "champions": 9,
+  "inventory": 128,
+  "pilot": 22,
+  "pilot_sheets": {
+    "base": 22,
+    "evolution": 12,
+    "hero": 3
+  },
+  "profiles": {
+    "categories": {
+      "building": 18,
+      "spell": 26,
+      "tower": 4,
+      "troop": 144
+    },
+    "functional": 192,
+    "fundamental": 188,
+    "patch_links": {
+      "2026-12-08": 18,
+      "2026-12-16": 2,
+      "undated": 192
+    },
+    "rows": [
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Knight",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Knight",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Knight",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Archers",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Archers",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Goblins",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Goblins",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [
+          {
+            "change": {
+              "after": 867.0,
+              "before": 842.0,
+              "field": "damage",
+              "form": "base",
+              "id": 26000004,
+              "level": 11,
+              "source": "dec8",
+              "unit": "hp"
+            },
+            "field": "damage",
+            "table": 816
+          },
+          {
+            "change": {
+              "after": 3891.0,
+              "before": 3760.0,
+              "field": "hp",
+              "form": "base",
+              "id": 26000004,
+              "level": 11,
+              "source": "dec8",
+              "unit": "hp"
+            },
+            "field": "hp",
+            "table": 3760
+          }
+        ],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "P.E.K.K.A",
+        "revisions": 3,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "P.E.K.K.A",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [
+          "reported_dps_vs_nominal"
+        ],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Minions",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Balloon",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Balloon",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Witch",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Witch",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Barbarians",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Barbarians",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration"
+        ],
+        "name": "Golem",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Skeletons",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Skeletons",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration"
+        ],
+        "name": "Valkyrie",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration"
+        ],
+        "name": "Valkyrie",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Valkyrie",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Skeleton Army",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Skeleton Army",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Bomber",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Bomber",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Musketeer",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Musketeer",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Musketeer",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Baby Dragon",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Baby Dragon",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Prince",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Wizard",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Wizard",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Wizard",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Mini P.E.K.K.A",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Mini P.E.K.K.A",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Spear Goblins",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Giant Skeleton",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Hog Rider",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [
+          "reported_dps_vs_nominal"
+        ],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Minion Horde",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [
+          "reported_dps_vs_nominal"
+        ],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Minion Horde",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Ice Wizard",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Ice Wizard",
+        "revisions": 3,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Royal Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Royal Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Guards",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Princess",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Princess",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Dark Prince",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Dark Prince",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Three Musketeers",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Lava Hound",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Ice Spirit",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Ice Spirit",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Fire Spirit",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Miner",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Sparky",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Bowler",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Bowler",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Lumberjack",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Lumberjack",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Battle Ram",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Battle Ram",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Inferno Dragon",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Inferno Dragon",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Ice Golem",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Ice Golem",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Mega Minion",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Mega Minion",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Dart Goblin",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Dart Goblin",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Goblin Gang",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Electro Wizard",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Electro Wizard",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Elite Barbarians",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Elite Barbarians",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Hunter",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Hunter",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Executioner",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Executioner",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Bandit",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Royal Recruits",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Royal Recruits",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Night Witch",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [
+          "reported_dps_vs_nominal"
+        ],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Bats",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Bats",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Royal Ghost",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Royal Ghost",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Ram Rider",
+        "revisions": 2,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Zappies",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Rascals",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Cannon Cart",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Mega Knight",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Mega Knight",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "interval"
+        ],
+        "name": "Skeleton Barrel",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [
+          "units"
+        ],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Skeleton Barrel",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Flying Machine",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "interval"
+        ],
+        "name": "Wall Breakers",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "interval"
+        ],
+        "name": "Wall Breakers",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Royal Hogs",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Royal Hogs",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Goblin Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Goblin Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Fisherman",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Magic Archer",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Magic Archer",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Electro Dragon",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Electro Dragon",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Firecracker",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Firecracker",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [
+          "ability_cost"
+        ],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Mighty Miner",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Elixir Golem",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Battle Healer",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Skeleton King",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius"
+        ],
+        "name": "Archer Queen",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [
+          "ability_cost"
+        ],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [
+          "units",
+          "pattern"
+        ],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Archer Queen",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Golden Knight",
+        "revisions": 2,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Monk",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Skeleton Dragons",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Mother Witch",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Electro Spirit",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Electro Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Electro Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Phoenix",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Little Prince",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Goblin Demolisher",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Goblin Machine",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Suspicious Bush",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Goblinstein",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Rune Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Berserker",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Berserker",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Boss Bandit",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Ronin",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [
+          "pattern"
+        ],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Minion Giant",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Barbarian King",
+        "revisions": 3,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Cannon",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Cannon",
+        "revisions": 1,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [
+          {
+            "api": 4,
+            "field": "cost",
+            "source": "descriptions",
+            "value": 5
+          }
+        ],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [
+          "cost_conflict"
+        ],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Goblin Hut",
+        "revisions": 1,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Mortar",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Mortar",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Inferno Tower",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Bomb Tower",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Barbarian Hut",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Tesla",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Tesla",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Elixir Collector",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "X-Bow",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Tombstone",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Tombstone",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Furnace",
+        "revisions": 1,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Furnace",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Goblin Cage",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Goblin Cage",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Goblin Drill",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "hp",
+          "radius"
+        ],
+        "name": "Goblin Drill",
+        "revisions": 0,
+        "type": "building"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "reach"
+        ],
+        "name": "Fireball",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "reach"
+        ],
+        "name": "Arrows",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Rage",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Rocket",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "hp",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Goblin Barrel",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 2,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "hp",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Goblin Barrel",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Freeze",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Mirror",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Mirror",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Lightning",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "reach"
+        ],
+        "name": "Zap",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Zap",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Poison",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "hp",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Graveyard",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "The Log",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Tornado",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "damage",
+          "hp",
+          "interval",
+          "reach",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Clone",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "reach"
+        ],
+        "name": "Earthquake",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Barbarian Barrel",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "hero",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius"
+        ],
+        "name": "Barbarian Barrel",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Heal Spirit",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Giant Snowball",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "evolution",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Giant Snowball",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "reach"
+        ],
+        "name": "Royal Delivery",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Void",
+        "revisions": 3,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Goblin Curse",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 1,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach",
+          "speed"
+        ],
+        "name": "Spirit Empress",
+        "revisions": 0,
+        "type": "troop"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "hp",
+          "interval",
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "radius",
+          "reach"
+        ],
+        "name": "Vines",
+        "revisions": 0,
+        "type": "spell"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": true,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "duration",
+          "radius"
+        ],
+        "name": "Tower Princess",
+        "revisions": 0,
+        "type": "tower"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Cannoneer",
+        "revisions": 0,
+        "type": "tower"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Dagger Duchess",
+        "revisions": 0,
+        "type": "tower"
+      },
+      {
+        "activation_gaps": [],
+        "conflicts": [],
+        "detailed": false,
+        "entities": 0,
+        "form": "base",
+        "functional_profile": true,
+        "fundamental_gaps": [],
+        "inapplicable": [
+          "speed"
+        ],
+        "missing_metrics": [
+          "damage",
+          "duration",
+          "hp",
+          "interval",
+          "radius",
+          "reach"
+        ],
+        "name": "Royal Chef",
+        "revisions": 2,
+        "type": "tower"
+      }
+    ],
+    "source_links": {
+      "+game-update-new-tower-troop-royal-chef": 1,
+      "+june-update-2026": 2,
+      "+new-season-honor-and-exile": 1,
+      "+new-season-king-vs-king": 2,
+      "+new-season-minion-academy": 1,
+      "+new-season-shocktober": 2,
+      "+october-balance-changes-2": 1,
+      "10th-anniversary": 1,
+      "api": 192,
+      "balloon-festival": 1,
+      "barbarian-king-december": 1,
+      "dec16": 2,
+      "dec8": 18,
+      "descriptions": 1,
+      "electro-giant-evolution-october": 1,
+      "empress": 1,
+      "fire-and-ice": 2,
+      "furnace": 2,
+      "giant-evolution-november": 1,
+      "hero-berserker-august": 1,
+      "hero-electro-wizard-october": 1,
+      "hero-ice-wizard-september": 1,
+      "hero-valk": 1,
+      "heroic-holidays": 2,
+      "horde": 1,
+      "horde-review": 1,
+      "k-h-a-o-s": 2,
+      "midnight-mischief": 2,
+      "minion-giant": 1,
+      "mirror-evolution-november": 1,
+      "princess-evolution-june": 1,
+      "queen": 2,
+      "reroll": 1,
+      "reroll-values": 1,
+      "siege-and-swish": 2,
+      "tesla-pulse": 1,
+      "types": 134,
+      "valk-review": 1,
+      "vines": 1,
+      "when-hogs-fly": 1,
+      "wiki-Archer_Queen": 2,
+      "wiki-Archers": 2,
+      "wiki-Archers_Evolution": 1,
+      "wiki-Arrows": 1,
+      "wiki-Baby_Dragon": 2,
+      "wiki-Baby_Dragon_Evolution": 1,
+      "wiki-Balloon": 2,
+      "wiki-Bandit": 1,
+      "wiki-Barbarian_Barrel": 2,
+      "wiki-Barbarian_Hut": 1,
+      "wiki-Barbarians": 2,
+      "wiki-Barbarians_Evolution": 1,
+      "wiki-Bats": 2,
+      "wiki-Bats_Evolution": 1,
+      "wiki-Battle_Healer": 1,
+      "wiki-Battle_Ram": 2,
+      "wiki-Battle_Ram_Evolution": 1,
+      "wiki-Berserker": 2,
+      "wiki-Bomb_Tower": 1,
+      "wiki-Bomber": 2,
+      "wiki-Bomber_Evolution": 1,
+      "wiki-Boss_Bandit": 1,
+      "wiki-Bowler": 2,
+      "wiki-Cannon": 2,
+      "wiki-Cannon_Cart": 1,
+      "wiki-Cannon_Evolution": 1,
+      "wiki-Cannoneer": 1,
+      "wiki-Clone": 1,
+      "wiki-Dagger_Duchess": 1,
+      "wiki-Dark_Prince": 2,
+      "wiki-Dart_Goblin": 2,
+      "wiki-Dart_Goblin_Evolution": 1,
+      "wiki-Earthquake": 1,
+      "wiki-Electro_Dragon": 2,
+      "wiki-Electro_Dragon_Evolution": 1,
+      "wiki-Electro_Giant": 2,
+      "wiki-Electro_Spirit": 1,
+      "wiki-Electro_Wizard": 2,
+      "wiki-Elite_Barbarians": 2,
+      "wiki-Elixir_Collector": 1,
+      "wiki-Elixir_Golem": 1,
+      "wiki-Executioner": 2,
+      "wiki-Executioner_Evolution": 1,
+      "wiki-Fire_Spirit": 1,
+      "wiki-Fireball": 1,
+      "wiki-Firecracker": 2,
+      "wiki-Firecracker_Evolution": 1,
+      "wiki-Fisherman": 1,
+      "wiki-Flying_Machine": 1,
+      "wiki-Freeze": 1,
+      "wiki-Furnace_Evolution": 1,
+      "wiki-Giant": 3,
+      "wiki-Giant_Skeleton": 1,
+      "wiki-Giant_Snowball": 2,
+      "wiki-Giant_Snowball_Evolution": 1,
+      "wiki-Goblin_Barrel": 2,
+      "wiki-Goblin_Barrel_Evolution": 1,
+      "wiki-Goblin_Cage": 2,
+      "wiki-Goblin_Cage_Evolution": 1,
+      "wiki-Goblin_Curse": 1,
+      "wiki-Goblin_Demolisher": 1,
+      "wiki-Goblin_Drill": 2,
+      "wiki-Goblin_Drill_Evolution": 1,
+      "wiki-Goblin_Gang": 1,
+      "wiki-Goblin_Giant": 2,
+      "wiki-Goblin_Giant_Evolution": 1,
+      "wiki-Goblin_Hut": 1,
+      "wiki-Goblin_Machine": 1,
+      "wiki-Goblins": 2,
+      "wiki-Goblinstein": 1,
+      "wiki-Golden_Knight": 1,
+      "wiki-Golem": 1,
+      "wiki-Graveyard": 1,
+      "wiki-Guards": 1,
+      "wiki-Heal_Spirit": 1,
+      "wiki-Hero_Balloon": 1,
+      "wiki-Hero_Bowler": 1,
+      "wiki-Hero_Dark_Prince": 1,
+      "wiki-Hero_Giant": 1,
+      "wiki-Hero_Goblins": 1,
+      "wiki-Hero_Ice_Golem": 1,
+      "wiki-Hero_Knight": 1,
+      "wiki-Hero_Magic_Archer": 1,
+      "wiki-Hero_Mega_Minion": 1,
+      "wiki-Hero_Mini_P.E.K.K.A.": 1,
+      "wiki-Hero_Musketeer": 1,
+      "wiki-Hero_Wizard": 1,
+      "wiki-Hog_Rider": 1,
+      "wiki-Hunter": 2,
+      "wiki-Hunter_Evolution": 1,
+      "wiki-Ice_Golem": 2,
+      "wiki-Ice_Spirit": 2,
+      "wiki-Ice_Spirit_Evolution": 1,
+      "wiki-Ice_Wizard": 2,
+      "wiki-Inferno_Dragon": 2,
+      "wiki-Inferno_Dragon_Evolution": 1,
+      "wiki-Inferno_Tower": 1,
+      "wiki-Knight": 3,
+      "wiki-Knight_Evolution": 1,
+      "wiki-Lava_Hound": 1,
+      "wiki-Lightning": 1,
+      "wiki-Little_Prince": 1,
+      "wiki-Lumberjack": 2,
+      "wiki-Lumberjack_Evolution": 1,
+      "wiki-Magic_Archer": 2,
+      "wiki-Mega_Knight": 2,
+      "wiki-Mega_Knight_Evolution": 1,
+      "wiki-Mega_Minion": 2,
+      "wiki-Mighty_Miner": 1,
+      "wiki-Miner": 1,
+      "wiki-Mini_P.E.K.K.A.": 2,
+      "wiki-Minion_Horde": 2,
+      "wiki-Minion_Horde_Evolution": 1,
+      "wiki-Minions": 1,
+      "wiki-Mirror": 2,
+      "wiki-Monk": 1,
+      "wiki-Mortar": 2,
+      "wiki-Mortar_Evolution": 1,
+      "wiki-Mother_Witch": 1,
+      "wiki-Musketeer": 3,
+      "wiki-Musketeer_Evolution": 1,
+      "wiki-Night_Witch": 1,
+      "wiki-P.E.K.K.A.": 2,
+      "wiki-P.E.K.K.A._Evolution": 1,
+      "wiki-Phoenix": 1,
+      "wiki-Poison": 1,
+      "wiki-Prince": 1,
+      "wiki-Princess": 2,
+      "wiki-Rage": 1,
+      "wiki-Ram_Rider": 1,
+      "wiki-Rascals": 1,
+      "wiki-Rocket": 1,
+      "wiki-Ronin": 1,
+      "wiki-Royal_Delivery": 1,
+      "wiki-Royal_Ghost": 2,
+      "wiki-Royal_Ghost_Evolution": 1,
+      "wiki-Royal_Giant": 2,
+      "wiki-Royal_Giant_Evolution": 1,
+      "wiki-Royal_Hogs": 2,
+      "wiki-Royal_Hogs_Evolution": 1,
+      "wiki-Royal_Recruits": 2,
+      "wiki-Royal_Recruits_Evolution": 1,
+      "wiki-Rune_Giant": 1,
+      "wiki-Skeleton_Army": 2,
+      "wiki-Skeleton_Army_Evolution": 1,
+      "wiki-Skeleton_Barrel": 2,
+      "wiki-Skeleton_Barrel_Evolution": 1,
+      "wiki-Skeleton_Dragons": 1,
+      "wiki-Skeleton_King": 1,
+      "wiki-Skeletons": 2,
+      "wiki-Skeletons_Evolution": 1,
+      "wiki-Sparky": 1,
+      "wiki-Spear_Goblins": 1,
+      "wiki-Spirit_Empress": 1,
+      "wiki-Suspicious_Bush": 1,
+      "wiki-Tesla": 2,
+      "wiki-Tesla_Evolution": 1,
+      "wiki-The_Log": 1,
+      "wiki-Tombstone": 2,
+      "wiki-Tornado": 1,
+      "wiki-Tower_Princess": 1,
+      "wiki-Valkyrie": 3,
+      "wiki-Valkyrie_Evolution": 1,
+      "wiki-Void": 1,
+      "wiki-Wall_Breakers": 2,
+      "wiki-Wall_Breakers_Evolution": 1,
+      "wiki-Witch": 2,
+      "wiki-Witch_Evolution": 1,
+      "wiki-Wizard": 3,
+      "wiki-Wizard_Evolution": 1,
+      "wiki-X-Bow": 1,
+      "wiki-Zap": 2,
+      "wiki-Zap_Evolution": 1,
+      "wiki-Zappies": 1
+    },
+    "total": 192
+  },
+  "release": "2026-12-25",
+  "sheets": {
+    "base": 128,
+    "evolution": 46,
+    "hero": 18
+  },
+  "sheets_with_effect_parameters": {
+    "ability_cost": 4,
+    "attack_slow_pct": 1,
+    "cooldown": 1,
+    "damage": 5,
+    "duration": 8,
+    "movement_slow_pct": 2,
+    "radius": 3,
+    "reach": 4,
+    "reduction_pct": 1,
+    "threshold_pct": 1,
+    "tower_damage": 3,
+    "uses": 1
+  },
+  "sheets_with_entity_data": 8,
+  "sheets_with_hypotheses": 2,
+  "signals": {
+    "base": 128,
+    "evolution": 46,
+    "hero": 18
+  },
+  "sources": 219,
+  "total_sheets": 192,
+  "types": {
+    "building": 12,
+    "spell": 21,
+    "tower": 4,
+    "troop": 91
+  }
+}

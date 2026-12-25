@@ -30,3 +30,7 @@ __pycache__/
 !knowledge/*/rules.json
 !knowledge/*/semantics.json
 !knowledge/*/types.json
+!knowledge/*/profiles.json
+!knowledge/*/revisions.json
+!knowledge/*/schema.json
+!reports/phase4b-coverage.json

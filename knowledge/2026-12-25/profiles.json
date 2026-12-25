@@ -1,0 +1,3663 @@
+{
+  "26000000": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "tank",
+    "mechanic": "absorver golpes na frente de aliados",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      },
+      "hero": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Knight"
+  },
+  "26000001": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "spread",
+    "mechanic": "dupla de tiro à distância",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "range",
+        "role": "support",
+        "source": "wiki-Archers_Evolution",
+        "mechanic": "tiro reforçado a distância adequada",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Archers_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "single",
+      "units": 2
+    },
+    "roles": [
+      "support",
+      "split_pressure",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "spell"
+    ],
+    "source": "wiki-Archers",
+    "sample": {
+      "hp": 304,
+      "damage": 112,
+      "interval": 0.9,
+      "reported_dps": 124,
+      "reach": 5.0,
+      "speed": 60
+    }
+  },
+  "26000002": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "surround",
+    "mechanic": "cercar em combate corpo a corpo",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "banner",
+        "role": "distraction",
+        "source": "midnight-mischief",
+        "mechanic": "reforços após a última morte antes de expirar o estandarte",
+        "children": [
+          "Banner",
+          "Goblin reinforcements"
+        ],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Hero_Goblins"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 4
+    },
+    "roles": [
+      "distraction",
+      "cycle",
+      "bait",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "spell"
+    ],
+    "source": "wiki-Goblins"
+  },
+  "26000003": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "escort",
+    "mechanic": "avançar sobre estruturas absorvendo fogo",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "threshold",
+        "role": "support",
+        "source": "+new-season-king-vs-king",
+        "mechanic": "após sofrer dano deixa trilha de Fúria ampliada pelos golpes",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "giant-evolution-november"
+        }
+      },
+      "hero": {
+        "condition": "range",
+        "role": "interruption",
+        "source": "heroic-holidays",
+        "mechanic": "arremessa tropa de maior vida para outra rota e atordoa",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Hero_Giant"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "tanking"
+    ],
+    "risks": [
+      "support",
+      "diversion"
+    ],
+    "source": "wiki-Giant",
+    "sample": {
+      "hp": 3968,
+      "damage": 253,
+      "interval": 1.5,
+      "reported_dps": 168,
+      "reach": 1.2,
+      "speed": 45
+    }
+  },
+  "26000004": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "contact",
+    "mechanic": "golpes pesados em contato",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-P.E.K.K.A."
+  },
+  "26000005": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "focus",
+    "mechanic": "concentrar três atacantes voadores",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Minions"
+  },
+  "26000006": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "contact",
+    "mechanic": "bombardear estruturas e deixar bomba ao morrer",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "proximity",
+        "role": "pressure",
+        "source": "balloon-festival",
+        "mechanic": "lança soldados no alvo próximo com impacto e combate no chão",
+        "children": [
+          "Skeletroopers"
+        ],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Hero_Balloon"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "air",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "pressure"
+    ],
+    "risks": [
+      "diversion",
+      "movement_control"
+    ],
+    "source": "wiki-Balloon",
+    "sample": {
+      "hp": 1676,
+      "damage": 640,
+      "interval": 2.0,
+      "reported_dps": 320,
+      "reach": 0.1,
+      "speed": 60,
+      "death_damage": 240
+    }
+  },
+  "26000007": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "screen",
+    "mechanic": "atacar à distância e gerar escolta",
+    "children": [
+      "Skeletons"
+    ],
+    "forms": {
+      "evolution": {
+        "condition": "marked_death",
+        "role": "tanking",
+        "source": "wiki-Witch_Evolution",
+        "mechanic": "recupera vida com a morte de esqueletos",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Witch_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "swarm_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Witch"
+  },
+  "26000008": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "surround",
+    "mechanic": "concentrar espadas em alvo cercado",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "contact",
+        "role": "pressure",
+        "source": "wiki-Barbarians_Evolution",
+        "mechanic": "aceleração após acertar golpes",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Barbarians_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 5
+    },
+    "roles": [
+      "heavy_defense",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "spell",
+      "cheap_removal"
+    ],
+    "source": "wiki-Barbarians",
+    "trade": "area_spell_if_lethal"
+  },
+  "26000009": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "escort",
+    "mechanic": "explodir e dividir ao morrer",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Golem"
+  },
+  "26000010": {
+    "deployment": "deploy",
+    "pressure": "none",
+    "condition": "lure",
+    "mechanic": "desviar com três corpos frágeis",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "contact",
+        "role": "heavy_defense",
+        "source": "wiki-Skeletons_Evolution",
+        "mechanic": "multiplicação a cada ataque até limite",
+        "children": [
+          "Skeleton copies"
+        ],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Skeletons_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 3
+    },
+    "roles": [
+      "distraction",
+      "cycle",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "timing"
+    ],
+    "source": "wiki-Skeletons",
+    "sample": {
+      "hp": 81,
+      "damage": 81,
+      "interval": 1.1,
+      "reported_dps": 73,
+      "reach": 0.5,
+      "speed": 90
+    }
+  },
+  "26000011": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "surround",
+    "mechanic": "atingir inimigos ao redor",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      },
+      "hero": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Valkyrie"
+  },
+  "26000012": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "surround",
+    "mechanic": "saturar um alvo por número",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "general",
+        "role": "sustained_pressure",
+        "source": "wiki-Skeleton_Army_Evolution",
+        "mechanic": "esqueletos derrotados viram fantasmas enquanto o general sobreviver",
+        "children": [
+          "General",
+          "Ghosts"
+        ],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Skeleton_Army_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 15
+    },
+    "roles": [
+      "heavy_defense",
+      "bait",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "spell"
+    ],
+    "source": "wiki-Skeleton_Army",
+    "sample": {
+      "hp": 81,
+      "damage": 81,
+      "interval": 1.1,
+      "reported_dps": 73,
+      "reach": 0.5,
+      "speed": 90
+    }
+  },
+  "26000013": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "screen",
+    "mechanic": "lançar bombas atrás da linha de frente",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "align",
+        "role": "chip",
+        "source": "wiki-Bomber_Evolution",
+        "mechanic": "bomba quica após primeiro impacto",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Bomber_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "cycle",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Bomber",
+    "sample": {
+      "hp": 304,
+      "damage": 225,
+      "interval": 1.8,
+      "reported_dps": 125,
+      "reach": 4.5,
+      "speed": 60
+    }
+  },
+  "26000014": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "screen",
+    "mechanic": "tiro longo contra alvo único",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "range",
+        "role": "heavy_defense",
+        "source": "wiki-Musketeer_Evolution",
+        "mechanic": "munição inicial de longo alcance",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Musketeer_Evolution"
+        }
+      },
+      "hero": {
+        "condition": "placement",
+        "role": "area_control",
+        "source": "wiki-Hero_Musketeer",
+        "mechanic": "implanta torre de curto alcance à frente",
+        "children": [
+          "Turret"
+        ],
+        "parameter": {
+          "value": 3,
+          "source": "wiki-Hero_Musketeer"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "spell"
+    ],
+    "source": "wiki-Musketeer",
+    "sample": {
+      "hp": 721,
+      "damage": 217,
+      "interval": 1.0,
+      "reported_dps": 217,
+      "reach": 6.0,
+      "speed": 60
+    }
+  },
+  "26000015": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "cluster",
+    "mechanic": "sopro aéreo sobre grupo",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "proximity",
+        "role": "support",
+        "source": "+october-balance-changes-2",
+        "mechanic": "acelera avanço aliado",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Baby_Dragon_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "air",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "position"
+    ],
+    "source": "wiki-Baby_Dragon",
+    "sample": {
+      "hp": 1152,
+      "damage": 161,
+      "interval": 1.5,
+      "reported_dps": 107,
+      "reach": 3.5,
+      "speed": 90
+    }
+  },
+  "26000016": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "runway",
+    "mechanic": "carregar após deslocamento livre",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "heavy_defense",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "reset"
+    ],
+    "source": "wiki-Prince",
+    "sample": {
+      "hp": 1920,
+      "damage": 391,
+      "interval": 1.4,
+      "reported_dps": 279,
+      "reach": 1.6,
+      "speed": 60
+    }
+  },
+  "26000017": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "cluster",
+    "mechanic": "explosões à distância sobre grupos",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "shield",
+        "role": "area_control",
+        "source": "wiki-Wizard_Evolution",
+        "mechanic": "ruptura do escudo provoca explosão",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Wizard_Evolution"
+        }
+      },
+      "hero": {
+        "condition": "ability",
+        "role": "area_control",
+        "source": "fire-and-ice",
+        "mechanic": "voa temporariamente e lança tornados de fogo",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Hero_Wizard"
+        },
+        "active_mobility": "air"
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Wizard",
+    "sample": {
+      "hp": 755,
+      "damage": 281,
+      "interval": 1.4,
+      "reported_dps": 200,
+      "reach": 5.5,
+      "speed": 60
+    }
+  },
+  "26000018": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "contact",
+    "mechanic": "golpe concentrado de curta distância",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "charge",
+        "role": "heavy_defense",
+        "source": "heroic-holidays",
+        "mechanic": "consome panquecas acumuladas para subir de nível",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Hero_Mini_P.E.K.K.A."
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "heavy_defense",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "movement_control"
+    ],
+    "source": "wiki-Mini_P.E.K.K.A."
+  },
+  "26000019": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "screen",
+    "mechanic": "lanças à distância",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "single",
+      "units": 3
+    },
+    "roles": [
+      "cycle",
+      "bait",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "spell"
+    ],
+    "source": "wiki-Spear_Goblins"
+  },
+  "26000020": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "death_zone",
+    "mechanic": "deixar bomba temporizada ao morrer",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "tanking",
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "position"
+    ],
+    "source": "wiki-Giant_Skeleton"
+  },
+  "26000021": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "contact",
+    "mechanic": "saltar rio e buscar estruturas",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Hog_Rider"
+  },
+  "26000022": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "focus",
+    "mechanic": "concentrar fogo sem perder o grupo para área",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Minion_Horde",
+    "trade": "area_spell_if_lethal"
+  },
+  "26000023": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "cluster",
+    "mechanic": "desacelerar no impacto e atingir ao entrar",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "slowed_by_caster",
+        "role": "interruption",
+        "source": "+new-season-minion-academy",
+        "mechanic": "ativação prepara congelamento para alvos desacelerados pelo próprio mago",
+        "children": [
+          "Snowman"
+        ],
+        "parameter": {
+          "value": 2,
+          "source": "hero-ice-wizard-september"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "support"
+    ],
+    "source": "wiki-Ice_Wizard"
+  },
+  "26000024": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "range",
+    "mechanic": "canhão de longo alcance contra estruturas",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "contact",
+        "role": "swarm_control",
+        "source": "wiki-Royal_Giant_Evolution",
+        "mechanic": "recuo ao disparar afasta tropas próximas",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Royal_Giant_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "pressure"
+    ],
+    "risks": [
+      "diversion",
+      "support"
+    ],
+    "source": "wiki-Royal_Giant"
+  },
+  "26000025": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "surround",
+    "mechanic": "escudos separam primeira barreira da vida",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 3
+    },
+    "roles": [
+      "distraction",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "position"
+    ],
+    "source": "wiki-Guards",
+    "sample": {
+      "hp": 81,
+      "damage": 117,
+      "interval": 1.0,
+      "reported_dps": 117,
+      "reach": 1.6,
+      "speed": 90,
+      "shield_hp": 256
+    }
+  },
+  "26000026": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "range",
+    "mechanic": "disparar de fora do alcance de parte das defesas",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "timing",
+        "role": "area_control",
+        "source": "+june-update-2026",
+        "mechanic": "flecha gelada periódica e gelo na morte",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "princess-evolution-june"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "chip",
+      "bait",
+      "swarm_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Princess",
+    "sample": {
+      "hp": 261,
+      "damage": 168,
+      "interval": 3.0,
+      "reported_dps": 56,
+      "reach": 9.0,
+      "speed": 60
+    }
+  },
+  "26000027": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "runway",
+    "mechanic": "investida em área com escudo",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "runway",
+        "role": "pressure",
+        "source": "siege-and-swish",
+        "mechanic": "desmonta com dano em área e empurrão, rinoceronte investe contra estruturas",
+        "children": [
+          "Rhino"
+        ],
+        "parameter": {
+          "value": 3,
+          "source": "wiki-Hero_Dark_Prince"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "swarm_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "reset",
+      "diversion"
+    ],
+    "source": "wiki-Dark_Prince"
+  },
+  "26000028": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "spread",
+    "mechanic": "distribuir três atiradoras entre rotas com baionetas para combate próximo",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "single",
+      "units": 3
+    },
+    "roles": [
+      "split_pressure",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "area",
+      "cheap_removal"
+    ],
+    "source": "when-hogs-fly",
+    "trade": "area_spell_if_clustered"
+  },
+  "26000029": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "escort",
+    "mechanic": "ao morrer libera atacantes voadores",
+    "children": [
+      "Lava Pups"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "air",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "tanking",
+      "objective"
+    ],
+    "risks": [
+      "support",
+      "timing"
+    ],
+    "source": "wiki-Lava_Hound",
+    "sample": {
+      "hp": 3581,
+      "damage": 53,
+      "interval": 1.3,
+      "reported_dps": 40,
+      "reach": 3.5,
+      "speed": 45
+    }
+  },
+  "26000030": {
+    "deployment": "deploy",
+    "pressure": "none",
+    "condition": "jump",
+    "mechanic": "sacrificar no salto para congelar",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "jump",
+        "role": "area_control",
+        "source": "wiki-Ice_Spirit_Evolution",
+        "mechanic": "congelamento repetido após salto",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Ice_Spirit_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "cycle",
+      "interruption",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Ice_Spirit"
+  },
+  "26000031": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "jump",
+    "mechanic": "explodir no salto",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "cycle",
+      "swarm_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Fire_Spirit"
+  },
+  "26000032": {
+    "deployment": "tunnel",
+    "pressure": "independent",
+    "condition": "placement",
+    "mechanic": "emergir no ponto escolhido",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Miner"
+  },
+  "26000033": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "charge",
+    "mechanic": "carregar tiro explosivo entre disparos",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "heavy_defense",
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "reset",
+      "support"
+    ],
+    "source": "wiki-Sparky",
+    "sample": {
+      "hp": 1451,
+      "damage": 1331,
+      "interval": 4.0,
+      "reported_dps": 332,
+      "reach": 5.0,
+      "speed": 45
+    }
+  },
+  "26000034": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "align",
+    "mechanic": "rolar pedra que empurra alvos elegíveis",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "range",
+        "role": "chip",
+        "source": "siege-and-swish",
+        "mechanic": "fica parado para arremessos longos",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Hero_Bowler"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "line",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "diversion"
+    ],
+    "source": "wiki-Bowler"
+  },
+  "26000035": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "death_zone",
+    "mechanic": "deixar Fúria na morte",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "death_zone",
+        "role": "sustained_pressure",
+        "source": "wiki-Lumberjack_Evolution",
+        "mechanic": "continua lutando como fantasma na Fúria",
+        "children": [
+          "Ghost"
+        ],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Lumberjack_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "timing"
+    ],
+    "source": "wiki-Lumberjack",
+    "sample": {
+      "hp": 1282,
+      "damage": 256,
+      "interval": 0.8,
+      "reported_dps": 320,
+      "reach": 0.7,
+      "speed": 120
+    }
+  },
+  "26000036": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "runway",
+    "mechanic": "investida e liberação da dupla ao quebrar",
+    "children": [
+      "Barbarians"
+    ],
+    "forms": {
+      "evolution": {
+        "condition": "contact",
+        "role": "pressure",
+        "source": "dec8",
+        "mechanic": "ricochete após impacto permite nova investida",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Battle_Ram_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "impact",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "objective"
+    ],
+    "risks": [
+      "reset",
+      "diversion"
+    ],
+    "source": "wiki-Battle_Ram"
+  },
+  "26000037": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "lock",
+    "mechanic": "feixe cresce no mesmo alvo",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "lock",
+        "role": "heavy_defense",
+        "source": "wiki-Inferno_Dragon_Evolution",
+        "mechanic": "mantém carga temporariamente entre alvos",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Inferno_Dragon_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "air",
+      "targets": "both",
+      "pattern": "ramp",
+      "units": 1
+    },
+    "roles": [
+      "heavy_defense",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "reset",
+      "diversion"
+    ],
+    "source": "wiki-Inferno_Dragon"
+  },
+  "26000038": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "lure",
+    "mechanic": "atrair enquanto caminha e desacelerar ao morrer",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "proximity",
+        "role": "interruption",
+        "source": "fire-and-ice",
+        "mechanic": "ondas de frio desaceleram e congelam",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Hero_Ice_Golem"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "kite",
+      "tanking",
+      "cycle"
+    ],
+    "risks": [
+      "position",
+      "solo_pressure"
+    ],
+    "source": "wiki-Ice_Golem"
+  },
+  "26000039": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "contact",
+    "mechanic": "golpe aéreo próximo",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "lowest_max_hp",
+        "role": "pressure",
+        "source": "midnight-mischief",
+        "mechanic": "teleporta para inimigo de menor vida máxima",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Hero_Mega_Minion"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "air",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "position"
+    ],
+    "source": "wiki-Mega_Minion"
+  },
+  "26000040": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "range",
+    "mechanic": "tiros rápidos de longe",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Dart_Goblin"
+  },
+  "26000041": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "spread",
+    "mechanic": "três de contato e três lanceiros com alcance aéreo",
+    "children": [
+      "Goblins",
+      "Spear Goblins"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "mixed",
+      "pattern": "single",
+      "units": 6
+    },
+    "roles": [
+      "bait",
+      "distraction",
+      "split_pressure"
+    ],
+    "risks": [
+      "area",
+      "spell"
+    ],
+    "source": "wiki-Goblin_Gang"
+  },
+  "26000042": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "split_targets",
+    "mechanic": "entrada com choque e dois raios atordoantes",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "proximity",
+        "role": "interruption",
+        "source": "+new-season-shocktober",
+        "mechanic": "paralisa dois inimigos próximos",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "hero-electro-wizard-october"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "multi",
+      "units": 1
+    },
+    "roles": [
+      "interruption",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Electro_Wizard"
+  },
+  "26000043": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "contact",
+    "mechanic": "dupla veloz de contato",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "range",
+        "role": "support",
+        "source": "k-h-a-o-s",
+        "mechanic": "lanças periódicas deixam caminho de Fúria",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "dec8"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 2
+    },
+    "roles": [
+      "pressure",
+      "heavy_defense",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "area"
+    ],
+    "source": "wiki-Elite_Barbarians"
+  },
+  "26000044": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "close",
+    "mechanic": "concentrar projéteis a curta distância",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Hunter"
+  },
+  "26000045": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "align",
+    "mechanic": "machado atravessa na ida e na volta",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "close",
+        "role": "swarm_control",
+        "source": "wiki-Executioner_Evolution",
+        "mechanic": "dano reforçado e empurrão a curta distância",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Executioner_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "line",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "diversion"
+    ],
+    "source": "wiki-Executioner"
+  },
+  "26000046": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "dash_gap",
+    "mechanic": "arrancada protegida a distância adequada",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "position"
+    ],
+    "source": "wiki-Bandit",
+    "sample": {
+      "hp": 906,
+      "damage": 194,
+      "interval": 1.0,
+      "reported_dps": 194,
+      "reach": 0.75,
+      "speed": 90
+    }
+  },
+  "26000047": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "spread",
+    "mechanic": "linha larga com escudos",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "shield",
+        "role": "pressure",
+        "source": "wiki-Royal_Recruits_Evolution",
+        "mechanic": "passam a carregar após perder escudo",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Royal_Recruits_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 6
+    },
+    "roles": [
+      "split_pressure",
+      "tanking",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "position"
+    ],
+    "source": "wiki-Royal_Recruits"
+  },
+  "26000048": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "escort",
+    "mechanic": "gerar apoio aéreo",
+    "children": [
+      "Bats"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "support",
+      "spell"
+    ],
+    "source": "wiki-Night_Witch"
+  },
+  "26000049": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "focus",
+    "mechanic": "concentrar atacantes aéreos frágeis",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "contact",
+        "role": "sustained_pressure",
+        "source": "wiki-Bats_Evolution",
+        "mechanic": "recuperam vida ao atacar",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Bats_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "air",
+      "targets": "both",
+      "pattern": "single",
+      "units": 5
+    },
+    "roles": [
+      "cycle",
+      "heavy_defense",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "spell"
+    ],
+    "source": "wiki-Bats",
+    "sample": {
+      "hp": 81,
+      "damage": 81,
+      "interval": 1.2,
+      "reported_dps": 62,
+      "reach": 1.2,
+      "speed": 120
+    }
+  },
+  "26000050": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "stealth",
+    "mechanic": "recuperar invisibilidade sem atacar",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "stealth",
+        "role": "pressure",
+        "source": "wiki-Royal_Ghost_Evolution",
+        "mechanic": "ao se revelar causa dano e invoca dupla",
+        "children": [
+          "Souldiers"
+        ],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Royal_Ghost_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "swarm_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "timing"
+    ],
+    "source": "wiki-Royal_Ghost",
+    "sample": {
+      "hp": 1210,
+      "damage": 261,
+      "interval": 1.8,
+      "reported_dps": 145,
+      "reach": 1.2,
+      "speed": 90
+    }
+  },
+  "26000051": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "runway",
+    "mechanic": "montaria investe e cavaleira restringe movimento de tropas inclusive aéreas",
+    "children": [
+      "Rider"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "pressure",
+      "area_control"
+    ],
+    "risks": [
+      "reset",
+      "diversion"
+    ],
+    "source": "wiki-Ram_Rider",
+    "secondary_targets": "both"
+  },
+  "26000052": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "spread",
+    "mechanic": "escalonar tiros atordoantes",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "single",
+      "units": 3
+    },
+    "roles": [
+      "interruption",
+      "split_pressure",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "area"
+    ],
+    "source": "wiki-Zappies",
+    "trade": "area_spell_if_lethal"
+  },
+  "26000053": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "screen",
+    "mechanic": "garoto à frente e duas atiradoras antiaéreas",
+    "children": [
+      "Rascal Boy",
+      "Rascal Girls"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "mixed",
+      "pattern": "single",
+      "units": 3
+    },
+    "roles": [
+      "tanking",
+      "support"
+    ],
+    "risks": [
+      "area",
+      "spell"
+    ],
+    "source": "wiki-Rascals"
+  },
+  "26000054": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "range",
+    "mechanic": "ao atingir metade da vida vira construção",
+    "children": [
+      "Cannon"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Cannon_Cart"
+  },
+  "26000055": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "jump",
+    "mechanic": "impacto na implantação e saltos entre alvos",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "contact",
+        "role": "interruption",
+        "source": "wiki-Mega_Knight_Evolution",
+        "mechanic": "arremessa alvo para trás",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Mega_Knight_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "position"
+    ],
+    "source": "wiki-Mega_Knight"
+  },
+  "26000056": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "contact",
+    "mechanic": "soltar carga ao romper",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Skeleton_Barrel"
+  },
+  "26000057": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "range",
+    "mechanic": "disparar do ar a longa distância",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "air",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "pressure",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Flying_Machine",
+    "sample": {
+      "hp": 614,
+      "damage": 171,
+      "interval": 1.1,
+      "reported_dps": 155,
+      "reach": 6.0,
+      "speed": 90
+    }
+  },
+  "26000058": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "contact",
+    "mechanic": "explodir no contato com estrutura",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Wall_Breakers"
+  },
+  "26000059": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "spread",
+    "mechanic": "dividir atacantes de estruturas",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Royal_Hogs"
+  },
+  "26000060": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "escort",
+    "mechanic": "levar lanceiros que também atingem o ar e descem na morte",
+    "children": [
+      "Spear Goblins"
+    ],
+    "forms": {
+      "evolution": {
+        "condition": "threshold",
+        "role": "sustained_pressure",
+        "source": "wiki-Goblin_Giant_Evolution",
+        "mechanic": "gera goblins após perder vida",
+        "children": [
+          "Goblins"
+        ],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Goblin_Giant_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "tanking"
+    ],
+    "risks": [
+      "diversion",
+      "support"
+    ],
+    "source": "wiki-Goblin_Giant",
+    "secondary_targets": "both"
+  },
+  "26000061": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "hook",
+    "mechanic": "puxar tropa terrestre ou ancorar em construção",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "kite",
+      "interruption",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Fisherman"
+  },
+  "26000062": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "align",
+    "mechanic": "perfurar em linha até a torre",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "ability",
+        "role": "distraction",
+        "source": "10th-anniversary",
+        "mechanic": "recuo com isca e próximo tiro triplo",
+        "children": [
+          "Decoy"
+        ],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Hero_Magic_Archer"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "line",
+      "units": 1
+    },
+    "roles": [
+      "chip",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "spell"
+    ],
+    "source": "wiki-Magic_Archer",
+    "sample": {
+      "hp": 529,
+      "damage": 143,
+      "interval": 1.1,
+      "reported_dps": 130,
+      "reach": 7.0,
+      "speed": 60
+    }
+  },
+  "26000063": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "chain",
+    "mechanic": "encadear choques atordoantes",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "chain",
+        "role": "swarm_control",
+        "source": "wiki-Electro_Dragon_Evolution",
+        "mechanic": "raio continua saltando entre alvos próximos",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Electro_Dragon_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "air",
+      "targets": "both",
+      "pattern": "multi",
+      "units": 1
+    },
+    "roles": [
+      "interruption",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "support"
+    ],
+    "source": "wiki-Electro_Dragon"
+  },
+  "26000064": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "align",
+    "mechanic": "recuar ao disparar fragmentos além do alvo",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "align",
+        "role": "area_control",
+        "source": "wiki-Firecracker_Evolution",
+        "mechanic": "fragmentos deixam dano persistente",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Firecracker_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "chip",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Firecracker"
+  },
+  "26000065": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "lock",
+    "mechanic": "dano crescente e habilidade de trocar rota deixando explosivo",
+    "children": [
+      "Bomb"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "ramp",
+      "units": 1
+    },
+    "roles": [
+      "heavy_defense",
+      "pressure",
+      "direct_defense"
+    ],
+    "risks": [
+      "reset",
+      "diversion"
+    ],
+    "source": "wiki-Mighty_Miner"
+  },
+  "26000067": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "escort",
+    "mechanic": "dividir duas vezes concedendo elixir ao adversário",
+    "children": [
+      "Elixir Golemites",
+      "Blobs"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "tanking"
+    ],
+    "risks": [
+      "support",
+      "timing"
+    ],
+    "source": "wiki-Elixir_Golem"
+  },
+  "26000068": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "allies",
+    "mechanic": "curar aliados próximos ao atacar",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "tanking",
+      "direct_defense"
+    ],
+    "risks": [
+      "support",
+      "position"
+    ],
+    "source": "wiki-Battle_Healer"
+  },
+  "26000069": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "souls",
+    "mechanic": "acumular almas para invocação manual",
+    "children": [
+      "Skeletons"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "timing"
+    ],
+    "source": "wiki-Skeleton_King",
+    "parameter": {
+      "value": 2,
+      "source": "wiki-Skeleton_King"
+    }
+  },
+  "26000072": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "ability",
+    "mechanic": "camuflar e acelerar ataques sob ativação",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Archer_Queen"
+  },
+  "26000074": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "chain",
+    "mechanic": "habilidade de arrancadas encadeadas",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "diversion"
+    ],
+    "source": "wiki-Golden_Knight",
+    "parameter": {
+      "value": 1,
+      "source": "wiki-Golden_Knight"
+    }
+  },
+  "26000077": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "reflect",
+    "mechanic": "combo com empurrão e habilidade de reflexão",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "tanking",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Monk",
+    "parameter": {
+      "value": 1,
+      "source": "wiki-Monk"
+    }
+  },
+  "26000080": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "spread",
+    "mechanic": "dupla aérea com dano em área",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "air",
+      "targets": "both",
+      "pattern": "area",
+      "units": 2
+    },
+    "roles": [
+      "swarm_control",
+      "split_pressure",
+      "direct_defense"
+    ],
+    "risks": [
+      "area",
+      "spell"
+    ],
+    "source": "wiki-Skeleton_Dragons",
+    "sample": {
+      "hp": 560,
+      "damage": 142,
+      "interval": 2.0,
+      "reported_dps": 71,
+      "reach": 3.5,
+      "speed": 90
+    }
+  },
+  "26000083": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "marked_death",
+    "mechanic": "marcar vítimas para criar porcos na morte",
+    "children": [
+      "Cursed Hogs"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "timing"
+    ],
+    "source": "wiki-Mother_Witch"
+  },
+  "26000084": {
+    "deployment": "deploy",
+    "pressure": "none",
+    "condition": "chain",
+    "mechanic": "salto com choque em cadeia",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "multi",
+      "units": 1
+    },
+    "roles": [
+      "cycle",
+      "interruption",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Electro_Spirit"
+  },
+  "26000085": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "retaliation",
+    "mechanic": "retaliar contra atacantes próximos com choque",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "proximity",
+        "role": "support",
+        "source": "+new-season-shocktober",
+        "mechanic": "pulso expansivo reduz níveis inimigos",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "electro-giant-evolution-october"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "tanking"
+    ],
+    "risks": [
+      "diversion",
+      "support"
+    ],
+    "source": "wiki-Electro_Giant"
+  },
+  "26000087": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "egg",
+    "mechanic": "renascer se o ovo sobreviver",
+    "children": [
+      "Phoenix Egg",
+      "Reborn Phoenix"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "air",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "counterpush",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Phoenix"
+  },
+  "26000093": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "stationary",
+    "mechanic": "acelerar parado e convocar guarda por habilidade",
+    "children": [
+      "Guardian"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "heavy_defense",
+      "direct_defense"
+    ],
+    "risks": [
+      "reset",
+      "position"
+    ],
+    "source": "wiki-Little_Prince",
+    "parameter": {
+      "value": 3,
+      "source": "wiki-Little_Prince"
+    }
+  },
+  "26000095": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "threshold",
+    "mechanic": "com pouca vida corre para explodir em estrutura",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "swarm_control",
+      "pressure",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "diversion"
+    ],
+    "source": "wiki-Goblin_Demolisher"
+  },
+  "26000096": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "range",
+    "mechanic": "golpear no chão e lançar foguete secundário contra terra e ar à distância",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "diversion"
+    ],
+    "source": "wiki-Goblin_Machine",
+    "secondary_targets": "both"
+  },
+  "26000097": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "stealth",
+    "mechanic": "aproximar oculto até liberar dupla",
+    "children": [
+      "Bush Goblins"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "payload",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "bait"
+    ],
+    "risks": [
+      "spell",
+      "timing"
+    ],
+    "source": "wiki-Suspicious_Bush"
+  },
+  "26000099": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "link",
+    "mechanic": "monstro busca estruturas e doutor atordoa terra e ar com ligação elétrica manual",
+    "children": [
+      "Monster",
+      "Doctor"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "mixed",
+      "pattern": "multi",
+      "units": 2
+    },
+    "roles": [
+      "area_control",
+      "tanking"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Goblinstein",
+    "parameter": {
+      "value": 2,
+      "source": "wiki-Goblinstein"
+    }
+  },
+  "26000101": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "allies",
+    "mechanic": "encantar aliados próximos para dano periódico por ataques",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "buildings",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "tanking",
+      "support"
+    ],
+    "risks": [
+      "support",
+      "position"
+    ],
+    "source": "wiki-Rune_Giant"
+  },
+  "26000102": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "contact",
+    "mechanic": "golpear rapidamente em contato",
+    "children": [],
+    "forms": {
+      "hero": {
+        "condition": "ability",
+        "role": "heavy_defense",
+        "source": "k-h-a-o-s",
+        "mechanic": "janela de proteção e ataque acelerado",
+        "children": [],
+        "parameter": {
+          "value": 3,
+          "source": "hero-berserker-august"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "cycle",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "position"
+    ],
+    "source": "wiki-Berserker"
+  },
+  "26000103": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "dash_gap",
+    "mechanic": "arrancada e habilidade de recuo com nova aproximação",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "pressure",
+      "counterpush",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "diversion"
+    ],
+    "source": "wiki-Boss_Bandit",
+    "parameter": {
+      "value": 1,
+      "source": "wiki-Boss_Bandit"
+    }
+  },
+  "26000106": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "reflect",
+    "mechanic": "refletir periodicamente ataque corpo a corpo amplificado",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "counterpush",
+      "heavy_defense",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "diversion"
+    ],
+    "source": "+new-season-honor-and-exile"
+  },
+  "26000107": {
+    "deployment": "deploy",
+    "pressure": "independent",
+    "condition": "range",
+    "mechanic": "cuspir toxina à distância",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "air",
+      "targets": "buildings",
+      "pattern": "unknown",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "pressure"
+    ],
+    "risks": [
+      "diversion",
+      "support"
+    ],
+    "source": "minion-giant"
+  },
+  "26000108": {
+    "deployment": "deploy",
+    "pressure": "conditional",
+    "condition": "ability",
+    "mechanic": "cartas rivais alimentam Fúria e habilidade reúne tropas para golpe em área",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "area_control",
+      "pressure",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "barbarian-king-december",
+    "parameter": {
+      "value": 3,
+      "source": "barbarian-king-december"
+    }
+  },
+  "27000000": {
+    "deployment": "place",
+    "pressure": "none",
+    "condition": "lure",
+    "mechanic": "atrair e disparar contra terrestres",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "placement",
+        "role": "area_control",
+        "source": "dec8",
+        "mechanic": "barragem atrasada ao implantar",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Cannon_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "stationary",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "distraction",
+      "kite",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Cannon"
+  },
+  "27000001": {
+    "deployment": "place",
+    "pressure": "conditional",
+    "condition": "proximity",
+    "mechanic": "gerar lanceiros na presença de inimigos",
+    "children": [
+      "Spear Goblins"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "none",
+      "pattern": "none",
+      "units": 1
+    },
+    "roles": [
+      "distraction",
+      "sustained_pressure"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Goblin_Hut",
+    "cost_reading": {
+      "source": "descriptions",
+      "value": 5
+    }
+  },
+  "27000002": {
+    "deployment": "place",
+    "pressure": "independent",
+    "condition": "siege",
+    "mechanic": "bombardear além da distância mínima",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "siege",
+        "role": "pressure",
+        "source": "wiki-Mortar_Evolution",
+        "mechanic": "projétil transporta goblin",
+        "children": [
+          "Goblin"
+        ],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Mortar_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "stationary",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "support"
+    ],
+    "source": "wiki-Mortar"
+  },
+  "27000003": {
+    "deployment": "place",
+    "pressure": "none",
+    "condition": "lock",
+    "mechanic": "aumentar dano contínuo no mesmo alvo",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "both",
+      "pattern": "ramp",
+      "units": 1
+    },
+    "roles": [
+      "heavy_defense",
+      "distraction",
+      "direct_defense"
+    ],
+    "risks": [
+      "reset",
+      "diversion"
+    ],
+    "source": "wiki-Inferno_Tower"
+  },
+  "27000004": {
+    "deployment": "place",
+    "pressure": "none",
+    "condition": "cluster",
+    "mechanic": "bombardear e deixar explosivo na morte",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "ground",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "distraction",
+      "swarm_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Bomb_Tower"
+  },
+  "27000005": {
+    "deployment": "place",
+    "pressure": "conditional",
+    "condition": "lifetime",
+    "mechanic": "produzir ondas de combatentes",
+    "children": [
+      "Barbarians"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "none",
+      "pattern": "none",
+      "units": 1
+    },
+    "roles": [
+      "distraction",
+      "sustained_pressure"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Barbarian_Hut"
+  },
+  "27000006": {
+    "deployment": "place",
+    "pressure": "none",
+    "condition": "lure",
+    "mechanic": "ocultar enquanto ociosa",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Tesla"
+  },
+  "27000007": {
+    "deployment": "place",
+    "pressure": "none",
+    "condition": "lifetime",
+    "mechanic": "gerar elixir enquanto sobreviver",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "none",
+      "pattern": "none",
+      "units": 1
+    },
+    "roles": [
+      "economy"
+    ],
+    "risks": [
+      "spell",
+      "timing"
+    ],
+    "source": "wiki-Elixir_Collector"
+  },
+  "27000008": {
+    "deployment": "place",
+    "pressure": "independent",
+    "condition": "siege",
+    "mechanic": "sustentar tiro de cerco após fixar alvo",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "ground",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "support"
+    ],
+    "source": "wiki-X-Bow"
+  },
+  "27000009": {
+    "deployment": "place",
+    "pressure": "none",
+    "condition": "lure",
+    "mechanic": "gerar esqueletos periodicamente e ao cair",
+    "children": [
+      "Skeletons"
+    ],
+    "forms": {
+      "hero": {
+        "condition": "ability",
+        "role": "pressure",
+        "source": "+june-update-2026",
+        "mechanic": "sacrifica construção para invocar atacante de estruturas",
+        "children": [
+          "Tomb Queen"
+        ],
+        "parameter": {
+          "value": 6,
+          "source": "+june-update-2026"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "stationary",
+      "targets": "none",
+      "pattern": "none",
+      "units": 1
+    },
+    "roles": [
+      "distraction",
+      "kite"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "wiki-Tombstone"
+  },
+  "27000010": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "lifetime",
+    "mechanic": "andar e produzir espíritos de fogo",
+    "children": [
+      "Fire Spirit"
+    ],
+    "forms": {
+      "evolution": {
+        "condition": "contact",
+        "role": "sustained_pressure",
+        "source": "wiki-Furnace_Evolution",
+        "mechanic": "acelera produção enquanto ataca",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Furnace_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "sustained_pressure",
+      "direct_defense"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "source": "furnace"
+  },
+  "27000012": {
+    "deployment": "place",
+    "pressure": "conditional",
+    "condition": "lure",
+    "mechanic": "liberar lutador ao romper",
+    "children": [
+      "Goblin Brawler"
+    ],
+    "forms": {
+      "evolution": {
+        "condition": "proximity",
+        "role": "interruption",
+        "source": "wiki-Goblin_Cage_Evolution",
+        "mechanic": "captura tropa na jaula",
+        "children": [],
+        "parameter": {
+          "value": 1,
+          "source": "wiki-Goblin_Cage_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "stationary",
+      "targets": "none",
+      "pattern": "none",
+      "units": 1
+    },
+    "roles": [
+      "distraction",
+      "counterpush"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Goblin_Cage"
+  },
+  "27000013": {
+    "deployment": "tunnel",
+    "pressure": "independent",
+    "condition": "placement",
+    "mechanic": "emergir com dano local e gerar goblins também ao romper",
+    "children": [
+      "Goblins"
+    ],
+    "forms": {
+      "evolution": {
+        "condition": "threshold",
+        "role": "pressure",
+        "source": "wiki-Goblin_Drill_Evolution",
+        "mechanic": "reemerge ao perder vida perto de torre rival",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Goblin_Drill_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "stationary",
+      "targets": "none",
+      "pattern": "none",
+      "units": 1
+    },
+    "roles": [
+      "objective",
+      "pressure"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Goblin_Drill"
+  },
+  "28000000": {
+    "deployment": "cast",
+    "pressure": "independent",
+    "condition": "cluster",
+    "mechanic": "explosão com deslocamento",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Fireball"
+  },
+  "28000001": {
+    "deployment": "cast",
+    "pressure": "independent",
+    "condition": "cluster",
+    "mechanic": "cobrir área em ondas",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Arrows"
+  },
+  "28000002": {
+    "deployment": "cast",
+    "pressure": "supported",
+    "condition": "allies",
+    "mechanic": "acelerar aliados na área e causar dano inicial",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "area",
+      "units": "na"
+    },
+    "roles": [
+      "support",
+      "swarm_control"
+    ],
+    "risks": [
+      "timing",
+      "support"
+    ],
+    "source": "wiki-Rage"
+  },
+  "28000003": {
+    "deployment": "cast",
+    "pressure": "independent",
+    "condition": "predict",
+    "mechanic": "projetar impacto intenso de raio pequeno",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "area",
+      "units": "na"
+    },
+    "roles": [
+      "chip",
+      "heavy_defense"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Rocket"
+  },
+  "28000004": {
+    "deployment": "cast",
+    "pressure": "independent",
+    "condition": "placement",
+    "mechanic": "lançar três goblins ao ponto escolhido",
+    "children": [
+      "Goblins"
+    ],
+    "forms": {
+      "evolution": {
+        "condition": "placement",
+        "role": "split_pressure",
+        "source": "wiki-Goblin_Barrel_Evolution",
+        "mechanic": "segundo barril com iscas na outra rota",
+        "children": [
+          "Decoy Goblins"
+        ],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Goblin_Barrel_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "na",
+      "targets": "none",
+      "pattern": "none",
+      "units": "na"
+    },
+    "roles": [
+      "objective",
+      "bait"
+    ],
+    "risks": [
+      "spell",
+      "position",
+      "cheap_removal"
+    ],
+    "source": "wiki-Goblin_Barrel",
+    "trade": "area_spell_if_lethal"
+  },
+  "28000005": {
+    "deployment": "cast",
+    "pressure": "supported",
+    "condition": "allies",
+    "mechanic": "paralisar temporariamente defensores com dano",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "area",
+      "units": "na"
+    },
+    "roles": [
+      "interruption",
+      "support"
+    ],
+    "risks": [
+      "timing",
+      "support"
+    ],
+    "source": "wiki-Freeze"
+  },
+  "28000006": {
+    "deployment": "copy",
+    "pressure": "conditional",
+    "condition": "previous",
+    "mechanic": "repetir carta anterior elegível com nível adicional",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "previous",
+        "role": "replay",
+        "source": "+new-season-king-vs-king",
+        "mechanic": "copia evolução existente mesmo fora do slot ou repete base",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "mirror-evolution-november"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "na",
+      "targets": "conditional",
+      "pattern": "conditional",
+      "units": "na"
+    },
+    "roles": [
+      "replay"
+    ],
+    "risks": [
+      "timing",
+      "support"
+    ],
+    "source": "wiki-Mirror",
+    "cost_rule": {
+      "basis": "previous_eligible",
+      "extra": 1
+    }
+  },
+  "28000007": {
+    "deployment": "cast",
+    "pressure": "independent",
+    "condition": "highest_hp",
+    "mechanic": "atingir até três alvos de maior vida e atordoar",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "multi",
+      "units": "na"
+    },
+    "roles": [
+      "interruption",
+      "chip"
+    ],
+    "risks": [
+      "position",
+      "diversion"
+    ],
+    "source": "wiki-Lightning"
+  },
+  "28000008": {
+    "deployment": "cast",
+    "pressure": "conditional",
+    "condition": "timing",
+    "mechanic": "choque instantâneo em área",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Zap"
+  },
+  "28000009": {
+    "deployment": "cast",
+    "pressure": "independent",
+    "condition": "dwell",
+    "mechanic": "dano persistente na região",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "area",
+      "units": "na"
+    },
+    "roles": [
+      "area_control",
+      "chip"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Poison"
+  },
+  "28000010": {
+    "deployment": "cast",
+    "pressure": "supported",
+    "condition": "tank",
+    "mechanic": "invocar sucessivamente em área",
+    "children": [
+      "Skeletons"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "none",
+      "pattern": "none",
+      "units": "na"
+    },
+    "roles": [
+      "objective",
+      "sustained_pressure"
+    ],
+    "risks": [
+      "support",
+      "spell"
+    ],
+    "source": "wiki-Graveyard"
+  },
+  "28000011": {
+    "deployment": "roll",
+    "pressure": "independent",
+    "condition": "align",
+    "mechanic": "rolar empurrando tropas terrestres",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "ground",
+      "pattern": "line",
+      "units": "na"
+    },
+    "roles": [
+      "swarm_control",
+      "chip"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-The_Log"
+  },
+  "28000012": {
+    "deployment": "cast",
+    "pressure": "supported",
+    "condition": "align",
+    "mechanic": "puxar tropas para o centro",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "area",
+      "units": "na"
+    },
+    "roles": [
+      "area_control",
+      "support"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Tornado"
+  },
+  "28000013": {
+    "deployment": "cast",
+    "pressure": "supported",
+    "condition": "allies",
+    "mechanic": "duplicar aliados frágeis mantendo efeitos",
+    "children": [
+      "Clones"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "allies",
+      "pattern": "none",
+      "units": "na"
+    },
+    "roles": [
+      "support"
+    ],
+    "risks": [
+      "timing",
+      "area"
+    ],
+    "source": "wiki-Clone"
+  },
+  "28000014": {
+    "deployment": "cast",
+    "pressure": "independent",
+    "condition": "placement",
+    "mechanic": "ondas com dano específico a construções",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Earthquake"
+  },
+  "28000015": {
+    "deployment": "roll",
+    "pressure": "conditional",
+    "condition": "align",
+    "mechanic": "rolar e liberar combatente",
+    "children": [],
+    "forms": {
+      "hero": {
+        "detail": "pilot"
+      }
+    },
+    "source": "wiki-Barbarian_Barrel"
+  },
+  "28000016": {
+    "deployment": "deploy",
+    "pressure": "supported",
+    "condition": "allies",
+    "mechanic": "saltar e curar aliados próximos",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "ground",
+      "targets": "both",
+      "pattern": "area",
+      "units": 1
+    },
+    "roles": [
+      "cycle",
+      "support",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "support"
+    ],
+    "source": "wiki-Heal_Spirit"
+  },
+  "28000017": {
+    "deployment": "cast",
+    "pressure": "conditional",
+    "condition": "cluster",
+    "mechanic": "empurrar e desacelerar",
+    "children": [],
+    "forms": {
+      "evolution": {
+        "condition": "align",
+        "role": "area_control",
+        "source": "wiki-Giant_Snowball_Evolution",
+        "mechanic": "carrega tropas ao rolar e as solta adiante",
+        "children": [],
+        "parameter": {
+          "value": 2,
+          "source": "wiki-Giant_Snowball_Evolution"
+        }
+      }
+    },
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "area",
+      "units": "na"
+    },
+    "roles": [
+      "cycle",
+      "area_control"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Giant_Snowball"
+  },
+  "28000018": {
+    "deployment": "friendly_drop",
+    "pressure": "none",
+    "condition": "predict",
+    "mechanic": "impacto atrasado em território próprio",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Royal_Delivery"
+  },
+  "28000023": {
+    "deployment": "cast",
+    "pressure": "conditional",
+    "condition": "isolation",
+    "mechanic": "ondas mais fortes quando há poucos alvos",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "area",
+      "units": "na"
+    },
+    "roles": [
+      "area_control",
+      "chip"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "wiki-Void"
+  },
+  "28000024": {
+    "deployment": "cast",
+    "pressure": "supported",
+    "condition": "marked_death",
+    "mechanic": "amplificar dano e converter mortos em goblins",
+    "children": [
+      "Goblins"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "area",
+      "units": "na"
+    },
+    "roles": [
+      "support",
+      "area_control"
+    ],
+    "risks": [
+      "timing",
+      "support"
+    ],
+    "source": "wiki-Goblin_Curse"
+  },
+  "28000025": {
+    "deployment": "reserve",
+    "pressure": "conditional",
+    "condition": "reserve",
+    "mechanic": "3 elixires no chão contra terrestres ou 6 montada no ar contra terra e ar conforme reserva",
+    "children": [
+      "Dragon"
+    ],
+    "forms": {},
+    "facts": {
+      "mobility": "conditional",
+      "targets": "conditional",
+      "pattern": "conditional",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "pressure"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "source": "wiki-Spirit_Empress",
+    "cost_rule": {
+      "ground": 3,
+      "air": 6
+    }
+  },
+  "28000026": {
+    "deployment": "cast",
+    "pressure": "conditional",
+    "condition": "highest_hp",
+    "mechanic": "prender até três alvos de maior vida trazendo voadores ao chão",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "na",
+      "targets": "both",
+      "pattern": "multi",
+      "units": "na"
+    },
+    "roles": [
+      "interruption",
+      "area_control"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "source": "vines"
+  },
+  "159000000": {
+    "deployment": "preplaced",
+    "pressure": "none",
+    "condition": "range",
+    "mechanic": "disparo regular de torre",
+    "children": [],
+    "forms": {},
+    "source": "wiki-Tower_Princess"
+  },
+  "159000001": {
+    "deployment": "preplaced",
+    "pressure": "none",
+    "condition": "reload",
+    "mechanic": "tiro forte com intervalo longo",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "heavy_defense",
+      "direct_defense"
+    ],
+    "risks": [
+      "diversion",
+      "solo_pressure"
+    ],
+    "source": "wiki-Cannoneer"
+  },
+  "159000002": {
+    "deployment": "preplaced",
+    "pressure": "none",
+    "condition": "ammo",
+    "mechanic": "lançar estoque acumulado de adagas quando cheio",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "depletion"
+    ],
+    "source": "wiki-Dagger_Duchess"
+  },
+  "159000004": {
+    "deployment": "preplaced",
+    "pressure": "supported",
+    "condition": "allies",
+    "mechanic": "preparar panquecas para subir nível aliado",
+    "children": [],
+    "forms": {},
+    "facts": {
+      "mobility": "stationary",
+      "targets": "both",
+      "pattern": "single",
+      "units": 1
+    },
+    "roles": [
+      "support",
+      "area_control",
+      "direct_defense"
+    ],
+    "risks": [
+      "timing",
+      "support"
+    ],
+    "source": "+game-update-new-tower-troop-royal-chef"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "roles": {
+    "pressure": "Threat that may require a timely response before reaching an objective.",
+    "sustained_pressure": "Persistent threat while surviving or generating units.",
+    "split_pressure": "Can distribute threats between lanes with a suitable placement.",
+    "objective": "Plausible primary source of repeated tower damage in a supported plan.",
+    "chip": "Can contribute incremental tower damage without a full push.",
+    "support": "Can help another unit advance by engaging nearby threats.",
+    "tanking": "Can absorb incoming attacks while another unit acts.",
+    "counterpush": "Surviving defensive units may join a subsequent attack.",
+    "heavy_defense": "Potential to remove a durable target given enough attack time.",
+    "area_control": "Can constrain use of a location through damage or displacement.",
+    "swarm_control": "Potential to affect multiple low-health units.",
+    "distraction": "Can divert an eligible attacker from its original target.",
+    "kite": "Can induce a change in path with a suitable placement.",
+    "interruption": "May interrupt an action if timed during a susceptible state.",
+    "emergency": "Can intervene on short notice given the deployment delay.",
+    "cycle": "Low deployment commitment may permit faster hand rotation.",
+    "bait": "May draw out a limited opposing response needed elsewhere.",
+    "economy": "Produces elixir over time if protected.",
+    "replay": "Repeats an eligible play, subject to hand order.",
+    "direct_defense": "Can attack an approaching troop directly under the stated targeting restrictions."
+  },
+  "risks": {
+    "area": "Clustered units may be hit together.",
+    "position": "Value varies with placement or spacing.",
+    "timing": "Outcome depends on a short time window.",
+    "support": "May require other units to survive or connect.",
+    "diversion": "Can be diverted by another eligible target.",
+    "spell": "An opposing spell may remove or weaken the threat.",
+    "movement_control": "Displacement or slowing can prevent contact.",
+    "reset": "An interrupt may remove accumulated progress.",
+    "solo_pressure": "May have limited pressure without other threats.",
+    "cheap_removal": "A lower-cost area response could remove most of the investment if levels, overlap and timing permit.",
+    "depletion": "A burst of attackers can exhaust ammunition before replenishment."
+  },
+  "axes": {
+    "offense": [
+      "pressure",
+      "sustained_pressure",
+      "split_pressure",
+      "objective",
+      "chip",
+      "support",
+      "tanking",
+      "counterpush",
+      "bait"
+    ],
+    "defense": [
+      "heavy_defense",
+      "area_control",
+      "swarm_control",
+      "distraction",
+      "kite",
+      "interruption",
+      "emergency",
+      "tanking",
+      "direct_defense"
+    ],
+    "economy": [
+      "cycle",
+      "counterpush",
+      "bait",
+      "economy"
+    ],
+    "tactics": [
+      "split_pressure",
+      "distraction",
+      "kite",
+      "area_control",
+      "interruption",
+      "bait",
+      "replay"
+    ]
+  }
+}

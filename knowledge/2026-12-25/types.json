@@ -1,0 +1,426 @@
+{
+  "26000001": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000002": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000003": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000006": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000007": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000008": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000010": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000012": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000013": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000014": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000015": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000016": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000017": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000018": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000019": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000020": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000023": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000024": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000025": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000026": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000027": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000028": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000029": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000030": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000031": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000033": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000034": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000035": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000036": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000037": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000038": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000039": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000041": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000042": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000043": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000045": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000046": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000047": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000048": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000049": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000050": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000051": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000052": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000053": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000054": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000055": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000057": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000060": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000061": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000062": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000063": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000064": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000065": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000067": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000068": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000069": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000074": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000077": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000080": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000083": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000084": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000085": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000087": {
+    "type": "troop",
+    "source": "types"
+  },
+  "26000093": {
+    "type": "troop",
+    "source": "wiki-Little_Prince"
+  },
+  "26000095": {
+    "type": "troop",
+    "source": "wiki-Goblin_Demolisher"
+  },
+  "26000096": {
+    "type": "troop",
+    "source": "wiki-Goblin_Machine"
+  },
+  "26000097": {
+    "type": "troop",
+    "source": "wiki-Suspicious_Bush"
+  },
+  "26000099": {
+    "type": "troop",
+    "source": "wiki-Goblinstein"
+  },
+  "26000101": {
+    "type": "troop",
+    "source": "wiki-Rune_Giant"
+  },
+  "26000102": {
+    "type": "troop",
+    "source": "wiki-Berserker"
+  },
+  "26000103": {
+    "type": "troop",
+    "source": "wiki-Boss_Bandit"
+  },
+  "26000106": {
+    "type": "troop",
+    "source": "wiki-Ronin"
+  },
+  "26000107": {
+    "type": "troop",
+    "source": "minion-giant"
+  },
+  "26000108": {
+    "type": "troop",
+    "source": "queen"
+  },
+  "27000000": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000001": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000002": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000003": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000004": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000005": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000007": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000008": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000009": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000010": {
+    "type": "troop",
+    "source": "furnace"
+  },
+  "27000012": {
+    "type": "building",
+    "source": "types"
+  },
+  "27000013": {
+    "type": "building",
+    "source": "types"
+  },
+  "28000002": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000003": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000004": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000005": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000006": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000007": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000009": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000010": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000011": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000012": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000013": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000016": {
+    "type": "troop",
+    "source": "types"
+  },
+  "28000017": {
+    "type": "spell",
+    "source": "types"
+  },
+  "28000023": {
+    "type": "spell",
+    "source": "wiki-Void"
+  },
+  "28000024": {
+    "type": "spell",
+    "source": "wiki-Goblin_Curse"
+  },
+  "28000025": {
+    "type": "troop",
+    "source": "empress"
+  },
+  "28000026": {
+    "type": "spell",
+    "source": "vines"
+  },
+  "159000001": {
+    "type": "tower",
+    "source": "api"
+  },
+  "159000002": {
+    "type": "tower",
+    "source": "api"
+  },
+  "159000004": {
+    "type": "tower",
+    "source": "api"
+  }
+}

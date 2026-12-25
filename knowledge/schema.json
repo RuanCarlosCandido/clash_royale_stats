@@ -364,6 +364,468 @@
           "minimum": 1
         }
       }
+    },
+    "profile": {
+      "type": "object",
+      "required": [
+        "mechanic",
+        "children",
+        "condition",
+        "source",
+        "deployment",
+        "pressure",
+        "forms"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mechanic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "condition": {
+          "enum": [
+            "ability",
+            "align",
+            "allies",
+            "ammo",
+            "chain",
+            "charge",
+            "close",
+            "cluster",
+            "contact",
+            "dash_gap",
+            "death_zone",
+            "dwell",
+            "egg",
+            "escort",
+            "focus",
+            "highest_hp",
+            "hook",
+            "isolation",
+            "jump",
+            "lifetime",
+            "link",
+            "lock",
+            "lure",
+            "marked_death",
+            "placement",
+            "predict",
+            "previous",
+            "proximity",
+            "range",
+            "reflect",
+            "reload",
+            "reserve",
+            "retaliation",
+            "runway",
+            "screen",
+            "siege",
+            "souls",
+            "split_targets",
+            "spread",
+            "stationary",
+            "stealth",
+            "surround",
+            "tank",
+            "threshold",
+            "timing"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deployment": {
+          "enum": [
+            "cast",
+            "place",
+            "preplaced",
+            "deploy",
+            "tunnel",
+            "roll",
+            "friendly_drop",
+            "copy",
+            "reserve"
+          ]
+        },
+        "pressure": {
+          "enum": [
+            "independent",
+            "supported",
+            "conditional",
+            "none"
+          ]
+        },
+        "forms": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "hero": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "required": [
+                    "mechanic",
+                    "children",
+                    "condition",
+                    "source",
+                    "role"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "mechanic": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "children": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "uniqueItems": true
+                    },
+                    "condition": {
+                      "enum": [
+                        "ability",
+                        "banner",
+                        "charge",
+                        "lowest_max_hp",
+                        "placement",
+                        "proximity",
+                        "range",
+                        "runway",
+                        "slowed_by_caster"
+                      ]
+                    },
+                    "source": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "role": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "parameter": {
+                      "type": "object",
+                      "required": [
+                        "source",
+                        "value"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "source": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "value": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 10
+                        }
+                      }
+                    },
+                    "active_mobility": {
+                      "const": "air"
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "detail"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "detail": {
+                      "const": "pilot"
+                    }
+                  }
+                }
+              ]
+            },
+            "evolution": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "required": [
+                    "mechanic",
+                    "children",
+                    "condition",
+                    "source",
+                    "role"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "mechanic": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "children": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "uniqueItems": true
+                    },
+                    "condition": {
+                      "enum": [
+                        "align",
+                        "chain",
+                        "close",
+                        "contact",
+                        "death_zone",
+                        "general",
+                        "jump",
+                        "lock",
+                        "marked_death",
+                        "placement",
+                        "previous",
+                        "proximity",
+                        "range",
+                        "shield",
+                        "siege",
+                        "stealth",
+                        "threshold",
+                        "timing"
+                      ]
+                    },
+                    "source": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "role": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "parameter": {
+                      "type": "object",
+                      "required": [
+                        "source",
+                        "value"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "source": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "value": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 10
+                        }
+                      }
+                    },
+                    "active_mobility": {
+                      "const": "air"
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "detail"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "detail": {
+                      "const": "pilot"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "facts": {
+          "type": "object",
+          "required": [
+            "mobility",
+            "targets",
+            "pattern",
+            "units"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "mobility": {
+              "enum": [
+                "stationary",
+                "air",
+                "ground",
+                "na",
+                "conditional"
+              ]
+            },
+            "targets": {
+              "enum": [
+                "ground",
+                "both",
+                "buildings",
+                "none",
+                "allies",
+                "conditional",
+                "mixed"
+              ]
+            },
+            "pattern": {
+              "enum": [
+                "single",
+                "area",
+                "line",
+                "multi",
+                "none",
+                "ramp",
+                "payload",
+                "impact",
+                "conditional",
+                "unknown"
+              ]
+            },
+            "units": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "const": "na"
+                }
+              ]
+            }
+          }
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "risks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "parameter": {
+          "type": "object",
+          "required": [
+            "source",
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "value": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            }
+          }
+        },
+        "trade": {
+          "enum": [
+            "area_spell_if_lethal",
+            "area_spell_if_clustered"
+          ]
+        },
+        "secondary_targets": {
+          "const": "both"
+        },
+        "cost_rule": {
+          "enum": [
+            {
+              "basis": "previous_eligible",
+              "extra": 1
+            },
+            {
+              "ground": 3,
+              "air": 6
+            }
+          ]
+        },
+        "cost_reading": {
+          "type": "object",
+          "required": [
+            "source",
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "value": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            }
+          }
+        },
+        "sample": {
+          "type": "object",
+          "required": [
+            "hp",
+            "damage",
+            "interval",
+            "reported_dps",
+            "reach",
+            "speed"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "hp": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "damage": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "interval": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "reported_dps": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "reach": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "speed": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "shield_hp": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "death_damage": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            }
+          }
+        }
+      }
     }
   },
   "type": "object",
@@ -1173,6 +1635,81 @@
           }
         }
       }
+    },
+    "profiles": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/profile"
+      }
+    },
+    "revisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "form",
+          "field",
+          "unit",
+          "before",
+          "after",
+          "source",
+          "level"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "form": {
+            "enum": [
+              "base",
+              "hero",
+              "evolution"
+            ]
+          },
+          "field": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "enum": [
+              "seconds",
+              "hp",
+              "tiles",
+              "elixir"
+            ]
+          },
+          "before": {
+            "type": "number",
+            "minimum": 0
+          },
+          "after": {
+            "type": "number",
+            "minimum": 0
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "level": {
+            "const": 11
+          }
+        }
+      }
     }
+  },
+  "if": {
+    "properties": {
+      "release": {
+        "const": "2026-12-25"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "profiles",
+      "revisions"
+    ]
   }
 }

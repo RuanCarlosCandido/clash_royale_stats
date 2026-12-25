@@ -1,6 +1,7 @@
 """Read-only, versioned card knowledge. No network or match database imports."""
 
 import argparse
+import hashlib
 import json
 import sys
 from collections import Counter
@@ -9,16 +10,33 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
 
+from . import profiles
+
 ROOT = Path(__file__).resolve().parents[1] / "knowledge"
+FROZEN = {"2026-12-25": "f5be3b5b01e6167bb952589d981ee01cb600318b7a8ffdfcf6b3b2241ae78aa3"}
 FILES = ("catalog", "sources", "types", "taxonomy", "pilot", "rules", "semantics")
 
 
 def load(release: str | None = None) -> dict:
     version = release or max(p.name for p in ROOT.glob("????-??-??") if p.is_dir())
     folder = ROOT / date.fromisoformat(version).isoformat()
+    manifest = folder / "SHA256SUMS"
+    if version in FROZEN and hashlib.sha256(manifest.read_bytes()).hexdigest() != FROZEN[version]:
+        raise ValueError("Frozen manifest changed")
+    if version in FROZEN or manifest.exists():
+        entries = {}
+        for line in manifest.read_text().splitlines():
+            digest, name = line.split("  ")
+            entries[name] = digest
+        if set(entries) != {p.name for p in folder.glob("*.json")}:
+            raise ValueError("Frozen file list changed")
+        for name, digest in entries.items():
+            if hashlib.sha256((folder / name).read_bytes()).hexdigest() != digest:
+                raise ValueError(f"Frozen file changed: {name}")
+    keys = FILES + (("profiles", "revisions") if (folder / "profiles.json").exists() else ())
     return {
         "release": version,
-        **{key: json.loads((folder / f"{key}.json").read_text()) for key in FILES},
+        **{key: json.loads((folder / f"{key}.json").read_text()) for key in keys},
     }
 
 
@@ -27,7 +45,10 @@ def forms(card: dict) -> list[str]:
 
 
 def validate(data: dict) -> None:
-    schema = json.loads((ROOT / "schema.json").read_text())
+    contract = ROOT / "schema.json"
+    if data["release"] in FROZEN:
+        contract = ROOT / data["release"] / "schema.json"
+    schema = json.loads(contract.read_text())
     Draft202012Validator.check_schema(schema)
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
     problem = next(validator.iter_errors(data), None)
@@ -117,6 +138,9 @@ def validate(data: dict) -> None:
                 require("damage" in facts and "interval" in facts, "DPS lacks inputs")
                 if abs(facts["reported_dps"] - facts["damage"] / facts["interval"]) > 1:
                     require(bool(row.get("notes")), "Unexplained DPS discrepancy")
+
+    if "profiles" in data:
+        profiles.validate_profiles(data, inventory(data))
 
 
 def inventory(data: dict) -> list[dict]:
@@ -208,6 +232,9 @@ def view(data: dict, query: str, form: str | None = None) -> dict:
             "hypotheses": row.get("hypotheses", []),
             "notes": row.get("notes"),
         }
+    if "profiles" in data:
+        for key, sheet in out["sheets"].items():
+            profiles.resolve(data, item, key, sheet, refs)
     out["rules"] = [
         r
         for r in data["rules"]
@@ -235,15 +262,26 @@ def coverage(data: dict) -> dict:
             }
         )
         attributes.update(set(row["facts"]).union(row.get("inherit", [])))
+    expansion = {}
+    if "profiles" in data:
+        audit = profiles.audit(data, items, view)
+        expansion = {"profiles": audit, "pilot_sheets": counts}
+        counts = Counter(row["form"] for row in audit["rows"])
+        for p in data["profiles"].values():
+            if "facts" in p:
+                for _ in range(1 + len(p["forms"])):
+                    attributes.update(k for k, v in p["facts"].items() if v not in ("na", "unknown"))
+                attributes.update(p.get("sample", {}).keys())
     return {
         "release": data["release"],
         "inventory": len(items),
+        **expansion,
         "types": Counter(i["type"] for i in items),
         "champions": sum(i["champion"] for i in items),
         "signals": Counter(k for i in items for k in i["forms"]),
         "pilot": len(data["pilot"]),
         "sheets": counts,
-        "total_sheets": len(sheets),
+        "total_sheets": sum(counts.values()),
         "sheets_with_entity_data": sum(bool(r.get("entities")) for _, _, r in sheets),
         "sheets_with_hypotheses": sum(bool(r.get("hypotheses")) for _, _, r in sheets),
         "cards_without_cost": [i["name"] for i in items if "elixirCost" not in i],

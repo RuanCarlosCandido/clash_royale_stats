@@ -415,3 +415,17 @@ python -m clash_royale_stats knowledge export > exports/knowledge/knowledge.json
 Omit `--pilot` for the entire inventory. Omit `--form` to compare available forms.
 All knowledge commands read local files only. See the [data contract](knowledge/README.md),
 [JSON Schema](knowledge/schema.json) and [Portuguese pilot report](reports/phase4.md).
+
+## Phase 4B — Frozen card knowledge
+
+Pin the initial Phase 5 input to [2026-12-25](knowledge/2026-12-25/SHA256SUMS).
+See the [interpretation and limitations](reports/phase4b.md) and
+[per-form audit](reports/phase4b-coverage.json).
+
+```bash
+python -m clash_royale_stats knowledge --release 2026-12-25 validate
+python -m clash_royale_stats knowledge --release 2026-12-25 card "Mirror"
+python -m research.phase4b
+# Optional, reads private capture and two local databases. Keep its output private.
+python -m research.phase4b --local
+```

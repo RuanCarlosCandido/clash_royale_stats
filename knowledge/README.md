@@ -1,6 +1,6 @@
 # Card knowledge contract
 
-The seven JSON files in each ISO date directory form one release. JSON preserves
+The pilot release has seven JSON files. See the Phase 4B extension below. JSON preserves
 explicit types and arrays, supports review in Git and has a standard validation
 language. YAML implicit typing, deeply nested TOML and a separate SQLite import
 would add work for a small read-only snapshot. No generated export is authoritative.
@@ -78,3 +78,48 @@ containing a field once, including explicit inheritance. Effect counts are separ
    with existing snapshots or retain a version-specific reader and schema before
    a breaking change. Run the pinned CLI validation and pytest for each release.
    Review missingness, units and patch conflicts manually before publication.
+
+## Phase 4B extension (2026-12-25)
+
+Use `load("2026-12-25")`, `validate`, then `view` to resolve forms.
+The frozen schema adds two objects because pilot sheets require measured
+fields, known cycles and an explicit effect vocabulary. A qualitative
+description or a patch comparison cannot always meet those assumptions.
+The dated schema is the contract for the frozen export. The previous export
+remains valid against the root schema.
+
+* `profiles` is keyed by official decimal ID. For pilot entries, use the pilot
+  facts and independent form classifications. Other forms inherit only the
+  four qualitative primary facts in `facts` plus base deployment, cost and
+  context. Read these as the baseline before any activation. A delta describes
+  a conditional modification or reinforcement. Read its role and condition
+  together. The resolved role union indicates possible responsibilities.
+  Hero Wizard's flight applies during the ability. Tomb Queen replaces
+  Tombstone. Simultaneous availability cannot be inferred from the union.
+* `units` counts initial primary bodies, excluding payloads, spawns and spell
+  effects. A building or tower counts as one. `children` are local component
+  names linked by containment to the parent and form. A familiar name never
+  imports another card's stats. Pilot `entities` retain separate counts and
+  measurements. `mixed` means different bodies have different targeting,
+  `conditional` requires a state choice, `none` means no direct attack,
+  `na` is inapplicable and `unknown` is unresolved. Missing metrics in the
+  audit include cases where applicability still needs review.
+* `sample` is a level 11 table from the profile source. It never passes to
+  special forms. `parameter` describes cycles for evolution or elixir for
+  manual activation, with its own source. Read `revisions` as dated before/after
+  pairs. No automatic merge, no inference about subsequent versions. A patch
+  link is evidence for the specified field only. Coverage counts distinct
+  linked sheets per source and patch, excluding general rules. Links overlap.
+* `pressure` classifies the base opportunity. Independent means it can threaten
+  without an escort, supported means the plan relies on another unit, conditional
+  requires the indicated state, none records no independent pressure hypothesis.
+  Conditions name prerequisites such as a clear approach (runway), continuous
+  targeting (lock), alignment (align), available allies, or a previous play.
+  `direct_defense` uses primary troop targeting. `trade_hypothesis` requires
+  checking enemy cost, overlap, level and survival separately.
+* The manifest covers the nine data files and schema. Its own digest is pinned
+  in the reader. To correct a release, create a new date directory, leave the
+  old manifest intact, revise sources, schema and regression fixtures, regenerate
+  the manifest in that directory with `LC_ALL=C sha256sum *.json > SHA256SUMS`
+  and pin the new hash in FROZEN. Re-run audits with an explicit version.
+  Preserve the reader revision in Git alongside the data for exact replay.

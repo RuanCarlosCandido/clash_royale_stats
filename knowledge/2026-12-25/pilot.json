@@ -1,0 +1,1472 @@
+[
+  {
+    "id": 26000022,
+    "type": "troop",
+    "source": "wiki-Minion_Horde",
+    "facts": {
+      "units": 6,
+      "hp": 230,
+      "damage": 107,
+      "interval": 1.2,
+      "reach": 2.5,
+      "speed": 90,
+      "targets": "both",
+      "mobility": "air",
+      "pattern": "single",
+      "deploy": 1,
+      "reported_dps": 97,
+      "first_hit": 0.5
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "heavy_defense",
+      "counterpush",
+      "support",
+      "bait"
+    ],
+    "risks": [
+      "area",
+      "position",
+      "spell",
+      "timing",
+      "solo_pressure"
+    ],
+    "rationale": "Six separate attackers can focus on one target. Survivors may continue forward. Their shared location may expose several bodies to a single effect.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Minion_Horde_Evolution",
+        "cycles": 1,
+        "inherit": [
+          "units",
+          "hp",
+          "damage",
+          "interval",
+          "reach",
+          "speed",
+          "targets",
+          "mobility",
+          "pattern",
+          "deploy",
+          "first_hit",
+          "reported_dps"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "first_nonlethal_hit_per_unit",
+            "effects": [
+              "invulnerable",
+              "invisible",
+              "untargetable",
+              "status_immunity",
+              "movement_slow",
+              "attack_slow"
+            ],
+            "duration": 3,
+            "movement_slow_pct": 33,
+            "attack_slow_pct": 50,
+            "corroboration": "horde",
+            "note": "Only the struck survivor enters this state. No immunity is assumed before damage. Percentages are source labels, not interval multipliers. The publisher confirms the qualitative effect, not every detail.",
+            "source": "horde-review"
+          }
+        ],
+        "notes": "Published DPS conflicts with 107 damage per 1.2 s. Do not use 97 as validated DPS.",
+        "roles": [
+          "counterpush",
+          "heavy_defense"
+        ],
+        "risks": [
+          "area",
+          "timing",
+          "spell"
+        ],
+        "rationale": "Individual protection can change survival while lower movement and attack rates can delay the response.",
+        "hypotheses": [
+          "With matched levels and spacing, a nonlethal first hit may improve survival but delay damage during the protected window."
+        ]
+      }
+    },
+    "notes": "Published DPS conflicts with 107 damage per 1.2 s. Do not use 97 as validated DPS.",
+    "hypotheses": [
+      "With equal levels and equal exposure, spacing may change the fraction of surviving units after area damage."
+    ],
+    "other_levels": {
+      "10": {
+        "hp": 209,
+        "damage": 97
+      },
+      "12": {
+        "hp": 252,
+        "damage": 118
+      }
+    }
+  },
+  {
+    "id": 26000005,
+    "type": "troop",
+    "source": "wiki-Minions",
+    "facts": {
+      "units": 3,
+      "hp": 230,
+      "damage": 107,
+      "interval": 1.2,
+      "reach": 2.5,
+      "speed": 90,
+      "targets": "both",
+      "mobility": "air",
+      "pattern": "single",
+      "deploy": 1,
+      "reported_dps": 97,
+      "first_hit": 0.5
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "support",
+      "counterpush"
+    ],
+    "risks": [
+      "spell",
+      "area"
+    ],
+    "rationale": "Three mobile attackers can respond to either movement layer and move on after a defense.",
+    "forms": {},
+    "notes": "Published DPS conflicts with 107 damage per 1.2 s. Do not use 97 as validated DPS."
+  },
+  {
+    "id": 27000006,
+    "type": "building",
+    "source": "wiki-Tesla",
+    "facts": {
+      "hp": 1152,
+      "damage": 220,
+      "interval": 1.1,
+      "deploy": 1,
+      "reach": 5.5,
+      "lifetime": 30,
+      "targets": "both",
+      "mobility": "stationary",
+      "pattern": "single"
+    },
+    "mechanics": [
+      {
+        "trigger": "idle",
+        "effects": [
+          "hide"
+        ]
+      }
+    ],
+    "entities": [],
+    "roles": [
+      "kite",
+      "distraction",
+      "area_control"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "rationale": "A fixed target can alter the route of building seekers. Lifetime limits coverage.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Tesla_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "hp",
+          "damage",
+          "interval",
+          "deploy",
+          "reach",
+          "lifetime",
+          "targets",
+          "mobility",
+          "pattern"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "resurface",
+            "effects": [
+              "area_damage",
+              "stun"
+            ],
+            "duration": 0.5,
+            "radius": 6,
+            "damage": 148,
+            "corroboration": "tesla-pulse"
+          }
+        ],
+        "roles": [
+          "interruption",
+          "kite",
+          "area_control"
+        ],
+        "risks": [
+          "timing",
+          "position"
+        ],
+        "rationale": "Resurfacing can interrupt several attackers if the pulse coincides with their approach."
+      }
+    }
+  },
+  {
+    "id": 26000032,
+    "type": "troop",
+    "source": "wiki-Miner",
+    "facts": {
+      "units": 1,
+      "hp": 1210,
+      "damage": 194,
+      "interval": 1.3,
+      "reach": 1.2,
+      "speed": 90,
+      "targets": "ground",
+      "mobility": "ground",
+      "pattern": "single",
+      "deploy": 1,
+      "tower_damage": 49
+    },
+    "mechanics": [
+      {
+        "trigger": "deployment",
+        "effects": [
+          "burrow"
+        ]
+      }
+    ],
+    "entities": [],
+    "roles": [
+      "objective",
+      "chip",
+      "tanking",
+      "pressure"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "rationale": "Remote deployment permits targeted tower access or absorbing attacks for another unit.",
+    "forms": {}
+  },
+  {
+    "id": 28000000,
+    "type": "spell",
+    "source": "wiki-Fireball",
+    "facts": {
+      "damage": 688,
+      "radius": 2.5,
+      "tower_damage": 207,
+      "targets": "both",
+      "pattern": "area"
+    },
+    "mechanics": [
+      {
+        "trigger": "impact",
+        "effects": [
+          "knockback"
+        ],
+        "note": "Pushback documented in the change history. Target eligibility and current distance unverified."
+      }
+    ],
+    "entities": [],
+    "roles": [
+      "swarm_control",
+      "chip",
+      "support"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "rationale": "A circular impact can reach several targets. Value depends on spacing.",
+    "forms": {},
+    "other_levels": {
+      "10": {
+        "damage": 626,
+        "tower_damage": 188
+      },
+      "12": {
+        "damage": 755,
+        "tower_damage": 227
+      }
+    }
+  },
+  {
+    "id": 28000008,
+    "type": "spell",
+    "source": "wiki-Zap",
+    "facts": {
+      "damage": 192,
+      "radius": 2.5,
+      "tower_damage": 58,
+      "targets": "both",
+      "pattern": "area"
+    },
+    "mechanics": [
+      {
+        "trigger": "impact",
+        "effects": [
+          "stun"
+        ],
+        "duration": 0.5
+      }
+    ],
+    "entities": [],
+    "roles": [
+      "interruption",
+      "swarm_control",
+      "cycle",
+      "emergency"
+    ],
+    "risks": [
+      "timing"
+    ],
+    "rationale": "A short stun can interrupt a susceptible action at low elixir commitment.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Zap_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "targets",
+          "pattern"
+        ],
+        "facts": {
+          "waves": 2
+        },
+        "mechanics": [
+          {
+            "trigger": "first_strike",
+            "effects": [
+              "stun",
+              "area_damage"
+            ],
+            "duration": 0.5,
+            "radius": 2.5,
+            "damage": 192,
+            "tower_damage": 58
+          },
+          {
+            "trigger": "second_strike",
+            "effects": [
+              "stun",
+              "area_damage"
+            ],
+            "duration": 0.5,
+            "radius": 3,
+            "damage": 192,
+            "tower_damage": 58
+          }
+        ],
+        "notes": "Impact-specific values are recorded separately. No combined stun duration inferred.",
+        "roles": [
+          "interruption",
+          "swarm_control"
+        ],
+        "risks": [
+          "timing"
+        ],
+        "rationale": "Two impacts can interact with staggered targets."
+      }
+    }
+  },
+  {
+    "id": 28000001,
+    "type": "spell",
+    "source": "wiki-Arrows",
+    "facts": {
+      "damage": 122,
+      "radius": 3.5,
+      "tower_damage": 31,
+      "targets": "both",
+      "pattern": "area",
+      "waves": 3
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "swarm_control",
+      "area_control",
+      "chip"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "rationale": "Repeated area hits may cover staggered arrivals.",
+    "forms": {},
+    "notes": "Damage and tower damage are per wave. Reference totals are 366 and 93."
+  },
+  {
+    "id": 26000011,
+    "type": "troop",
+    "source": "wiki-Valkyrie",
+    "facts": {
+      "units": 1,
+      "hp": 1907,
+      "damage": 266,
+      "interval": 1.5,
+      "reach": 1.2,
+      "speed": 60,
+      "targets": "ground",
+      "mobility": "ground",
+      "pattern": "area",
+      "deploy": 1,
+      "radius": 2
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "swarm_control",
+      "tanking",
+      "counterpush"
+    ],
+    "risks": [
+      "position",
+      "diversion"
+    ],
+    "rationale": "Surrounding ground units can be hit in one swing. Closing distance matters.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Valkyrie_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "units",
+          "hp",
+          "damage",
+          "interval",
+          "reach",
+          "speed",
+          "targets",
+          "mobility",
+          "pattern",
+          "deploy",
+          "radius"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "each_swing",
+            "effects": [
+              "pull",
+              "area_damage"
+            ],
+            "damage": 84,
+            "tower_damage": 37
+          }
+        ],
+        "roles": [
+          "swarm_control",
+          "area_control"
+        ],
+        "risks": [
+          "position",
+          "diversion"
+        ],
+        "rationale": "Pulling targets can change both clustering and exposure."
+      },
+      "hero": {
+        "source": "hero-valk",
+        "inherit": [
+          "units",
+          "mobility",
+          "targets",
+          "pattern"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "manual",
+            "effects": [
+              "dash",
+              "area_damage"
+            ],
+            "note": "Chains towards nearby enemies while remaining damageable."
+          },
+          {
+            "trigger": "manual",
+            "effects": [
+              "dash"
+            ],
+            "source": "valk-review",
+            "ability_cost": 3,
+            "note": "Release cost."
+          },
+          {
+            "trigger": "manual",
+            "effects": [
+              "dash"
+            ],
+            "source": "dec8",
+            "reach": 5,
+            "note": "December dash distance, superseding 5.5 tiles."
+          }
+        ],
+        "roles": [
+          "pressure",
+          "swarm_control"
+        ],
+        "risks": [
+          "position",
+          "timing"
+        ],
+        "rationale": "A chain of reachable enemies may enable an advance or expose the unit."
+      }
+    }
+  },
+  {
+    "id": 26000056,
+    "type": "troop",
+    "source": "wiki-Skeleton_Barrel",
+    "facts": {
+      "units": 1,
+      "hp": 532,
+      "death_damage": 145,
+      "deploy": 1,
+      "reach": 0.35,
+      "radius": 2,
+      "speed": 90,
+      "targets": "buildings",
+      "mobility": "air",
+      "pattern": "payload"
+    },
+    "mechanics": [
+      {
+        "trigger": "destruction",
+        "effects": [
+          "area_damage",
+          "spawn"
+        ],
+        "note": "Death burst can affect both air and ground."
+      }
+    ],
+    "entities": [
+      {
+        "name": "Skeleton",
+        "count": 7,
+        "stats": {
+          "hp": 81,
+          "damage": 81,
+          "interval": 1.1,
+          "reach": 0.5,
+          "targets": "ground",
+          "mobility": "ground"
+        }
+      }
+    ],
+    "roles": [
+      "objective",
+      "pressure",
+      "bait"
+    ],
+    "risks": [
+      "spell",
+      "timing",
+      "support"
+    ],
+    "rationale": "The flying carrier seeks a building and creates ground attackers on release.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Skeleton_Barrel_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "targets",
+          "mobility",
+          "pattern"
+        ],
+        "facts": {
+          "hp": 665,
+          "death_damage": 192
+        },
+        "mechanics": [
+          {
+            "trigger": "carrier_at_health_threshold",
+            "effects": [
+              "spawn",
+              "area_damage"
+            ],
+            "threshold_pct": 75
+          },
+          {
+            "trigger": "arrival_without_trigger",
+            "effects": [
+              "spawn",
+              "area_damage"
+            ],
+            "note": "Both barrels drop if still attached."
+          }
+        ],
+        "entities": [
+          {
+            "name": "Skeleton",
+            "count": 14,
+            "stats": {
+              "hp": 81,
+              "damage": 81,
+              "interval": 1.1,
+              "reach": 0.5,
+              "targets": "ground",
+              "mobility": "ground"
+            }
+          }
+        ],
+        "notes": "Two payloads of seven Skeletons. Damage per barrel. HP follows the carrier table.",
+        "roles": [
+          "pressure",
+          "bait",
+          "objective"
+        ],
+        "risks": [
+          "timing",
+          "spell"
+        ],
+        "rationale": "Separate releases can stagger the response to the payload."
+      }
+    }
+  },
+  {
+    "id": 26000040,
+    "type": "troop",
+    "source": "wiki-Dart_Goblin",
+    "facts": {
+      "units": 1,
+      "hp": 261,
+      "damage": 151,
+      "interval": 0.8,
+      "reach": 6.5,
+      "speed": 120,
+      "targets": "both",
+      "mobility": "ground",
+      "pattern": "single",
+      "deploy": 1
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "support",
+      "pressure",
+      "bait"
+    ],
+    "risks": [
+      "spell",
+      "position"
+    ],
+    "rationale": "Long reach can contribute behind a screen. Exposure changes survival.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Dart_Goblin_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "units",
+          "hp",
+          "damage",
+          "interval",
+          "reach",
+          "speed",
+          "targets",
+          "mobility",
+          "pattern",
+          "deploy"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "successive_darts_same_target",
+            "effects": [
+              "poison",
+              "area_damage"
+            ],
+            "radius": 1.5,
+            "duration": 1,
+            "note": "The listed poison stages start at darts 1, 4 and 7."
+          }
+        ],
+        "roles": [
+          "support",
+          "area_control"
+        ],
+        "risks": [
+          "position",
+          "reset"
+        ],
+        "rationale": "Changing targets may break the buildup of repeated poison hits. The reset interaction requires verification."
+      }
+    }
+  },
+  {
+    "id": 28000015,
+    "type": "spell",
+    "source": "wiki-Barbarian_Barrel",
+    "facts": {
+      "damage": 232,
+      "targets": "ground",
+      "reach": 4.5,
+      "width": 2.6,
+      "pattern": "line"
+    },
+    "mechanics": [
+      {
+        "trigger": "roll_end",
+        "effects": [
+          "spawn"
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "name": "Barbarian",
+        "count": 1,
+        "stats": {
+          "hp": 690,
+          "damage": 192,
+          "interval": 1.4,
+          "targets": "ground",
+          "mobility": "ground"
+        }
+      }
+    ],
+    "roles": [
+      "cycle",
+      "swarm_control",
+      "counterpush"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "rationale": "The roll covers a line. A ground body remains after the spell.",
+    "forms": {
+      "hero": {
+        "source": "reroll",
+        "inherit": [
+          "pattern",
+          "targets",
+          "reach",
+          "width"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "manual_with_barbarian",
+            "effects": [
+              "reroll"
+            ],
+            "source": "reroll-values",
+            "ability_cost": 1,
+            "uses": 1,
+            "reach": 3,
+            "corroboration": "reroll"
+          }
+        ],
+        "entities": [
+          {
+            "name": "Barbarian",
+            "count": 1,
+            "stats": {}
+          }
+        ],
+        "roles": [
+          "pressure",
+          "swarm_control"
+        ],
+        "risks": [
+          "position",
+          "timing"
+        ],
+        "rationale": "The additional roll depends on the surviving unit and a usable line."
+      }
+    }
+  },
+  {
+    "id": 26000059,
+    "type": "troop",
+    "source": "wiki-Royal_Hogs",
+    "facts": {
+      "units": 4,
+      "hp": 837,
+      "damage": 74,
+      "interval": 1.2,
+      "reach": 0.7,
+      "speed": 120,
+      "targets": "buildings",
+      "mobility": "ground",
+      "pattern": "single",
+      "deploy": 1
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "objective",
+      "pressure",
+      "split_pressure"
+    ],
+    "risks": [
+      "area",
+      "diversion"
+    ],
+    "rationale": "Four building seekers can be placed to separate into lanes. A single cluster changes their exposure.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Royal_Hogs_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "units",
+          "hp",
+          "damage",
+          "interval",
+          "reach",
+          "speed",
+          "targets",
+          "pattern",
+          "deploy"
+        ],
+        "facts": {
+          "mobility": "conditional"
+        },
+        "mechanics": [
+          {
+            "trigger": "deployment",
+            "effects": [
+              "flight"
+            ]
+          },
+          {
+            "trigger": "damage_or_arrival",
+            "effects": [
+              "landing",
+              "area_damage"
+            ],
+            "damage": 43
+          }
+        ],
+        "roles": [
+          "pressure",
+          "objective",
+          "split_pressure"
+        ],
+        "risks": [
+          "area",
+          "timing"
+        ],
+        "rationale": "The initial flight changes which attacks can intervene before landing."
+      }
+    }
+  },
+  {
+    "id": 28000014,
+    "type": "spell",
+    "source": "wiki-Earthquake",
+    "facts": {
+      "damage": 81,
+      "building_damage": 283,
+      "tower_damage": 53,
+      "waves": 3,
+      "radius": 3.5,
+      "duration": 3,
+      "targets": "ground",
+      "pattern": "area"
+    },
+    "mechanics": [
+      {
+        "trigger": "in_area",
+        "effects": [
+          "movement_slow"
+        ],
+        "movement_slow_pct": 50
+      }
+    ],
+    "entities": [],
+    "roles": [
+      "support",
+      "chip",
+      "area_control"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "rationale": "Building damage can support an advance. The ground restriction limits coverage.",
+    "forms": {},
+    "notes": "Damage per tick. Reported totals 243, 849 and 159 for troops, buildings and towers respectively."
+  },
+  {
+    "id": 26000044,
+    "type": "troop",
+    "source": "wiki-Hunter",
+    "facts": {
+      "units": 1,
+      "hp": 885,
+      "damage": 84,
+      "interval": 2.2,
+      "reach": 4,
+      "speed": 60,
+      "targets": "both",
+      "mobility": "ground",
+      "pattern": "volley",
+      "deploy": 1,
+      "projectiles": 10,
+      "projectile_range": 6.5
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "heavy_defense",
+      "swarm_control",
+      "counterpush"
+    ],
+    "risks": [
+      "position",
+      "timing"
+    ],
+    "rationale": "Pellet overlap depends on distance. Acquisition and projectile ranges differ.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Hunter_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "units",
+          "hp",
+          "damage",
+          "interval",
+          "reach",
+          "speed",
+          "targets",
+          "mobility",
+          "pattern",
+          "deploy",
+          "projectiles",
+          "projectile_range"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "closest_troop",
+            "effects": [
+              "net",
+              "ground_flying",
+              "immobilize",
+              "disarm"
+            ],
+            "reach": 4,
+            "duration": 3,
+            "cooldown": 5,
+            "note": "Automatic net interval, not a manual ability."
+          }
+        ],
+        "roles": [
+          "heavy_defense",
+          "interruption"
+        ],
+        "risks": [
+          "position",
+          "timing"
+        ],
+        "rationale": "The nearest troop can absorb the net before another arrives."
+      }
+    },
+    "notes": "Damage per pellet. Table maximum 840 per volley assumes all ten connect."
+  },
+  {
+    "id": 28000018,
+    "type": "spell",
+    "source": "wiki-Royal_Delivery",
+    "facts": {
+      "damage": 437,
+      "radius": 3,
+      "deploy": 3,
+      "targets": "both",
+      "pattern": "area"
+    },
+    "mechanics": [
+      {
+        "trigger": "impact",
+        "effects": [
+          "spawn"
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "name": "Royal Recruit",
+        "count": 1,
+        "stats": {
+          "hp": 547,
+          "shield_hp": 240,
+          "damage": 133,
+          "interval": 1.3,
+          "mobility": "ground",
+          "targets": "ground"
+        }
+      }
+    ],
+    "roles": [
+      "swarm_control",
+      "counterpush",
+      "distraction"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "rationale": "Delayed area damage leaves a shielded ground unit.",
+    "forms": {}
+  },
+  {
+    "id": 26000021,
+    "type": "troop",
+    "source": "wiki-Hog_Rider",
+    "facts": {
+      "units": 1,
+      "hp": 1697,
+      "damage": 317,
+      "interval": 1.6,
+      "reach": 0.8,
+      "speed": 120,
+      "targets": "buildings",
+      "mobility": "ground",
+      "pattern": "single",
+      "deploy": 1
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "objective",
+      "pressure"
+    ],
+    "risks": [
+      "diversion",
+      "support"
+    ],
+    "rationale": "Fast building targeting can force a response. Another building may redirect movement.",
+    "forms": {}
+  },
+  {
+    "id": 26000004,
+    "type": "troop",
+    "source": "wiki-P.E.K.K.A.",
+    "facts": {
+      "units": 1,
+      "hp": 3760,
+      "damage": 816,
+      "interval": 1.8,
+      "reach": 1.2,
+      "speed": 45,
+      "targets": "ground",
+      "mobility": "ground",
+      "pattern": "single",
+      "deploy": 1
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "heavy_defense",
+      "tanking",
+      "counterpush"
+    ],
+    "risks": [
+      "diversion",
+      "support",
+      "movement_control"
+    ],
+    "rationale": "High per-hit ground damage can punish durable targets when contact is sustained.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-P.E.K.K.A._Evolution",
+        "cycles": 1,
+        "inherit": [
+          "units",
+          "targets",
+          "mobility",
+          "pattern"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "kill",
+            "effects": [
+              "heal"
+            ],
+            "note": "Restoration depends on the defeated target."
+          }
+        ],
+        "roles": [
+          "heavy_defense",
+          "counterpush"
+        ],
+        "risks": [
+          "diversion",
+          "timing"
+        ],
+        "rationale": "Healing needs a finishing hit and may extend survival into an attack."
+      }
+    }
+  },
+  {
+    "id": 26000009,
+    "type": "troop",
+    "source": "wiki-Golem",
+    "facts": {
+      "units": 1,
+      "hp": 5120,
+      "damage": 312,
+      "interval": 2.5,
+      "reach": 0.75,
+      "speed": 45,
+      "targets": "buildings",
+      "mobility": "ground",
+      "pattern": "single",
+      "deploy": 3,
+      "death_damage": 225,
+      "radius": 2
+    },
+    "mechanics": [
+      {
+        "trigger": "destruction",
+        "effects": [
+          "spawn",
+          "split",
+          "area_damage"
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "name": "Golemite",
+        "count": 2,
+        "stats": {
+          "hp": 1039,
+          "damage": 84,
+          "interval": 2.5,
+          "death_damage": 99,
+          "targets": "buildings",
+          "mobility": "ground"
+        }
+      }
+    ],
+    "roles": [
+      "objective",
+      "tanking",
+      "sustained_pressure"
+    ],
+    "risks": [
+      "support",
+      "timing",
+      "movement_control"
+    ],
+    "rationale": "A slow building seeker with two secondary bodies can absorb attacks over several phases.",
+    "forms": {},
+    "notes": "Radius applies to the death burst only."
+  },
+  {
+    "id": 26000000,
+    "type": "troop",
+    "source": "wiki-Knight",
+    "facts": {
+      "units": 1,
+      "hp": 1766,
+      "damage": 202,
+      "interval": 1.2,
+      "reach": 1.2,
+      "speed": 60,
+      "targets": "ground",
+      "mobility": "ground",
+      "pattern": "single",
+      "deploy": 1
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "tanking",
+      "distraction",
+      "counterpush"
+    ],
+    "risks": [
+      "diversion",
+      "position"
+    ],
+    "rationale": "A single ground body can absorb attacks and engage a nearby target.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Knight_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "units",
+          "hp",
+          "damage",
+          "interval",
+          "reach",
+          "speed",
+          "targets",
+          "mobility",
+          "pattern",
+          "deploy"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "moving",
+            "effects": [
+              "shield"
+            ],
+            "reduction_pct": 60,
+            "note": "Conditional mitigation, not extra shield HP."
+          }
+        ],
+        "roles": [
+          "tanking",
+          "counterpush"
+        ],
+        "risks": [
+          "diversion",
+          "timing"
+        ],
+        "rationale": "Moving mitigation may disappear when contact starts."
+      },
+      "hero": {
+        "source": "wiki-Hero_Knight",
+        "inherit": [
+          "units",
+          "hp",
+          "damage",
+          "interval",
+          "reach",
+          "speed",
+          "targets",
+          "mobility",
+          "pattern",
+          "deploy"
+        ],
+        "facts": {
+          "shield_hp": 768
+        },
+        "mechanics": [
+          {
+            "trigger": "manual",
+            "effects": [
+              "taunt",
+              "shield"
+            ],
+            "corroboration": "hero-knight",
+            "duration": 5,
+            "ability_cost": 2,
+            "reach": 6.5,
+            "note": "The shield can break early. The former repeated cooldown is not used."
+          }
+        ],
+        "roles": [
+          "tanking",
+          "distraction"
+        ],
+        "risks": [
+          "timing"
+        ],
+        "rationale": "Taunting may transfer incoming damage during an exposed push.",
+        "notes": "Shield HP applies only during the active shield state."
+      }
+    }
+  },
+  {
+    "id": 26000058,
+    "type": "troop",
+    "source": "wiki-Wall_Breakers",
+    "facts": {
+      "units": 2,
+      "hp": 330,
+      "damage": 350,
+      "deploy": 1,
+      "reach": 0.5,
+      "radius": 1.5,
+      "speed": 120,
+      "targets": "buildings",
+      "mobility": "ground",
+      "pattern": "impact"
+    },
+    "mechanics": [
+      {
+        "trigger": "contact",
+        "effects": [
+          "explode"
+        ]
+      }
+    ],
+    "entities": [],
+    "roles": [
+      "pressure",
+      "objective",
+      "cycle",
+      "split_pressure"
+    ],
+    "risks": [
+      "area",
+      "diversion",
+      "support"
+    ],
+    "rationale": "Two fast contact attackers can threaten separate lanes at low cost.",
+    "forms": {
+      "evolution": {
+        "source": "wiki-Wall_Breakers_Evolution",
+        "cycles": 2,
+        "inherit": [
+          "units",
+          "hp",
+          "damage",
+          "deploy",
+          "reach",
+          "speed",
+          "targets",
+          "mobility",
+          "pattern",
+          "radius"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "first_phase_ends",
+            "effects": [
+              "phase_change",
+              "explode"
+            ],
+            "damage": 192,
+            "tower_damage": 127,
+            "note": "Death burst, not the connection damage."
+          }
+        ],
+        "entities": [
+          {
+            "name": "Runner",
+            "count": 2,
+            "stats": {
+              "hp": 164,
+              "damage": 184,
+              "targets": "buildings",
+              "mobility": "ground"
+            }
+          }
+        ],
+        "roles": [
+          "pressure",
+          "objective"
+        ],
+        "risks": [
+          "timing",
+          "support"
+        ],
+        "rationale": "A second phase can maintain pressure after the first phase ends."
+      }
+    }
+  },
+  {
+    "id": 26000072,
+    "type": "troop",
+    "source": "wiki-Archer_Queen",
+    "facts": {
+      "units": 1,
+      "hp": 1000,
+      "interval": 1.2,
+      "reach": 5,
+      "speed": 60,
+      "deploy": 1,
+      "targets": "both",
+      "pattern": "single",
+      "mobility": "ground"
+    },
+    "mechanics": [
+      {
+        "trigger": "manual",
+        "effects": [
+          "invisible",
+          "attack_boost",
+          "movement_slow"
+        ],
+        "ability_cost": 1,
+        "duration": 3.5
+      }
+    ],
+    "entities": [],
+    "roles": [
+      "support",
+      "heavy_defense",
+      "counterpush"
+    ],
+    "risks": [
+      "timing",
+      "position"
+    ],
+    "rationale": "A temporary concealment window can allow sustained attacks.",
+    "forms": {
+      "evolution": {
+        "source": "queen",
+        "cycles": 1,
+        "inherit": [
+          "targets",
+          "mobility"
+        ],
+        "facts": {},
+        "mechanics": [
+          {
+            "trigger": "deployment",
+            "effects": [
+              "spawn"
+            ]
+          },
+          {
+            "trigger": "manual",
+            "effects": [
+              "invisible"
+            ],
+            "note": "Queen and both accompanying archers."
+          },
+          {
+            "trigger": "manual",
+            "effects": [
+              "attack_boost"
+            ],
+            "source": "dec16",
+            "note": "Queen only. Sneaky Archers explicitly excluded."
+          }
+        ],
+        "entities": [
+          {
+            "name": "Sneaky Archer",
+            "count": 2,
+            "stats": {}
+          }
+        ],
+        "roles": [
+          "support",
+          "counterpush"
+        ],
+        "risks": [
+          "area",
+          "timing"
+        ],
+        "rationale": "Additional bodies and coordinated concealment may extend offensive presence."
+      }
+    },
+    "notes": "Champion. Secondary damage 225 and repeat cooldown are superseded by August changes. Current level-11 damage not assigned."
+  },
+  {
+    "id": 159000000,
+    "type": "tower",
+    "source": "wiki-Tower_Princess",
+    "facts": {
+      "hp": 3052,
+      "damage": 109,
+      "interval": 0.8,
+      "reach": 7.5,
+      "targets": "both",
+      "mobility": "stationary",
+      "pattern": "single"
+    },
+    "mechanics": [],
+    "entities": [],
+    "roles": [
+      "area_control"
+    ],
+    "risks": [
+      "position"
+    ],
+    "rationale": "The fixed range defines a defensive zone rather than area damage.",
+    "forms": {}
+  }
+]

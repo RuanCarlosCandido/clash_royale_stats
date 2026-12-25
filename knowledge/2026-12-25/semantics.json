@@ -1,0 +1,81 @@
+{
+  "reference_level": 11,
+  "level_basis": "displayed_card_level",
+  "units": {
+    "units": "count",
+    "waves": "count",
+    "projectiles": "count",
+    "uses": "count",
+    "cycles": "count",
+    "hp": "hp",
+    "shield_hp": "hp",
+    "damage": "hp_per_component",
+    "tower_damage": "hp_per_component",
+    "building_damage": "hp_per_component",
+    "death_damage": "hp_per_component",
+    "reported_dps": "hp_per_second",
+    "interval": "seconds",
+    "first_hit": "seconds",
+    "deploy": "seconds",
+    "lifetime": "seconds",
+    "duration": "seconds",
+    "cooldown": "seconds",
+    "cast_time": "seconds",
+    "reach": "tiles",
+    "width": "tiles",
+    "radius": "tiles",
+    "projectile_range": "tiles",
+    "speed": "source_speed_index",
+    "movement_slow_pct": "percent",
+    "attack_slow_pct": "percent",
+    "reduction_pct": "percent",
+    "threshold_pct": "percent",
+    "ability_cost": "elixir",
+    "elixirCost": "elixir",
+    "pattern": "category",
+    "mobility": "category",
+    "targets": "category"
+  },
+  "classes": {
+    "inventory": {
+      "state": "verified",
+      "method": "official_snapshot",
+      "note": "Official metadata for the retrieval date only."
+    },
+    "availability": {
+      "state": "derived",
+      "method": "asset_keys",
+      "note": "Support signal, not unlock or battle equipment."
+    },
+    "combat": {
+      "state": "reported",
+      "method": "manual_transcription",
+      "note": "Source table at displayed level 11 or a level-independent attribute. Balance window unknown unless specified."
+    },
+    "mechanics": {
+      "state": "reported",
+      "method": "manual_review",
+      "note": "Trigger and effects describe source claims. No replay validation."
+    },
+    "classification": {
+      "state": "interpretation",
+      "method": "manual_review",
+      "note": "Roles and risks depend on context. See rationale."
+    },
+    "hypotheses": {
+      "state": "hypothesis",
+      "method": "author",
+      "note": "Unvalidated. No empirical performance data used."
+    },
+    "calculation": {
+      "state": "derived",
+      "method": "explicit_rule",
+      "note": "Deterministic summaries of reported inputs."
+    },
+    "missing": {
+      "state": "unknown",
+      "method": "not_established",
+      "note": "No imputation. Omitted fields do not imply zero or absence."
+    }
+  }
+}
