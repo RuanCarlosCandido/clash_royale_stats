@@ -1,0 +1,960 @@
+{
+  "version": "0.1.0",
+  "scan": {
+    "2": {
+      "possible": 123,
+      "configs": 186,
+      "names": 123,
+      "alternative_air": 28,
+      "connected": 153,
+      "clear_screen": 44,
+      "convert_contact": 7,
+      "target_extension": 65,
+      "reacquire": 48,
+      "counterattack": 29,
+      "escort": 29,
+      "convert_runway": 3,
+      "bait": 9,
+      "bridge_delay": 14,
+      "interrupt_splash": 14,
+      "convert_retaliation": 2,
+      "convert_escort": 8,
+      "convert_placement": 5,
+      "convert_tank": 1,
+      "convert_range": 3,
+      "convert_siege": 3,
+      "convert_spread": 2
+    },
+    "3": {
+      "possible": 7503,
+      "configs": 16121,
+      "names": 7503,
+      "alternative_air": 4441,
+      "connected": 13671,
+      "clear_screen": 6705,
+      "convert_contact": 1183,
+      "target_extension": 9382,
+      "reacquire": 7292,
+      "counterattack": 4652,
+      "escort": 4652,
+      "convert_runway": 507,
+      "bait": 1455,
+      "bridge_delay": 2365,
+      "interrupt_splash": 2365,
+      "convert_retaliation": 324,
+      "convert_escort": 1360,
+      "convert_placement": 826,
+      "convert_tank": 185,
+      "convert_range": 507,
+      "convert_siege": 507,
+      "convert_spread": 324,
+      "split": 546,
+      "parallel_pressure": 1204,
+      "group_for_area": 473,
+      "special_area": 50
+    }
+  },
+  "scan_seconds": 1.5215533669979777,
+  "runs": {
+    "random71": {
+      "seconds": 0.4872019390168134,
+      "n": 600,
+      "pareto": 278,
+      "paths": {
+        "spell_chip": 230,
+        "range": 68,
+        "retaliation": 40,
+        "contact": 146,
+        "spread": 32,
+        "placement": 95,
+        "runway": 59,
+        "escort": 162,
+        "siege": 61,
+        "tank": 20
+      },
+      "mechanisms": {
+        "clear_screen": 486,
+        "counterattack": 408,
+        "escort": 408,
+        "parallel_pressure": 384,
+        "reacquire": 511,
+        "split": 188,
+        "target_extension": 571,
+        "alternative_air": 395,
+        "bridge_delay": 280,
+        "convert_range": 68,
+        "convert_retaliation": 40,
+        "interrupt_splash": 280,
+        "convert_contact": 146,
+        "convert_spread": 32,
+        "convert_placement": 95,
+        "convert_runway": 59,
+        "convert_tank": 35,
+        "group_for_area": 147,
+        "bait": 156,
+        "convert_escort": 162,
+        "convert_siege": 61,
+        "special_area": 13
+      },
+      "axes": [
+        525,
+        4642,
+        -207,
+        1132
+      ],
+      "retained": 520,
+      "loss": {
+        "heavy_ground": 220,
+        "counterpush": 85,
+        "air": 55,
+        "objective": 8
+      },
+      "signatures": 107,
+      "core_sizes": {},
+      "anchor_edges": {
+        "clear_screen": 486,
+        "counterattack": 408,
+        "escort": 408,
+        "reacquire": 511,
+        "target_extension": 571,
+        "alternative_air": 395,
+        "bridge_delay": 280,
+        "convert_range": 68,
+        "convert_retaliation": 40,
+        "interrupt_splash": 280,
+        "convert_contact": 146,
+        "convert_spread": 32,
+        "convert_placement": 95,
+        "convert_runway": 59,
+        "convert_tank": 35,
+        "bait": 156,
+        "convert_escort": 162,
+        "convert_siege": 61
+      },
+      "connected_prefixes": {
+        "2": 489,
+        "3": 500,
+        "4": 499,
+        "5": 494,
+        "6": 475,
+        "7": 469,
+        "8": 462
+      }
+    },
+    "random1531": {
+      "seconds": 0.4071476770041045,
+      "n": 600,
+      "pareto": 247,
+      "paths": {
+        "contact": 129,
+        "range": 66,
+        "runway": 77,
+        "spell_chip": 202,
+        "escort": 143,
+        "placement": 111,
+        "retaliation": 24,
+        "siege": 58,
+        "tank": 20,
+        "spread": 41
+      },
+      "mechanisms": {
+        "alternative_air": 398,
+        "bridge_delay": 282,
+        "convert_contact": 129,
+        "convert_range": 66,
+        "counterattack": 407,
+        "escort": 407,
+        "group_for_area": 172,
+        "interrupt_splash": 282,
+        "parallel_pressure": 374,
+        "reacquire": 517,
+        "target_extension": 576,
+        "clear_screen": 496,
+        "convert_runway": 77,
+        "bait": 154,
+        "convert_escort": 143,
+        "split": 216,
+        "convert_placement": 111,
+        "convert_tank": 36,
+        "convert_retaliation": 24,
+        "convert_siege": 58,
+        "special_area": 13,
+        "convert_spread": 41
+      },
+      "axes": [
+        507,
+        4651,
+        -232,
+        1139
+      ],
+      "retained": 503,
+      "loss": {
+        "heavy_ground": 243,
+        "counterpush": 101,
+        "air": 48,
+        "objective": 7,
+        "ground": 3
+      },
+      "signatures": 101,
+      "core_sizes": {},
+      "anchor_edges": {
+        "alternative_air": 398,
+        "bridge_delay": 282,
+        "convert_contact": 129,
+        "convert_range": 66,
+        "counterattack": 407,
+        "escort": 407,
+        "interrupt_splash": 282,
+        "reacquire": 517,
+        "target_extension": 576,
+        "clear_screen": 496,
+        "convert_runway": 77,
+        "bait": 154,
+        "convert_escort": 143,
+        "convert_placement": 111,
+        "convert_tank": 36,
+        "convert_retaliation": 24,
+        "convert_siege": 58,
+        "convert_spread": 41
+      },
+      "connected_prefixes": {
+        "2": 488,
+        "3": 507,
+        "4": 505,
+        "5": 491,
+        "6": 474,
+        "7": 475,
+        "8": 465
+      }
+    },
+    "random9007": {
+      "seconds": 0.4698149729811121,
+      "n": 600,
+      "pareto": 243,
+      "paths": {
+        "placement": 96,
+        "retaliation": 36,
+        "spell_chip": 243,
+        "siege": 61,
+        "escort": 162,
+        "contact": 109,
+        "spread": 30,
+        "range": 69,
+        "runway": 65,
+        "tank": 21
+      },
+      "mechanisms": {
+        "bait": 146,
+        "clear_screen": 501,
+        "convert_placement": 96,
+        "convert_retaliation": 36,
+        "counterattack": 392,
+        "escort": 392,
+        "parallel_pressure": 375,
+        "reacquire": 524,
+        "target_extension": 572,
+        "alternative_air": 395,
+        "bridge_delay": 277,
+        "interrupt_splash": 277,
+        "group_for_area": 168,
+        "convert_siege": 61,
+        "split": 195,
+        "convert_escort": 162,
+        "convert_contact": 109,
+        "convert_spread": 30,
+        "convert_range": 69,
+        "special_area": 12,
+        "convert_runway": 65,
+        "convert_tank": 33
+      },
+      "axes": [
+        510,
+        4623,
+        -231,
+        1127
+      ],
+      "retained": 506,
+      "loss": {
+        "heavy_ground": 235,
+        "air": 62,
+        "counterpush": 89,
+        "objective": 12,
+        "ground": 1
+      },
+      "signatures": 105,
+      "core_sizes": {},
+      "anchor_edges": {
+        "bait": 146,
+        "clear_screen": 501,
+        "convert_placement": 96,
+        "convert_retaliation": 36,
+        "counterattack": 392,
+        "escort": 392,
+        "reacquire": 524,
+        "target_extension": 572,
+        "alternative_air": 395,
+        "bridge_delay": 277,
+        "interrupt_splash": 277,
+        "convert_siege": 61,
+        "convert_escort": 162,
+        "convert_contact": 109,
+        "convert_spread": 30,
+        "convert_range": 69,
+        "convert_runway": 65,
+        "convert_tank": 33
+      },
+      "connected_prefixes": {
+        "2": 491,
+        "3": 495,
+        "4": 490,
+        "5": 473,
+        "6": 462,
+        "7": 451,
+        "8": 443
+      }
+    },
+    "grow71": {
+      "seconds": 2.1017926999775227,
+      "n": 600,
+      "pareto": 506,
+      "paths": {
+        "escort": 299,
+        "siege": 127,
+        "placement": 202,
+        "range": 106,
+        "spread": 103,
+        "tank": 75,
+        "runway": 129,
+        "contact": 197,
+        "retaliation": 115,
+        "spell_chip": 129
+      },
+      "mechanisms": {
+        "alternative_air": 436,
+        "bait": 249,
+        "convert_escort": 299,
+        "convert_siege": 127,
+        "counterattack": 569,
+        "escort": 569,
+        "parallel_pressure": 473,
+        "reacquire": 594,
+        "split": 307,
+        "target_extension": 568,
+        "clear_screen": 476,
+        "convert_placement": 202,
+        "convert_range": 106,
+        "convert_spread": 103,
+        "group_for_area": 228,
+        "convert_tank": 78,
+        "bridge_delay": 400,
+        "interrupt_splash": 400,
+        "convert_runway": 129,
+        "convert_contact": 197,
+        "convert_retaliation": 115,
+        "special_area": 72
+      },
+      "axes": [
+        588,
+        4800,
+        -7,
+        1122
+      ],
+      "retained": 585,
+      "loss": {
+        "heavy_ground": 307,
+        "counterpush": 98,
+        "air": 58,
+        "objective": 4,
+        "ground": 2
+      },
+      "signatures": 207,
+      "core_sizes": {
+        "3": 600
+      },
+      "anchor_edges": {
+        "alternative_air": 436,
+        "bait": 249,
+        "convert_escort": 299,
+        "convert_siege": 127,
+        "counterattack": 569,
+        "escort": 569,
+        "reacquire": 594,
+        "target_extension": 568,
+        "clear_screen": 476,
+        "convert_placement": 202,
+        "convert_range": 106,
+        "convert_spread": 103,
+        "convert_tank": 78,
+        "bridge_delay": 400,
+        "interrupt_splash": 400,
+        "convert_runway": 129,
+        "convert_contact": 197,
+        "convert_retaliation": 115
+      },
+      "connected_prefixes": {
+        "2": 570,
+        "3": 600,
+        "4": 600,
+        "5": 600,
+        "6": 600,
+        "7": 600,
+        "8": 600
+      }
+    },
+    "grow1531": {
+      "seconds": 1.8227368099906016,
+      "n": 600,
+      "pareto": 491,
+      "paths": {
+        "escort": 289,
+        "spread": 82,
+        "range": 120,
+        "contact": 214,
+        "placement": 189,
+        "retaliation": 104,
+        "siege": 142,
+        "runway": 132,
+        "tank": 54,
+        "spell_chip": 123
+      },
+      "mechanisms": {
+        "alternative_air": 421,
+        "bait": 271,
+        "bridge_delay": 398,
+        "clear_screen": 481,
+        "convert_escort": 289,
+        "convert_spread": 82,
+        "counterattack": 568,
+        "escort": 568,
+        "interrupt_splash": 398,
+        "parallel_pressure": 477,
+        "reacquire": 593,
+        "split": 283,
+        "target_extension": 580,
+        "convert_range": 120,
+        "convert_contact": 214,
+        "convert_placement": 189,
+        "convert_retaliation": 104,
+        "convert_siege": 142,
+        "group_for_area": 251,
+        "convert_runway": 132,
+        "special_area": 92,
+        "convert_tank": 56
+      },
+      "axes": [
+        583,
+        4800,
+        -7,
+        1113
+      ],
+      "retained": 580,
+      "loss": {
+        "counterpush": 113,
+        "heavy_ground": 338,
+        "air": 70,
+        "objective": 4
+      },
+      "signatures": 201,
+      "core_sizes": {
+        "3": 596,
+        "2": 4
+      },
+      "anchor_edges": {
+        "alternative_air": 421,
+        "bait": 271,
+        "bridge_delay": 398,
+        "clear_screen": 481,
+        "convert_escort": 289,
+        "convert_spread": 82,
+        "counterattack": 568,
+        "escort": 568,
+        "interrupt_splash": 398,
+        "reacquire": 593,
+        "target_extension": 580,
+        "convert_range": 120,
+        "convert_contact": 214,
+        "convert_placement": 189,
+        "convert_retaliation": 104,
+        "convert_siege": 142,
+        "convert_runway": 132,
+        "convert_tank": 56
+      },
+      "connected_prefixes": {
+        "2": 562,
+        "3": 600,
+        "4": 600,
+        "5": 600,
+        "6": 600,
+        "7": 600,
+        "8": 600
+      }
+    },
+    "grow9007": {
+      "seconds": 1.6762898169981781,
+      "n": 600,
+      "pareto": 496,
+      "paths": {
+        "escort": 287,
+        "runway": 140,
+        "siege": 135,
+        "contact": 225,
+        "retaliation": 102,
+        "placement": 195,
+        "range": 123,
+        "spell_chip": 124,
+        "tank": 70,
+        "spread": 107
+      },
+      "mechanisms": {
+        "bridge_delay": 393,
+        "clear_screen": 480,
+        "convert_escort": 287,
+        "convert_runway": 140,
+        "convert_siege": 135,
+        "counterattack": 571,
+        "escort": 571,
+        "group_for_area": 224,
+        "interrupt_splash": 393,
+        "parallel_pressure": 482,
+        "reacquire": 593,
+        "target_extension": 573,
+        "convert_contact": 225,
+        "convert_retaliation": 102,
+        "split": 323,
+        "alternative_air": 411,
+        "bait": 274,
+        "convert_placement": 195,
+        "convert_range": 123,
+        "special_area": 69,
+        "convert_tank": 70,
+        "convert_spread": 107
+      },
+      "axes": [
+        591,
+        4800,
+        -4,
+        1108
+      ],
+      "retained": 589,
+      "loss": {
+        "air": 71,
+        "heavy_ground": 349,
+        "counterpush": 119,
+        "ground": 1,
+        "objective": 4
+      },
+      "signatures": 214,
+      "core_sizes": {
+        "3": 594,
+        "2": 6
+      },
+      "anchor_edges": {
+        "bridge_delay": 393,
+        "clear_screen": 480,
+        "convert_escort": 287,
+        "convert_runway": 140,
+        "convert_siege": 135,
+        "counterattack": 571,
+        "escort": 571,
+        "interrupt_splash": 393,
+        "reacquire": 593,
+        "target_extension": 573,
+        "convert_contact": 225,
+        "convert_retaliation": 102,
+        "alternative_air": 411,
+        "bait": 274,
+        "convert_placement": 195,
+        "convert_range": 123,
+        "convert_tank": 70,
+        "convert_spread": 107
+      },
+      "connected_prefixes": {
+        "2": 565,
+        "3": 600,
+        "4": 600,
+        "5": 600,
+        "6": 600,
+        "7": 600,
+        "8": 600
+      }
+    }
+  },
+  "grow_jaccard": [
+    0.48905109489051096,
+    0.47719298245614034,
+    0.4716312056737589
+  ],
+  "random_jaccard": [
+    0.5294117647058824,
+    0.5703703703703704,
+    0.5373134328358209
+  ],
+  "towers": {
+    "Tower Princess": "range",
+    "Cannoneer": "reload",
+    "Dagger Duchess": "ammo",
+    "Royal Chef": "allies"
+  },
+  "7B": {
+    "A": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "spell_chip"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "spell_chip",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "parallel_pressure",
+        "target_extension"
+      ]
+    },
+    "B": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "spell_chip"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "spell_chip",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "parallel_pressure",
+        "target_extension"
+      ]
+    },
+    "E": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "spell_chip"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "spell_chip",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "parallel_pressure",
+        "target_extension"
+      ]
+    },
+    "F": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "placement"
+      ],
+      "functions": [
+        "air",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "convert_placement",
+        "counterattack",
+        "escort",
+        "parallel_pressure",
+        "reacquire",
+        "target_extension"
+      ]
+    },
+    "X": {
+      "axes": [
+        0,
+        8,
+        0,
+        2
+      ],
+      "paths": [],
+      "functions": [
+        "air",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "parallel_pressure",
+        "target_extension"
+      ]
+    },
+    "C": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "placement"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "convert_placement",
+        "counterattack",
+        "escort",
+        "group_for_area",
+        "parallel_pressure",
+        "reacquire",
+        "special_area",
+        "target_extension"
+      ]
+    },
+    "P7": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "placement",
+        "spell_chip"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "spell_chip",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "convert_placement",
+        "counterattack",
+        "escort",
+        "group_for_area",
+        "parallel_pressure",
+        "reacquire",
+        "special_area",
+        "target_extension"
+      ]
+    },
+    "G": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "placement"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "convert_placement",
+        "counterattack",
+        "escort",
+        "parallel_pressure",
+        "reacquire",
+        "special_area",
+        "target_extension"
+      ]
+    },
+    "D": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "spell_chip"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "spell_chip",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "counterattack",
+        "escort",
+        "group_for_area",
+        "parallel_pressure",
+        "reacquire",
+        "special_area",
+        "target_extension"
+      ]
+    },
+    "P8": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "placement",
+        "spell_chip"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "spell_chip",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "convert_placement",
+        "counterattack",
+        "escort",
+        "group_for_area",
+        "parallel_pressure",
+        "reacquire",
+        "special_area",
+        "split",
+        "target_extension"
+      ]
+    },
+    "H": {
+      "axes": [
+        1,
+        8,
+        0,
+        2
+      ],
+      "paths": [
+        "contact",
+        "placement",
+        "spell_chip"
+      ],
+      "functions": [
+        "air",
+        "area_control",
+        "counterpush",
+        "ground",
+        "heavy_ground",
+        "objective",
+        "spell_chip",
+        "swarm_control"
+      ],
+      "mechanisms": [
+        "alternative_air",
+        "bait",
+        "clear_screen",
+        "convert_contact",
+        "convert_placement",
+        "counterattack",
+        "escort",
+        "group_for_area",
+        "parallel_pressure",
+        "reacquire",
+        "special_area",
+        "target_extension"
+      ]
+    }
+  }
+}

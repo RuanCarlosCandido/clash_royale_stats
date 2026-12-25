@@ -1,0 +1,112 @@
+{
+  "air beatdown": [
+    "Lava Hound",
+    "Balloon",
+    "Mega Minion",
+    "Skeleton Dragons",
+    "Guards",
+    "Tombstone",
+    "Arrows",
+    "Fireball"
+  ],
+  "bait": [
+    "Goblin Barrel",
+    "Princess",
+    "Goblin Gang",
+    "Knight",
+    "Inferno Tower",
+    "Rocket",
+    "The Log",
+    "Ice Spirit"
+  ],
+  "beatdown": [
+    "Golem",
+    "Night Witch",
+    "Baby Dragon",
+    "Lumberjack",
+    "Mega Minion",
+    "Tornado",
+    "Lightning",
+    "Barbarian Barrel"
+  ],
+  "bridge spam": [
+    "P.E.K.K.A",
+    "Battle Ram",
+    "Bandit",
+    "Royal Ghost",
+    "Magic Archer",
+    "Electro Wizard",
+    "Poison",
+    "Zap"
+  ],
+  "control": [
+    "Graveyard",
+    "Poison",
+    "Baby Dragon",
+    "Ice Wizard",
+    "Tornado",
+    "Tombstone",
+    "Knight",
+    "Barbarian Barrel"
+  ],
+  "cycle": [
+    "Hog Rider",
+    "Ice Golem",
+    "Skeletons",
+    "Ice Spirit",
+    "Musketeer",
+    "Cannon",
+    "Fireball",
+    "The Log"
+  ],
+  "hybrid": [
+    "Mortar",
+    "Miner",
+    "Minion Horde",
+    "Goblin Gang",
+    "Spear Goblins",
+    "Bats",
+    "Fireball",
+    "The Log"
+  ],
+  "siege": [
+    "X-Bow",
+    "Tesla",
+    "Archers",
+    "Knight",
+    "Skeletons",
+    "Ice Spirit",
+    "Fireball",
+    "The Log"
+  ],
+  "spell cycle": [
+    "Rocket",
+    "The Log",
+    "Tornado",
+    "Ice Wizard",
+    "Knight",
+    "Tesla",
+    "Skeletons",
+    "Ice Spirit"
+  ],
+  "split": [
+    "Royal Recruits",
+    "Royal Hogs",
+    "Flying Machine",
+    "Zappies",
+    "Goblin Cage",
+    "Fireball",
+    "Barbarian Barrel",
+    "Arrows"
+  ],
+  "swarm": [
+    "Minion Horde",
+    "Skeleton Army",
+    "Goblin Gang",
+    "Miner",
+    "Skeleton Barrel",
+    "Mortar",
+    "Zap",
+    "Fireball"
+  ]
+}
