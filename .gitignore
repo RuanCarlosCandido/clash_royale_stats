@@ -34,3 +34,6 @@ __pycache__/
 !knowledge/*/revisions.json
 !knowledge/*/schema.json
 !reports/phase4b-coverage.json
+
+!reports/phase7b.csv
+!reports/phase7b-*.json
