@@ -1,0 +1,20 @@
+{
+  "cards": [
+    "Valkyrie",
+    "Minion Horde",
+    "Miner",
+    "Dart Goblin",
+    "Skeleton Barrel",
+    "Tesla",
+    "Fireball",
+    "Barbarian Barrel"
+  ],
+  "forms": {
+    "Valkyrie": "hero",
+    "Minion Horde": "evolution",
+    "Skeleton Barrel": "evolution"
+  },
+  "mode": "standard_deck",
+  "tower": "Tower Princess",
+  "release": "2026-12-25"
+}

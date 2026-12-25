@@ -30,6 +30,15 @@ def parser() -> argparse.ArgumentParser:
     cli = argparse.ArgumentParser()
     cli.add_argument("--db", type=Path, default=Path("stats.sqlite"))
     commands = cli.add_subparsers(dest="command", required=True)
+    validation = commands.add_parser("validation", add_help=False)
+    validation.add_argument("-h", "--help", action="store_true")
+    validation.add_argument("argv", nargs=argparse.REMAINDER)
+    generation = commands.add_parser("generation", add_help=False, help="Offline deck generation")
+    generation.add_argument("-h", "--help", action="store_true")
+    generation.add_argument("argv", nargs=argparse.REMAINDER)
+    structural = commands.add_parser("structural", add_help=False, help="Offline structural analysis")
+    structural.add_argument("-h", "--help", action="store_true")
+    structural.add_argument("argv", nargs=argparse.REMAINDER)
     knowledge = commands.add_parser("knowledge", add_help=False, help="Offline card knowledge")
     knowledge.add_argument("-h", "--help", action="store_true")
     knowledge.add_argument("--release")
@@ -122,6 +131,18 @@ def run(db: DB, a: argparse.Namespace) -> None:
 
 def main() -> None:
     args = parser().parse_args()
+    if args.command == "validation":
+        from .validation import main as validate
+        return validate(args.argv or ["--help"])
+    if args.command == "generation":
+        from .generation import main as generate
+        return generate(args.argv or ["--help"])
+    if args.command == "structural":
+        try:
+            from .structural.cli import main as structural_main
+        except ImportError as exc:
+            sys.exit(f"{exc}. Install requirements-knowledge.txt")
+        return structural_main(args.argv or ["--help"])
     if args.command == "knowledge":
         try:
             from .knowledge import main as knowledge_main

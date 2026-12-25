@@ -35,6 +35,9 @@ __pycache__/
 !knowledge/*/schema.json
 !reports/phase4b-coverage.json
 !clash_royale_stats/structural/cases.json
+!reports/phase6a-*.json
+!experiments/*.json
+!reports/phase7a*.json
 
 !reports/phase7b.csv
 !reports/phase7b-*.json

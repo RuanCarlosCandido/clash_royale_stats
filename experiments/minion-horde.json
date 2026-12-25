@@ -1,0 +1,12 @@
+{
+  "release":"2026-12-25", "mode":"standard_deck", "tower":"Tower Princess",
+  "required_cards":["Minion Horde"], "excluded_cards":[],
+  "required_forms":[{"card":"Minion Horde","form":"evolution"}],
+  "slot_limits":{"evolution":2,"hero":2,"champion":2},
+  "strategy":"reactive_bait",
+  "objectives":["preserve_primary_defensive_capacity","exploit_opponent_counter_unavailability","maintain_independent_tower_pressure"],
+  "priority_threats":["simultaneous_defensive_failure","shared_spell","cheap_swarm_neutralization","air_pressure","heavy_ground"],
+  "acceptable_risks":["solo_pressure"],
+  "max_average":4, "seed":71, "budget":300, "max_changes":2,
+  "reserve":["Minion Horde"]
+}

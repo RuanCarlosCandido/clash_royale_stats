@@ -1,0 +1,2395 @@
+{
+  "engine": "1.0.0",
+  "digest": "5d13ac93b175b6bb90d831e85ef4e402e6d38c48b5629aac96efa90919c74a8f",
+  "spec": {
+    "release": "2026-12-25",
+    "mode": "standard_deck",
+    "tower": "Tower Princess",
+    "required_cards": [
+      "Minion Horde"
+    ],
+    "excluded_cards": [],
+    "required_forms": [
+      {
+        "card": "Minion Horde",
+        "form": "evolution"
+      }
+    ],
+    "slot_limits": {
+      "evolution": 2,
+      "hero": 2,
+      "champion": 2
+    },
+    "strategy": "reactive_bait",
+    "objectives": [
+      "preserve_primary_defensive_capacity",
+      "exploit_opponent_counter_unavailability",
+      "maintain_independent_tower_pressure"
+    ],
+    "priority_threats": [
+      "simultaneous_defensive_failure",
+      "shared_spell",
+      "cheap_swarm_neutralization",
+      "air_pressure",
+      "heavy_ground"
+    ],
+    "acceptable_risks": [
+      "solo_pressure"
+    ],
+    "max_average": 4,
+    "seed": 71,
+    "budget": 300,
+    "max_changes": 2,
+    "reserve": [
+      "Minion Horde"
+    ]
+  },
+  "space": 152909,
+  "stats": {
+    "random": {
+      "attempts": 525,
+      "hits": 51,
+      "rejected": 174,
+      "evaluated": 300,
+      "front": 28,
+      "compositions": 292,
+      "cards": 112,
+      "seconds": 1.0094,
+      "coverage": 5.0,
+      "backup": 3.157,
+      "defense": 1.14,
+      "independent": 3.643,
+      "bait_window": 0.69,
+      "economy": -1.36
+    },
+    "beam": {
+      "attempts": 1150,
+      "hits": 88,
+      "rejected": 762,
+      "evaluated": 300,
+      "front": 32,
+      "compositions": 296,
+      "cards": 109,
+      "seconds": 1.0505,
+      "coverage": 4.987,
+      "backup": 3.513,
+      "defense": 1.47,
+      "independent": 3.913,
+      "bait_window": 0.78,
+      "economy": -1.427
+    }
+  },
+  "initial": {
+    "deck": {
+      "release": "2026-12-25",
+      "mode": "standard_deck",
+      "tower": "Tower Princess",
+      "required_cards": [
+        "Minion Horde"
+      ],
+      "excluded_cards": [],
+      "required_forms": [
+        {
+          "card": "Minion Horde",
+          "form": "evolution"
+        }
+      ],
+      "strategy": "reactive_bait",
+      "objectives": [
+        "preserve_primary_defensive_capacity",
+        "exploit_opponent_counter_unavailability",
+        "maintain_independent_tower_pressure"
+      ],
+      "priority_threats": [
+        "simultaneous_defensive_failure",
+        "shared_spell",
+        "cheap_swarm_neutralization",
+        "air_pressure",
+        "heavy_ground"
+      ],
+      "acceptable_risks": [
+        "solo_pressure"
+      ],
+      "cards": [
+        "Barbarian Barrel",
+        "Dart Goblin",
+        "Fireball",
+        "Miner",
+        "Minion Horde",
+        "Skeleton Barrel",
+        "Tesla",
+        "Valkyrie"
+      ],
+      "forms": {
+        "Valkyrie": "hero",
+        "Minion Horde": "evolution",
+        "Skeleton Barrel": "evolution"
+      }
+    },
+    "axes": {
+      "coverage": 5,
+      "backup": 3,
+      "defense": 1,
+      "bait_window": 1,
+      "independent": 4,
+      "economy": -1,
+      "cheap_swarm_neutralization/air": 2,
+      "cheap_swarm_neutralization/ground": 2,
+      "cheap_swarm_neutralization/heavy_defense": 0,
+      "cheap_swarm_neutralization/counterpush": 2,
+      "cheap_swarm_neutralization/bait_window": 2,
+      "air_pressure/air": 2,
+      "heavy_ground/heavy_ground": 2,
+      "simultaneous_defensive_failure/air": 2,
+      "simultaneous_defensive_failure/ground": 2,
+      "shared_spell/air": 2,
+      "shared_spell/ground": 2,
+      "shared_spell/heavy_defense": 0,
+      "shared_spell/counterpush": 2,
+      "shared_spell/independent": 2
+    },
+    "counts": {
+      "air": 3,
+      "bait_window": 1,
+      "ground": 5,
+      "heavy_defense": 1,
+      "independent": 4
+    },
+    "risks": {
+      "cheap_swarm_neutralization/air": {
+        "affected": [
+          "Minion Horde"
+        ],
+        "disjoint": 2,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position"
+        ],
+        "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+      },
+      "cheap_swarm_neutralization/ground": {
+        "affected": [
+          "Minion Horde"
+        ],
+        "disjoint": 4,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position"
+        ],
+        "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+      },
+      "cheap_swarm_neutralization/heavy_defense": {
+        "affected": [
+          "Minion Horde"
+        ],
+        "disjoint": 0,
+        "residual": "Critical",
+        "accepted": false,
+        "shared_exposure": [],
+        "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+      },
+      "cheap_swarm_neutralization/counterpush": {
+        "affected": [
+          "Minion Horde"
+        ],
+        "disjoint": 2,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position"
+        ],
+        "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+      },
+      "cheap_swarm_neutralization/bait_window": {
+        "affected": [
+          "Minion Horde"
+        ],
+        "disjoint": 1,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position",
+          "spell",
+          "support",
+          "timing"
+        ],
+        "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+      },
+      "air_pressure/air": {
+        "affected": [],
+        "disjoint": 3,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position"
+        ],
+        "preconditions": "Atacante voador em alcance"
+      },
+      "heavy_ground/heavy_ground": {
+        "affected": [],
+        "disjoint": 1,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "area",
+          "cheap_removal",
+          "position",
+          "solo_pressure",
+          "spell",
+          "swarm",
+          "timing"
+        ],
+        "preconditions": "Alvo durável protegido"
+      },
+      "simultaneous_defensive_failure/air": {
+        "affected": [
+          "Minion Horde",
+          "Tesla"
+        ],
+        "disjoint": 1,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position",
+          "spell"
+        ],
+        "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+      },
+      "simultaneous_defensive_failure/ground": {
+        "affected": [
+          "Minion Horde",
+          "Tesla"
+        ],
+        "disjoint": 3,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position"
+        ],
+        "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+      },
+      "shared_spell/air": {
+        "affected": [
+          "Dart Goblin",
+          "Minion Horde"
+        ],
+        "disjoint": 1,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "building",
+          "position",
+          "timing"
+        ],
+        "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+      },
+      "shared_spell/ground": {
+        "affected": [
+          "Dart Goblin",
+          "Minion Horde"
+        ],
+        "disjoint": 3,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position"
+        ],
+        "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+      },
+      "shared_spell/heavy_defense": {
+        "affected": [
+          "Minion Horde"
+        ],
+        "disjoint": 0,
+        "residual": "Critical",
+        "accepted": false,
+        "shared_exposure": [],
+        "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+      },
+      "shared_spell/counterpush": {
+        "affected": [
+          "Minion Horde"
+        ],
+        "disjoint": 2,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position"
+        ],
+        "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+      },
+      "shared_spell/independent": {
+        "affected": [
+          "Dart Goblin",
+          "Skeleton Barrel"
+        ],
+        "disjoint": 2,
+        "residual": "Moderate",
+        "accepted": false,
+        "shared_exposure": [
+          "position",
+          "timing"
+        ],
+        "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+      }
+    },
+    "average": 3.5,
+    "dependencies": {
+      "heavy_defense": [
+        "Minion Horde"
+      ]
+    },
+    "providers": {
+      "air": [
+        "Dart Goblin",
+        "Minion Horde",
+        "Tesla"
+      ],
+      "bait_window": [
+        "Dart Goblin",
+        "Minion Horde",
+        "Skeleton Barrel"
+      ],
+      "ground": [
+        "Dart Goblin",
+        "Miner",
+        "Minion Horde",
+        "Tesla",
+        "Valkyrie"
+      ],
+      "heavy_defense": [
+        "Minion Horde"
+      ],
+      "independent": [
+        "Dart Goblin",
+        "Fireball",
+        "Miner",
+        "Skeleton Barrel"
+      ]
+    },
+    "synergies": {
+      "counterattack": {
+        "cards": [
+          "Barbarian Barrel",
+          "Miner"
+        ],
+        "mechanism": "counterattack",
+        "requires": [
+          "defend",
+          "survive",
+          "screen",
+          "align",
+          "placement"
+        ],
+        "rule": "S2",
+        "status": "sequence"
+      },
+      "target_extension": {
+        "cards": [
+          "Dart Goblin",
+          "Barbarian Barrel"
+        ],
+        "mechanism": "target_extension",
+        "requires": [
+          "air_in_range",
+          "range",
+          "align"
+        ],
+        "rule": "S1",
+        "status": "mechanical"
+      },
+      "parallel_pressure": {
+        "cards": [
+          "Dart Goblin",
+          "Fireball"
+        ],
+        "mechanism": "parallel_pressure",
+        "requires": [
+          "distinct_targets",
+          "elixir",
+          "timing",
+          "range",
+          "cluster"
+        ],
+        "rule": "S2",
+        "status": "hypothesis"
+      },
+      "bait": {
+        "cards": [
+          "Dart Goblin",
+          "Skeleton Barrel"
+        ],
+        "mechanism": "bait",
+        "requires": [
+          "same_spell_effective",
+          "credible_threat",
+          "opponent_spends_spell",
+          "second_before_return",
+          "range",
+          "contact"
+        ],
+        "rule": "S3",
+        "status": "hypothesis"
+      },
+      "alternative_air": {
+        "cards": [
+          "Dart Goblin",
+          "Tesla"
+        ],
+        "mechanism": "alternative_air",
+        "requires": [
+          "verify_second_survives_spell",
+          "range",
+          "lure"
+        ],
+        "rule": "S2",
+        "status": "hypothesis"
+      },
+      "escort": {
+        "cards": [
+          "Miner",
+          "Dart Goblin"
+        ],
+        "mechanism": "escort",
+        "requires": [
+          "front_absorbs",
+          "support_in_range",
+          "placement",
+          "range"
+        ],
+        "rule": "S2",
+        "status": "plausible"
+      },
+      "group_for_area": {
+        "cards": [
+          "Tesla",
+          "Fireball"
+        ],
+        "mechanism": "group_for_area",
+        "requires": [
+          "eligible_path",
+          "overlap",
+          "lure",
+          "cluster"
+        ],
+        "rule": "S2",
+        "status": "sequence"
+      }
+    },
+    "activation": {
+      "Barbarian Barrel": [],
+      "Dart Goblin": [],
+      "Fireball": [],
+      "Miner": [],
+      "Minion Horde": [
+        "cycle:1"
+      ],
+      "Skeleton Barrel": [
+        "cycle:2"
+      ],
+      "Tesla": [],
+      "Valkyrie": [
+        "manual_if_available",
+        "ability_cost:3",
+        "uses:1"
+      ]
+    },
+    "slots": {
+      "Minion Horde": "evolution",
+      "Skeleton Barrel": "wild",
+      "Valkyrie": "hero"
+    },
+    "unresolved": [],
+    "targets": [],
+    "unmatched": [],
+    "unmapped": [
+      "solo_pressure"
+    ],
+    "exposure": {
+      "Barbarian Barrel": [
+        "position",
+        "timing"
+      ],
+      "Dart Goblin": [
+        "position",
+        "spell"
+      ],
+      "Fireball": [
+        "position",
+        "timing"
+      ],
+      "Miner": [
+        "position",
+        "timing"
+      ],
+      "Minion Horde": [
+        "area",
+        "cheap_removal",
+        "position",
+        "solo_pressure",
+        "spell",
+        "swarm",
+        "timing"
+      ],
+      "Skeleton Barrel": [
+        "spell",
+        "support",
+        "timing"
+      ],
+      "Tesla": [
+        "building",
+        "position",
+        "timing"
+      ],
+      "Valkyrie": [
+        "diversion",
+        "position"
+      ]
+    }
+  },
+  "front": 38,
+  "candidates": [
+    {
+      "deck": {
+        "release": "2026-12-25",
+        "mode": "standard_deck",
+        "tower": "Tower Princess",
+        "required_cards": [
+          "Minion Horde"
+        ],
+        "excluded_cards": [],
+        "required_forms": [
+          {
+            "card": "Minion Horde",
+            "form": "evolution"
+          }
+        ],
+        "strategy": "reactive_bait",
+        "objectives": [
+          "preserve_primary_defensive_capacity",
+          "exploit_opponent_counter_unavailability",
+          "maintain_independent_tower_pressure"
+        ],
+        "priority_threats": [
+          "simultaneous_defensive_failure",
+          "shared_spell",
+          "cheap_swarm_neutralization",
+          "air_pressure",
+          "heavy_ground"
+        ],
+        "acceptable_risks": [
+          "solo_pressure"
+        ],
+        "cards": [
+          "Barbarian Barrel",
+          "Dart Goblin",
+          "Miner",
+          "Mini P.E.K.K.A",
+          "Minion Horde",
+          "Princess",
+          "Skeleton Barrel",
+          "Tesla"
+        ],
+        "forms": {
+          "Mini P.E.K.K.A": "hero",
+          "Minion Horde": "evolution",
+          "Skeleton Barrel": "evolution"
+        }
+      },
+      "axes": {
+        "coverage": 5,
+        "backup": 5,
+        "defense": 2,
+        "bait_window": 1,
+        "independent": 4,
+        "economy": -1,
+        "cheap_swarm_neutralization/air": 2,
+        "cheap_swarm_neutralization/ground": 3,
+        "cheap_swarm_neutralization/heavy_defense": 2,
+        "cheap_swarm_neutralization/counterpush": 3,
+        "cheap_swarm_neutralization/bait_window": 2,
+        "air_pressure/air": 2,
+        "heavy_ground/heavy_ground": 3,
+        "simultaneous_defensive_failure/air": 2,
+        "simultaneous_defensive_failure/ground": 3,
+        "shared_spell/air": 2,
+        "shared_spell/ground": 3,
+        "shared_spell/heavy_defense": 2,
+        "shared_spell/counterpush": 3,
+        "shared_spell/independent": 2
+      },
+      "counts": {
+        "air": 4,
+        "bait_window": 2,
+        "ground": 6,
+        "heavy_defense": 2,
+        "independent": 4
+      },
+      "risks": {
+        "cheap_swarm_neutralization/air": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 3,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/ground": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 5,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/heavy_defense": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "diversion",
+            "movement_control"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/counterpush": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 2,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/bait_window": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "spell"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "air_pressure/air": {
+          "affected": [],
+          "disjoint": 4,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position"
+          ],
+          "preconditions": "Atacante voador em alcance"
+        },
+        "heavy_ground/heavy_ground": {
+          "affected": [],
+          "disjoint": 2,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Alvo durável protegido"
+        },
+        "simultaneous_defensive_failure/air": {
+          "affected": [
+            "Minion Horde",
+            "Tesla"
+          ],
+          "disjoint": 2,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "spell"
+          ],
+          "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+        },
+        "simultaneous_defensive_failure/ground": {
+          "affected": [
+            "Minion Horde",
+            "Tesla"
+          ],
+          "disjoint": 4,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+        },
+        "shared_spell/air": {
+          "affected": [
+            "Dart Goblin",
+            "Minion Horde",
+            "Princess"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "building",
+            "position",
+            "timing"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/ground": {
+          "affected": [
+            "Dart Goblin",
+            "Minion Horde",
+            "Princess"
+          ],
+          "disjoint": 3,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/heavy_defense": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "diversion",
+            "movement_control"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/counterpush": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 2,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/independent": {
+          "affected": [
+            "Dart Goblin",
+            "Princess",
+            "Skeleton Barrel"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "timing"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        }
+      },
+      "average": 3.375,
+      "dependencies": {},
+      "providers": {
+        "air": [
+          "Dart Goblin",
+          "Minion Horde",
+          "Princess",
+          "Tesla"
+        ],
+        "bait_window": [
+          "Dart Goblin",
+          "Minion Horde",
+          "Princess",
+          "Skeleton Barrel"
+        ],
+        "ground": [
+          "Dart Goblin",
+          "Miner",
+          "Mini P.E.K.K.A",
+          "Minion Horde",
+          "Princess",
+          "Tesla"
+        ],
+        "heavy_defense": [
+          "Mini P.E.K.K.A",
+          "Minion Horde"
+        ],
+        "independent": [
+          "Dart Goblin",
+          "Miner",
+          "Princess",
+          "Skeleton Barrel"
+        ]
+      },
+      "synergies": {
+        "counterattack": {
+          "cards": [
+            "Barbarian Barrel",
+            "Miner"
+          ],
+          "mechanism": "counterattack",
+          "requires": [
+            "defend",
+            "survive",
+            "screen",
+            "align",
+            "placement"
+          ],
+          "rule": "S2",
+          "status": "sequence"
+        },
+        "target_extension": {
+          "cards": [
+            "Dart Goblin",
+            "Barbarian Barrel"
+          ],
+          "mechanism": "target_extension",
+          "requires": [
+            "air_in_range",
+            "range",
+            "align"
+          ],
+          "rule": "S1",
+          "status": "mechanical"
+        },
+        "parallel_pressure": {
+          "cards": [
+            "Dart Goblin",
+            "Miner"
+          ],
+          "mechanism": "parallel_pressure",
+          "requires": [
+            "distinct_targets",
+            "elixir",
+            "timing",
+            "range",
+            "placement"
+          ],
+          "rule": "S2",
+          "status": "hypothesis"
+        },
+        "bait": {
+          "cards": [
+            "Dart Goblin",
+            "Princess"
+          ],
+          "mechanism": "bait",
+          "requires": [
+            "same_spell_effective",
+            "credible_threat",
+            "opponent_spends_spell",
+            "second_before_return",
+            "range"
+          ],
+          "rule": "S3",
+          "status": "hypothesis"
+        },
+        "alternative_air": {
+          "cards": [
+            "Dart Goblin",
+            "Tesla"
+          ],
+          "mechanism": "alternative_air",
+          "requires": [
+            "verify_second_survives_spell",
+            "range",
+            "lure"
+          ],
+          "rule": "S2",
+          "status": "hypothesis"
+        },
+        "escort": {
+          "cards": [
+            "Miner",
+            "Dart Goblin"
+          ],
+          "mechanism": "escort",
+          "requires": [
+            "front_absorbs",
+            "support_in_range",
+            "placement",
+            "range"
+          ],
+          "rule": "S2",
+          "status": "plausible"
+        },
+        "group_for_area": {
+          "cards": [
+            "Tesla",
+            "Princess"
+          ],
+          "mechanism": "group_for_area",
+          "requires": [
+            "eligible_path",
+            "overlap",
+            "lure",
+            "range"
+          ],
+          "rule": "S2",
+          "status": "sequence"
+        }
+      },
+      "activation": {
+        "Barbarian Barrel": [],
+        "Dart Goblin": [],
+        "Miner": [],
+        "Mini P.E.K.K.A": [
+          "manual_if_available",
+          "ability_cost:1",
+          "uses:1"
+        ],
+        "Minion Horde": [
+          "cycle:1"
+        ],
+        "Princess": [],
+        "Skeleton Barrel": [
+          "cycle:2"
+        ],
+        "Tesla": []
+      },
+      "slots": {
+        "Mini P.E.K.K.A": "hero",
+        "Minion Horde": "evolution",
+        "Skeleton Barrel": "wild"
+      },
+      "unresolved": [],
+      "targets": [],
+      "unmatched": [],
+      "unmapped": [
+        "solo_pressure"
+      ],
+      "exposure": {
+        "Barbarian Barrel": [
+          "position",
+          "timing"
+        ],
+        "Dart Goblin": [
+          "position",
+          "spell"
+        ],
+        "Miner": [
+          "position",
+          "timing"
+        ],
+        "Mini P.E.K.K.A": [
+          "diversion",
+          "movement_control"
+        ],
+        "Minion Horde": [
+          "area",
+          "cheap_removal",
+          "position",
+          "solo_pressure",
+          "spell",
+          "swarm",
+          "timing"
+        ],
+        "Princess": [
+          "position",
+          "spell"
+        ],
+        "Skeleton Barrel": [
+          "spell",
+          "support",
+          "timing"
+        ],
+        "Tesla": [
+          "building",
+          "position",
+          "timing"
+        ]
+      },
+      "method": "beam",
+      "focus": "defense"
+    },
+    {
+      "deck": {
+        "release": "2026-12-25",
+        "mode": "standard_deck",
+        "tower": "Tower Princess",
+        "required_cards": [
+          "Minion Horde"
+        ],
+        "excluded_cards": [],
+        "required_forms": [
+          {
+            "card": "Minion Horde",
+            "form": "evolution"
+          }
+        ],
+        "strategy": "reactive_bait",
+        "objectives": [
+          "preserve_primary_defensive_capacity",
+          "exploit_opponent_counter_unavailability",
+          "maintain_independent_tower_pressure"
+        ],
+        "priority_threats": [
+          "simultaneous_defensive_failure",
+          "shared_spell",
+          "cheap_swarm_neutralization",
+          "air_pressure",
+          "heavy_ground"
+        ],
+        "acceptable_risks": [
+          "solo_pressure"
+        ],
+        "cards": [
+          "Dart Goblin",
+          "Fireball",
+          "Miner",
+          "Minion Horde",
+          "Prince",
+          "Princess",
+          "Skeleton Barrel",
+          "Tesla"
+        ],
+        "forms": {
+          "Minion Horde": "evolution",
+          "Skeleton Barrel": "evolution"
+        }
+      },
+      "axes": {
+        "coverage": 5,
+        "backup": 5,
+        "defense": 2,
+        "bait_window": 1,
+        "independent": 6,
+        "economy": -2,
+        "cheap_swarm_neutralization/air": 2,
+        "cheap_swarm_neutralization/ground": 3,
+        "cheap_swarm_neutralization/heavy_defense": 2,
+        "cheap_swarm_neutralization/counterpush": 1,
+        "cheap_swarm_neutralization/bait_window": 2,
+        "air_pressure/air": 2,
+        "heavy_ground/heavy_ground": 3,
+        "simultaneous_defensive_failure/air": 2,
+        "simultaneous_defensive_failure/ground": 3,
+        "shared_spell/air": 2,
+        "shared_spell/ground": 3,
+        "shared_spell/heavy_defense": 2,
+        "shared_spell/counterpush": 1,
+        "shared_spell/independent": 3
+      },
+      "counts": {
+        "air": 4,
+        "bait_window": 2,
+        "ground": 6,
+        "heavy_defense": 2,
+        "independent": 6
+      },
+      "risks": {
+        "cheap_swarm_neutralization/air": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 3,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/ground": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 5,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/heavy_defense": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "diversion",
+            "reset"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/counterpush": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 0,
+          "residual": "High",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/bait_window": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "spell"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "air_pressure/air": {
+          "affected": [],
+          "disjoint": 4,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position"
+          ],
+          "preconditions": "Atacante voador em alcance"
+        },
+        "heavy_ground/heavy_ground": {
+          "affected": [],
+          "disjoint": 2,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Alvo durável protegido"
+        },
+        "simultaneous_defensive_failure/air": {
+          "affected": [
+            "Minion Horde",
+            "Tesla"
+          ],
+          "disjoint": 2,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "spell"
+          ],
+          "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+        },
+        "simultaneous_defensive_failure/ground": {
+          "affected": [
+            "Minion Horde",
+            "Tesla"
+          ],
+          "disjoint": 4,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+        },
+        "shared_spell/air": {
+          "affected": [
+            "Dart Goblin",
+            "Minion Horde",
+            "Princess"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "building",
+            "position",
+            "timing"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/ground": {
+          "affected": [
+            "Dart Goblin",
+            "Minion Horde",
+            "Princess"
+          ],
+          "disjoint": 3,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/heavy_defense": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "diversion",
+            "reset"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/counterpush": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 0,
+          "residual": "High",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/independent": {
+          "affected": [
+            "Dart Goblin",
+            "Princess",
+            "Skeleton Barrel"
+          ],
+          "disjoint": 3,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        }
+      },
+      "average": 3.75,
+      "dependencies": {},
+      "providers": {
+        "air": [
+          "Dart Goblin",
+          "Minion Horde",
+          "Princess",
+          "Tesla"
+        ],
+        "bait_window": [
+          "Dart Goblin",
+          "Minion Horde",
+          "Princess",
+          "Skeleton Barrel"
+        ],
+        "ground": [
+          "Dart Goblin",
+          "Miner",
+          "Minion Horde",
+          "Prince",
+          "Princess",
+          "Tesla"
+        ],
+        "heavy_defense": [
+          "Minion Horde",
+          "Prince"
+        ],
+        "independent": [
+          "Dart Goblin",
+          "Fireball",
+          "Miner",
+          "Prince",
+          "Princess",
+          "Skeleton Barrel"
+        ]
+      },
+      "synergies": {
+        "parallel_pressure": {
+          "cards": [
+            "Dart Goblin",
+            "Fireball"
+          ],
+          "mechanism": "parallel_pressure",
+          "requires": [
+            "distinct_targets",
+            "elixir",
+            "timing",
+            "range",
+            "cluster"
+          ],
+          "rule": "S2",
+          "status": "hypothesis"
+        },
+        "target_extension": {
+          "cards": [
+            "Dart Goblin",
+            "Miner"
+          ],
+          "mechanism": "target_extension",
+          "requires": [
+            "air_in_range",
+            "range",
+            "placement"
+          ],
+          "rule": "S1",
+          "status": "mechanical"
+        },
+        "bait": {
+          "cards": [
+            "Dart Goblin",
+            "Princess"
+          ],
+          "mechanism": "bait",
+          "requires": [
+            "same_spell_effective",
+            "credible_threat",
+            "opponent_spends_spell",
+            "second_before_return",
+            "range"
+          ],
+          "rule": "S3",
+          "status": "hypothesis"
+        },
+        "alternative_air": {
+          "cards": [
+            "Dart Goblin",
+            "Tesla"
+          ],
+          "mechanism": "alternative_air",
+          "requires": [
+            "verify_second_survives_spell",
+            "range",
+            "lure"
+          ],
+          "rule": "S2",
+          "status": "hypothesis"
+        },
+        "escort": {
+          "cards": [
+            "Miner",
+            "Dart Goblin"
+          ],
+          "mechanism": "escort",
+          "requires": [
+            "front_absorbs",
+            "support_in_range",
+            "placement",
+            "range"
+          ],
+          "rule": "S2",
+          "status": "plausible"
+        },
+        "counterattack": {
+          "cards": [
+            "Minion Horde",
+            "Miner"
+          ],
+          "mechanism": "counterattack",
+          "requires": [
+            "defend",
+            "survive",
+            "screen",
+            "focus",
+            "placement"
+          ],
+          "rule": "S2",
+          "status": "sequence"
+        },
+        "group_for_area": {
+          "cards": [
+            "Tesla",
+            "Fireball"
+          ],
+          "mechanism": "group_for_area",
+          "requires": [
+            "eligible_path",
+            "overlap",
+            "lure",
+            "cluster"
+          ],
+          "rule": "S2",
+          "status": "sequence"
+        }
+      },
+      "activation": {
+        "Dart Goblin": [],
+        "Fireball": [],
+        "Miner": [],
+        "Minion Horde": [
+          "cycle:1"
+        ],
+        "Prince": [],
+        "Princess": [],
+        "Skeleton Barrel": [
+          "cycle:2"
+        ],
+        "Tesla": []
+      },
+      "slots": {
+        "Minion Horde": "evolution",
+        "Skeleton Barrel": "wild"
+      },
+      "unresolved": [],
+      "targets": [],
+      "unmatched": [],
+      "unmapped": [
+        "solo_pressure"
+      ],
+      "exposure": {
+        "Dart Goblin": [
+          "position",
+          "spell"
+        ],
+        "Fireball": [
+          "position",
+          "timing"
+        ],
+        "Miner": [
+          "position",
+          "timing"
+        ],
+        "Minion Horde": [
+          "area",
+          "cheap_removal",
+          "position",
+          "solo_pressure",
+          "spell",
+          "swarm",
+          "timing"
+        ],
+        "Prince": [
+          "diversion",
+          "reset"
+        ],
+        "Princess": [
+          "position",
+          "spell"
+        ],
+        "Skeleton Barrel": [
+          "spell",
+          "support",
+          "timing"
+        ],
+        "Tesla": [
+          "building",
+          "position",
+          "timing"
+        ]
+      },
+      "method": "beam",
+      "focus": "bait_window"
+    },
+    {
+      "deck": {
+        "release": "2026-12-25",
+        "mode": "standard_deck",
+        "tower": "Tower Princess",
+        "required_cards": [
+          "Minion Horde"
+        ],
+        "excluded_cards": [],
+        "required_forms": [
+          {
+            "card": "Minion Horde",
+            "form": "evolution"
+          }
+        ],
+        "strategy": "reactive_bait",
+        "objectives": [
+          "preserve_primary_defensive_capacity",
+          "exploit_opponent_counter_unavailability",
+          "maintain_independent_tower_pressure"
+        ],
+        "priority_threats": [
+          "simultaneous_defensive_failure",
+          "shared_spell",
+          "cheap_swarm_neutralization",
+          "air_pressure",
+          "heavy_ground"
+        ],
+        "acceptable_risks": [
+          "solo_pressure"
+        ],
+        "cards": [
+          "Barbarian Barrel",
+          "Dart Goblin",
+          "Elite Barbarians",
+          "Miner",
+          "Minion Horde",
+          "Princess",
+          "Skeleton Barrel",
+          "Tesla"
+        ],
+        "forms": {
+          "Minion Horde": "evolution",
+          "Skeleton Barrel": "evolution"
+        }
+      },
+      "axes": {
+        "coverage": 5,
+        "backup": 5,
+        "defense": 2,
+        "bait_window": 1,
+        "independent": 5,
+        "economy": -2,
+        "cheap_swarm_neutralization/air": 2,
+        "cheap_swarm_neutralization/ground": 3,
+        "cheap_swarm_neutralization/heavy_defense": 2,
+        "cheap_swarm_neutralization/counterpush": 2,
+        "cheap_swarm_neutralization/bait_window": 2,
+        "air_pressure/air": 2,
+        "heavy_ground/heavy_ground": 2,
+        "simultaneous_defensive_failure/air": 2,
+        "simultaneous_defensive_failure/ground": 3,
+        "shared_spell/air": 2,
+        "shared_spell/ground": 3,
+        "shared_spell/heavy_defense": 2,
+        "shared_spell/counterpush": 2,
+        "shared_spell/independent": 3
+      },
+      "counts": {
+        "air": 4,
+        "bait_window": 2,
+        "ground": 6,
+        "heavy_defense": 2,
+        "independent": 5
+      },
+      "risks": {
+        "cheap_swarm_neutralization/air": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 3,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/ground": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 5,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/heavy_defense": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "area",
+            "diversion"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/counterpush": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "timing"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/bait_window": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "spell"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "air_pressure/air": {
+          "affected": [],
+          "disjoint": 4,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position"
+          ],
+          "preconditions": "Atacante voador em alcance"
+        },
+        "heavy_ground/heavy_ground": {
+          "affected": [],
+          "disjoint": 2,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "area"
+          ],
+          "preconditions": "Alvo durável protegido"
+        },
+        "simultaneous_defensive_failure/air": {
+          "affected": [
+            "Minion Horde",
+            "Tesla"
+          ],
+          "disjoint": 2,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "spell"
+          ],
+          "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+        },
+        "simultaneous_defensive_failure/ground": {
+          "affected": [
+            "Minion Horde",
+            "Tesla"
+          ],
+          "disjoint": 4,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+        },
+        "shared_spell/air": {
+          "affected": [
+            "Dart Goblin",
+            "Minion Horde",
+            "Princess"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "building",
+            "position",
+            "timing"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/ground": {
+          "affected": [
+            "Dart Goblin",
+            "Minion Horde",
+            "Princess"
+          ],
+          "disjoint": 3,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/heavy_defense": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "area",
+            "diversion"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/counterpush": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "timing"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/independent": {
+          "affected": [
+            "Dart Goblin",
+            "Princess",
+            "Skeleton Barrel"
+          ],
+          "disjoint": 2,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        }
+      },
+      "average": 3.625,
+      "dependencies": {},
+      "providers": {
+        "air": [
+          "Dart Goblin",
+          "Minion Horde",
+          "Princess",
+          "Tesla"
+        ],
+        "bait_window": [
+          "Dart Goblin",
+          "Minion Horde",
+          "Princess",
+          "Skeleton Barrel"
+        ],
+        "ground": [
+          "Dart Goblin",
+          "Elite Barbarians",
+          "Miner",
+          "Minion Horde",
+          "Princess",
+          "Tesla"
+        ],
+        "heavy_defense": [
+          "Elite Barbarians",
+          "Minion Horde"
+        ],
+        "independent": [
+          "Dart Goblin",
+          "Elite Barbarians",
+          "Miner",
+          "Princess",
+          "Skeleton Barrel"
+        ]
+      },
+      "synergies": {
+        "counterattack": {
+          "cards": [
+            "Barbarian Barrel",
+            "Miner"
+          ],
+          "mechanism": "counterattack",
+          "requires": [
+            "defend",
+            "survive",
+            "screen",
+            "align",
+            "placement"
+          ],
+          "rule": "S2",
+          "status": "sequence"
+        },
+        "target_extension": {
+          "cards": [
+            "Dart Goblin",
+            "Barbarian Barrel"
+          ],
+          "mechanism": "target_extension",
+          "requires": [
+            "air_in_range",
+            "range",
+            "align"
+          ],
+          "rule": "S1",
+          "status": "mechanical"
+        },
+        "parallel_pressure": {
+          "cards": [
+            "Dart Goblin",
+            "Elite Barbarians"
+          ],
+          "mechanism": "parallel_pressure",
+          "requires": [
+            "distinct_targets",
+            "elixir",
+            "timing",
+            "range",
+            "contact"
+          ],
+          "rule": "S2",
+          "status": "hypothesis"
+        },
+        "bait": {
+          "cards": [
+            "Dart Goblin",
+            "Princess"
+          ],
+          "mechanism": "bait",
+          "requires": [
+            "same_spell_effective",
+            "credible_threat",
+            "opponent_spends_spell",
+            "second_before_return",
+            "range"
+          ],
+          "rule": "S3",
+          "status": "hypothesis"
+        },
+        "alternative_air": {
+          "cards": [
+            "Dart Goblin",
+            "Tesla"
+          ],
+          "mechanism": "alternative_air",
+          "requires": [
+            "verify_second_survives_spell",
+            "range",
+            "lure"
+          ],
+          "rule": "S2",
+          "status": "hypothesis"
+        },
+        "escort": {
+          "cards": [
+            "Miner",
+            "Dart Goblin"
+          ],
+          "mechanism": "escort",
+          "requires": [
+            "front_absorbs",
+            "support_in_range",
+            "placement",
+            "range"
+          ],
+          "rule": "S2",
+          "status": "plausible"
+        },
+        "group_for_area": {
+          "cards": [
+            "Tesla",
+            "Princess"
+          ],
+          "mechanism": "group_for_area",
+          "requires": [
+            "eligible_path",
+            "overlap",
+            "lure",
+            "range"
+          ],
+          "rule": "S2",
+          "status": "sequence"
+        }
+      },
+      "activation": {
+        "Barbarian Barrel": [],
+        "Dart Goblin": [],
+        "Elite Barbarians": [],
+        "Miner": [],
+        "Minion Horde": [
+          "cycle:1"
+        ],
+        "Princess": [],
+        "Skeleton Barrel": [
+          "cycle:2"
+        ],
+        "Tesla": []
+      },
+      "slots": {
+        "Minion Horde": "evolution",
+        "Skeleton Barrel": "wild"
+      },
+      "unresolved": [],
+      "targets": [],
+      "unmatched": [],
+      "unmapped": [
+        "solo_pressure"
+      ],
+      "exposure": {
+        "Barbarian Barrel": [
+          "position",
+          "timing"
+        ],
+        "Dart Goblin": [
+          "position",
+          "spell"
+        ],
+        "Elite Barbarians": [
+          "area",
+          "diversion"
+        ],
+        "Miner": [
+          "position",
+          "timing"
+        ],
+        "Minion Horde": [
+          "area",
+          "cheap_removal",
+          "position",
+          "solo_pressure",
+          "spell",
+          "swarm",
+          "timing"
+        ],
+        "Princess": [
+          "position",
+          "spell"
+        ],
+        "Skeleton Barrel": [
+          "spell",
+          "support",
+          "timing"
+        ],
+        "Tesla": [
+          "building",
+          "position",
+          "timing"
+        ]
+      },
+      "method": "beam",
+      "focus": "independent"
+    },
+    {
+      "deck": {
+        "release": "2026-12-25",
+        "mode": "standard_deck",
+        "tower": "Tower Princess",
+        "required_cards": [
+          "Minion Horde"
+        ],
+        "excluded_cards": [],
+        "required_forms": [
+          {
+            "card": "Minion Horde",
+            "form": "evolution"
+          }
+        ],
+        "strategy": "reactive_bait",
+        "objectives": [
+          "preserve_primary_defensive_capacity",
+          "exploit_opponent_counter_unavailability",
+          "maintain_independent_tower_pressure"
+        ],
+        "priority_threats": [
+          "simultaneous_defensive_failure",
+          "shared_spell",
+          "cheap_swarm_neutralization",
+          "air_pressure",
+          "heavy_ground"
+        ],
+        "acceptable_risks": [
+          "solo_pressure"
+        ],
+        "cards": [
+          "Dart Goblin",
+          "Fireball",
+          "Miner",
+          "Mini P.E.K.K.A",
+          "Minion Horde",
+          "Princess",
+          "Skeleton Barrel",
+          "Tesla"
+        ],
+        "forms": {
+          "Mini P.E.K.K.A": "hero",
+          "Minion Horde": "evolution",
+          "Skeleton Barrel": "evolution"
+        }
+      },
+      "axes": {
+        "coverage": 5,
+        "backup": 5,
+        "defense": 2,
+        "bait_window": 1,
+        "independent": 5,
+        "economy": -1,
+        "cheap_swarm_neutralization/air": 2,
+        "cheap_swarm_neutralization/ground": 3,
+        "cheap_swarm_neutralization/heavy_defense": 2,
+        "cheap_swarm_neutralization/counterpush": 2,
+        "cheap_swarm_neutralization/bait_window": 2,
+        "air_pressure/air": 2,
+        "heavy_ground/heavy_ground": 3,
+        "simultaneous_defensive_failure/air": 2,
+        "simultaneous_defensive_failure/ground": 3,
+        "shared_spell/air": 2,
+        "shared_spell/ground": 3,
+        "shared_spell/heavy_defense": 2,
+        "shared_spell/counterpush": 2,
+        "shared_spell/independent": 2
+      },
+      "counts": {
+        "air": 4,
+        "bait_window": 2,
+        "ground": 6,
+        "heavy_defense": 2,
+        "independent": 5
+      },
+      "risks": {
+        "cheap_swarm_neutralization/air": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 3,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/ground": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 5,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/heavy_defense": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "diversion",
+            "movement_control"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/counterpush": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "diversion",
+            "movement_control"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "cheap_swarm_neutralization/bait_window": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "spell"
+          ],
+          "preconditions": "Feitiço mais barato cobre o enxame e é letal"
+        },
+        "air_pressure/air": {
+          "affected": [],
+          "disjoint": 4,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position"
+          ],
+          "preconditions": "Atacante voador em alcance"
+        },
+        "heavy_ground/heavy_ground": {
+          "affected": [],
+          "disjoint": 2,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Alvo durável protegido"
+        },
+        "simultaneous_defensive_failure/air": {
+          "affected": [
+            "Minion Horde",
+            "Tesla"
+          ],
+          "disjoint": 2,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "spell"
+          ],
+          "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+        },
+        "simultaneous_defensive_failure/ground": {
+          "affected": [
+            "Minion Horde",
+            "Tesla"
+          ],
+          "disjoint": 4,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Remoção barata letal E construção inativa na mesma janela"
+        },
+        "shared_spell/air": {
+          "affected": [
+            "Dart Goblin",
+            "Minion Horde",
+            "Princess"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "building",
+            "position",
+            "timing"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/ground": {
+          "affected": [
+            "Dart Goblin",
+            "Minion Horde",
+            "Princess"
+          ],
+          "disjoint": 3,
+          "residual": "Low",
+          "accepted": false,
+          "shared_exposure": [],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/heavy_defense": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "diversion",
+            "movement_control"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/counterpush": {
+          "affected": [
+            "Minion Horde"
+          ],
+          "disjoint": 1,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "diversion",
+            "movement_control"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        },
+        "shared_spell/independent": {
+          "affected": [
+            "Dart Goblin",
+            "Princess",
+            "Skeleton Barrel"
+          ],
+          "disjoint": 2,
+          "residual": "Moderate",
+          "accepted": false,
+          "shared_exposure": [
+            "position",
+            "timing"
+          ],
+          "preconditions": "Mesmo tipo de feitiço neutraliza cada alternativa exposta quando jogada"
+        }
+      },
+      "average": 3.625,
+      "dependencies": {},
+      "providers": {
+        "air": [
+          "Dart Goblin",
+          "Minion Horde",
+          "Princess",
+          "Tesla"
+        ],
+        "bait_window": [
+          "Dart Goblin",
+          "Minion Horde",
+          "Princess",
+          "Skeleton Barrel"
+        ],
+        "ground": [
+          "Dart Goblin",
+          "Miner",
+          "Mini P.E.K.K.A",
+          "Minion Horde",
+          "Princess",
+          "Tesla"
+        ],
+        "heavy_defense": [
+          "Mini P.E.K.K.A",
+          "Minion Horde"
+        ],
+        "independent": [
+          "Dart Goblin",
+          "Fireball",
+          "Miner",
+          "Princess",
+          "Skeleton Barrel"
+        ]
+      },
+      "synergies": {
+        "parallel_pressure": {
+          "cards": [
+            "Dart Goblin",
+            "Fireball"
+          ],
+          "mechanism": "parallel_pressure",
+          "requires": [
+            "distinct_targets",
+            "elixir",
+            "timing",
+            "range",
+            "cluster"
+          ],
+          "rule": "S2",
+          "status": "hypothesis"
+        },
+        "target_extension": {
+          "cards": [
+            "Dart Goblin",
+            "Miner"
+          ],
+          "mechanism": "target_extension",
+          "requires": [
+            "air_in_range",
+            "range",
+            "placement"
+          ],
+          "rule": "S1",
+          "status": "mechanical"
+        },
+        "bait": {
+          "cards": [
+            "Dart Goblin",
+            "Princess"
+          ],
+          "mechanism": "bait",
+          "requires": [
+            "same_spell_effective",
+            "credible_threat",
+            "opponent_spends_spell",
+            "second_before_return",
+            "range"
+          ],
+          "rule": "S3",
+          "status": "hypothesis"
+        },
+        "alternative_air": {
+          "cards": [
+            "Dart Goblin",
+            "Tesla"
+          ],
+          "mechanism": "alternative_air",
+          "requires": [
+            "verify_second_survives_spell",
+            "range",
+            "lure"
+          ],
+          "rule": "S2",
+          "status": "hypothesis"
+        },
+        "escort": {
+          "cards": [
+            "Miner",
+            "Dart Goblin"
+          ],
+          "mechanism": "escort",
+          "requires": [
+            "front_absorbs",
+            "support_in_range",
+            "placement",
+            "range"
+          ],
+          "rule": "S2",
+          "status": "plausible"
+        },
+        "counterattack": {
+          "cards": [
+            "Mini P.E.K.K.A",
+            "Miner"
+          ],
+          "mechanism": "counterattack",
+          "requires": [
+            "defend",
+            "survive",
+            "screen",
+            "contact",
+            "placement"
+          ],
+          "rule": "S2",
+          "status": "sequence"
+        },
+        "group_for_area": {
+          "cards": [
+            "Tesla",
+            "Fireball"
+          ],
+          "mechanism": "group_for_area",
+          "requires": [
+            "eligible_path",
+            "overlap",
+            "lure",
+            "cluster"
+          ],
+          "rule": "S2",
+          "status": "sequence"
+        }
+      },
+      "activation": {
+        "Dart Goblin": [],
+        "Fireball": [],
+        "Miner": [],
+        "Mini P.E.K.K.A": [
+          "manual_if_available",
+          "ability_cost:1",
+          "uses:1"
+        ],
+        "Minion Horde": [
+          "cycle:1"
+        ],
+        "Princess": [],
+        "Skeleton Barrel": [
+          "cycle:2"
+        ],
+        "Tesla": []
+      },
+      "slots": {
+        "Mini P.E.K.K.A": "hero",
+        "Minion Horde": "evolution",
+        "Skeleton Barrel": "wild"
+      },
+      "unresolved": [],
+      "targets": [],
+      "unmatched": [],
+      "unmapped": [
+        "solo_pressure"
+      ],
+      "exposure": {
+        "Dart Goblin": [
+          "position",
+          "spell"
+        ],
+        "Fireball": [
+          "position",
+          "timing"
+        ],
+        "Miner": [
+          "position",
+          "timing"
+        ],
+        "Mini P.E.K.K.A": [
+          "diversion",
+          "movement_control"
+        ],
+        "Minion Horde": [
+          "area",
+          "cheap_removal",
+          "position",
+          "solo_pressure",
+          "spell",
+          "swarm",
+          "timing"
+        ],
+        "Princess": [
+          "position",
+          "spell"
+        ],
+        "Skeleton Barrel": [
+          "spell",
+          "support",
+          "timing"
+        ],
+        "Tesla": [
+          "building",
+          "position",
+          "timing"
+        ]
+      },
+      "method": "beam",
+      "focus": "economy"
+    }
+  ]
+}

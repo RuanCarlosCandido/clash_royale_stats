@@ -429,3 +429,51 @@ python -m research.phase4b
 # Optional, reads private capture and two local databases. Keep its output private.
 python -m research.phase4b --local
 ```
+
+## Phase 5 — Offline structural analysis
+
+Install requirements-knowledge.txt and use the [input example and method](clash_royale_stats/structural/METHOD.md).
+The default output is JSON. Every action accepts `--format markdown`.
+The engine is pinned to standard decks on 2026-12-25. It never opens the
+collection databases. Keep personal inputs and exports private.
+
+```bash
+python -m clash_royale_stats structural validate
+python -m clash_royale_stats structural threats
+python -m clash_royale_stats structural rules
+python -m clash_royale_stats structural analyze --deck deck.json
+python -m clash_royale_stats structural compare --deck-a deck.json --deck-b other.json
+python -m clash_royale_stats structural report --format markdown
+```
+
+Repeat --deck-b for additional alternatives or add --deck to report for
+each private case. See the [Portuguese study and limitations](reports/phase5.md).
+
+## Phase 6A
+
+[Prontidão e comandos](reports/phase6a.md) · [Protocolo registrado](clash_royale_stats/validation/protocol.md) · [Contrato técnico](clash_royale_stats/validation/README.md)
+
+A CLI `python -m clash_royale_stats validation --help` separa avaliação estrutural cega e dados de resultados. Os relatórios de cobertura não executam validação confirmatória.
+
+## Phase 7A — geração experimental offline
+
+Com o ambiente da Phase 5 ativo, execute na raiz do projeto.
+
+```bash
+python -m clash_royale_stats generation generate --spec experiments/minion-horde.json
+python -m clash_royale_stats generation refine --deck experiments/P7.json --spec experiments/minion-horde.json
+python -m clash_royale_stats generation compare-search --json livre.json --markdown livre.md
+python -m clash_royale_stats generation compare-search --deck experiments/P8.json --json p8.json
+python -m clash_royale_stats generation report
+```
+
+[Resultados e riscos do estudo](reports/phase7a.md) · [Configuração](experiments/minion-horde.json). Os arquivos P7 e P8 são cópias apenas das composições da Phase 5. Para reproduzir os três JSONs use compare-search sem deck, com P7 e com P8. Report também executa ambas as buscas. Generate e refine aceitam `--method random` ou `beam` (padrão). A saída padrão é Markdown. Os caminhos de exportação são substituídos.
+
+### Contrato e método
+
+- Use os campos de deck estrutural da Phase 5 sem cards e forms. Forneça release 2026-12-25, mode standard_deck, tower e strategy reconhecida ou objectives explícitos. required_cards e excluded_cards são listas de nomes. Cada par card/form de required_forms fixa a presença e a forma. priority_threats e acceptable_risks usam os identificadores do catálogo estrutural. A composição inicial precisa ser legal e compatível. O contexto da especificação substitui o estratégico original.
+- min_average e max_average são inclusivos. Custo desconhecido impede certificar limites explícitos. slot_limits restringe as quantidades por tipo evolution, hero e champion, sempre dentro dos slots congelados. max_changes (1 a 8, padrão 2) conta pares nome/forma novos em relação à origem. reserve lista cartas obrigatórias que podem ficar de fora das rotas ofensivas. A defesa continua contando essas cartas.
+- seed inteira (0) e budget inteiro positivo (200) controlam cada busca. Até 100 propostas por unidade de orçamento no total. Rejeições e acertos de cache não consomem avaliações. Em espaços estreitos pode haver retorno parcial ou nenhuma amostra. O cache por execução usa pares nome/forma ordenados sob contexto fixo. Aumentar o orçamento reproduz o prefixo de propostas no mesmo ambiente. Não há retomada em disco.
+- A contagem dinâmica agrega número de cartas, custo, demandas especiais e distância, incluindo a exceção da Archer Queen. Ignora permutações de slots e exclui a origem. A busca aleatória sorteia nomes e formas com rejeição, sem garantia de uniformidade entre decks legais. No refinamento sorteia substituições locais a partir da origem. Beam mantém até quatro representantes da fronteira, renovados após a primeira avaliação e a cada dez. Com probabilidade 0,85 altera uma carta ou forma de um representante, senão volta à proposta aleatória. O motor verifica cada candidato antes de calcular rotas.
+- Pareto maximiza cobertura documentada, número de funções com alternativa disjunta, mínimo defensivo, rotas disjuntas por outro objetivo sem reserve e negativo da quantidade de cartas caras (E1). Ausência de rota conta como zero evidências documentadas, sem inferir impossibilidade. Para cada ameaça prioritária e função usa o pior residual registrado, na ordem Critical, High, Moderate, Low. Os números 0 a 3 indicam somente ordem. Aceitações retiram a ameaça da dominância e preservam o diagnóstico. Unknown, custos incertos e cortes ausentes omitem o respectivo eixo. Só há dominância com os mesmos eixos, sem piora e com ao menos uma melhora.
+- A vitrine agrupa formas do mesmo conjunto de nomes. Na fronteira prefere lexicograficamente cobertura, uma janela de bait, até duas pressões independentes e funções redundantes. Prefere então distância mínima de até duas trocas dos já escolhidos, alterna foco entre defesa, bait, pressão, economia e redundância e desempata por distância e ordem de descoberta. Essas preferências de reactive bait também valem quando esses eixos aparecem em outras estratégias. Nenhum limiar estratégico elimina propostas legais. O foco indica o desempate, sem garantir máximo global.

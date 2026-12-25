@@ -1,0 +1,267 @@
+{
+  "H1": "missing cell",
+  "H2": {
+    "observed": {
+      "0": {
+        "detection": 0.019,
+        "supported": 0.0028,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.0224,
+        "supported": 0.0064,
+        "independent_cohorts_80": 99
+      },
+      "5": {
+        "detection": 0.0354,
+        "supported": 0.0104,
+        "independent_cohorts_80": 36
+      },
+      "10": {
+        "detection": 0.0954,
+        "supported": 0.0336,
+        "independent_cohorts_80": 9
+      },
+      "15": {
+        "detection": 0.2176,
+        "supported": 0.0952,
+        "independent_cohorts_80": 4
+      }
+    },
+    "concentrated": {
+      "0": {
+        "detection": 0.0164,
+        "supported": 0.0026,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.021,
+        "supported": 0.0046,
+        "independent_cohorts_80": 155
+      },
+      "5": {
+        "detection": 0.0284,
+        "supported": 0.0082,
+        "independent_cohorts_80": 56
+      },
+      "10": {
+        "detection": 0.0698,
+        "supported": 0.0264,
+        "independent_cohorts_80": 14
+      },
+      "15": {
+        "detection": 0.14,
+        "supported": 0.0694,
+        "independent_cohorts_80": 7
+      }
+    },
+    "rare": {
+      "0": {
+        "detection": 0.0166,
+        "supported": 0.0018,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.0198,
+        "supported": 0.0046,
+        "independent_cohorts_80": 179
+      },
+      "5": {
+        "detection": 0.0266,
+        "supported": 0.0078,
+        "independent_cohorts_80": 65
+      },
+      "10": {
+        "detection": 0.057,
+        "supported": 0.0252,
+        "independent_cohorts_80": 17
+      },
+      "15": {
+        "detection": 0.1106,
+        "supported": 0.0568,
+        "independent_cohorts_80": 8
+      }
+    }
+  },
+  "H3": {
+    "observed": {
+      "0": {
+        "detection": 0.0156,
+        "supported": 0.0024,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.0196,
+        "supported": 0.0046,
+        "independent_cohorts_80": 139
+      },
+      "5": {
+        "detection": 0.0264,
+        "supported": 0.0076,
+        "independent_cohorts_80": 50
+      },
+      "10": {
+        "detection": 0.062,
+        "supported": 0.0248,
+        "independent_cohorts_80": 13
+      },
+      "15": {
+        "detection": 0.151,
+        "supported": 0.0616,
+        "independent_cohorts_80": 6
+      }
+    },
+    "concentrated": {
+      "0": {
+        "detection": 0.017,
+        "supported": 0.0014,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.0202,
+        "supported": 0.0046,
+        "independent_cohorts_80": 192
+      },
+      "5": {
+        "detection": 0.0258,
+        "supported": 0.0076,
+        "independent_cohorts_80": 69
+      },
+      "10": {
+        "detection": 0.0516,
+        "supported": 0.0228,
+        "independent_cohorts_80": 18
+      },
+      "15": {
+        "detection": 0.101,
+        "supported": 0.0502,
+        "independent_cohorts_80": 8
+      }
+    },
+    "rare": {
+      "0": {
+        "detection": 0.0162,
+        "supported": 0.0026,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.0186,
+        "supported": 0.0046,
+        "independent_cohorts_80": 264
+      },
+      "5": {
+        "detection": 0.0224,
+        "supported": 0.0068,
+        "independent_cohorts_80": 95
+      },
+      "10": {
+        "detection": 0.0412,
+        "supported": 0.0192,
+        "independent_cohorts_80": 24
+      },
+      "15": {
+        "detection": 0.0808,
+        "supported": 0.0404,
+        "independent_cohorts_80": 11
+      }
+    }
+  },
+  "H5": "missing cell",
+  "H7": {
+    "observed": {
+      "0": {
+        "detection": 0.0506,
+        "supported": 0.0078,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.0624,
+        "supported": 0.0168,
+        "independent_cohorts_80": 92
+      },
+      "5": {
+        "detection": 0.0764,
+        "supported": 0.0236,
+        "independent_cohorts_80": 34
+      },
+      "10": {
+        "detection": 0.1672,
+        "supported": 0.069,
+        "independent_cohorts_80": 9
+      },
+      "15": {
+        "detection": 0.3094,
+        "supported": 0.1654,
+        "independent_cohorts_80": 4
+      }
+    },
+    "concentrated": {
+      "0": {
+        "detection": 0.052,
+        "supported": 0.0092,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.0544,
+        "supported": 0.0152,
+        "independent_cohorts_80": 162
+      },
+      "5": {
+        "detection": 0.0652,
+        "supported": 0.0228,
+        "independent_cohorts_80": 59
+      },
+      "10": {
+        "detection": 0.1196,
+        "supported": 0.0534,
+        "independent_cohorts_80": 15
+      },
+      "15": {
+        "detection": 0.1998,
+        "supported": 0.116,
+        "independent_cohorts_80": 7
+      }
+    },
+    "rare": {
+      "0": {
+        "detection": 0.0532,
+        "supported": 0.014,
+        "independent_cohorts_80": null
+      },
+      "3": {
+        "detection": 0.0606,
+        "supported": 0.021,
+        "independent_cohorts_80": 162
+      },
+      "5": {
+        "detection": 0.0728,
+        "supported": 0.0284,
+        "independent_cohorts_80": 59
+      },
+      "10": {
+        "detection": 0.1214,
+        "supported": 0.061,
+        "independent_cohorts_80": 15
+      },
+      "15": {
+        "detection": 0.201,
+        "supported": 0.1172,
+        "independent_cohorts_80": 7
+      }
+    }
+  },
+  "H8": {
+    "0.05": {
+      "detection": 0.9606,
+      "independent_cohorts_80": 1
+    },
+    "0.1": {
+      "detection": 0.4566,
+      "independent_cohorts_80": 3
+    },
+    "0.2": {
+      "detection": 0.155,
+      "independent_cohorts_80": 10
+    }
+  }
+}

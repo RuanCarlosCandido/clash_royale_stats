@@ -1,0 +1,58 @@
+{
+  "protocol": "9823d1f730cbc4c36d548d1ecff9e5c445a988453daa4c52e337c33b3dfd92c7",
+  "engine": "5d13ac93b175b6bb90d831e85ef4e402e6d38c48b5629aac96efa90919c74a8f",
+  "release": "2026-12-25",
+  "calendar": [
+    {
+      "name": "dec-08-2026",
+      "start": "2026-12-09",
+      "end": "2026-12-16",
+      "source": "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/",
+      "effective_day": "dec-08-2026",
+      "confirmed_through": "2026-12-15",
+      "next_change": "dec-16-2026"
+    },
+    {
+      "name": "dec-16-2026",
+      "start": "2026-12-17",
+      "end": "2026-12-25",
+      "source": "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/",
+      "effective_day": "dec-16-2026",
+      "confirmed_through": "2026-12-24",
+      "next_change": null
+    }
+  ],
+  "allowed": {
+    "battles": "id time mode type selection league arena",
+    "participants": "battle side seat tag",
+    "played": "battle side seat name variant level tower",
+    "event": "battle first_run",
+    "runs": "id started finished"
+  },
+  "configurations": 1254,
+  "findings": {
+    "extra_air": 0,
+    "missing_air": 0,
+    "redundancy_mismatch": 0,
+    "extra_ground": 0,
+    "missing_ground": 0,
+    "missing_source": 0,
+    "unsupported_partner": 257,
+    "unknown_cost": 90,
+    "nominal_air_shared_spell": 178,
+    "special_without_gate": 0
+  },
+  "events_by_day": {
+    "2026-12-16": 24,
+    "2026-12-17": 15,
+    "2026-12-18": 23,
+    "2026-12-19": 18,
+    "2026-12-20": 12,
+    "2026-12-21": 103,
+    "2026-12-22": 125,
+    "2026-12-23": 415,
+    "2026-12-24": 1195,
+    "2026-12-25": 372
+  },
+  "snapshot": "89795f6c90d4ab2b695946a9372c28e3967e2f3ce2ad10a80e915b12e81b1885"
+}
